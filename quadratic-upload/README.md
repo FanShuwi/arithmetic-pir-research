@@ -14,3 +14,4 @@ Private research checkpoint, 2026-12-10. This follows the independently checked 
 - [Checksums](SHA256SUMS).
 
 The general proofs are mathematical arguments; the finite checks are not end-to-end formalization.
+

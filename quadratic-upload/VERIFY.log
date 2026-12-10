@@ -1,0 +1,15 @@
+ordered comparisons, four values and one lie: 5
+ell, p, coordinates, rank, columns: 2 97 5 24 24
+ell, p, coordinates, rank, columns: 2 193 5 24 24
+ell, p, coordinates, rank, columns: 3 97 5 44 44
+ell, p, coordinates, rank, columns: 3 193 5 44 44
+verified interval walks for eight targets: 128
+homogeneous (physical rows, difference on delta_0)
+r = 1 (2, 1)
+r = 2 (4, 1)
+r = 3 (8, 1)
+separate bits (physical rows, probe dimension, public derivative, target derivative)
+r = 1 (2, 3, 0, 1)
+r = 2 (4, 3, 0, 2)
+r = 3 (8, 3, 0, 6)
+Lucas shift and two-group Newton checks (40, 1375)
