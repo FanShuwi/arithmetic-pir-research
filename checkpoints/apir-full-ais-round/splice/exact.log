@@ -1,0 +1,7 @@
+p=2, ambient degree 6, data degrees [2, 3, 2, 1], joint 6; four widths 4,4,4,4; 64 exact target-seed tests
+p=3, ambient degree 6, data degrees [2, 3, 1, 2], joint 6; four widths 4,4,4,4; 64 exact target-seed tests
+p=5, ambient degree 2, data degrees [1, 2, 2, 1], joint 2; four widths 4,4,4,4; 64 exact target-seed tests
+p=7, ambient degree 1, data degrees [1, 1, 1, 1], joint 1; four widths 4,4,4,4; 64 exact target-seed tests
+p=2, ambient degree 6, data degrees [1, 1, 1, 1], joint 1; four widths 4,4,4,4; 64 exact target-seed tests
+Smallest joint-degree overflow test: generated subfield beyond cap
+p=3, rank 2, generator degrees [6, 6], native header 2, packed reply 2; all 64 honest target-seed tests

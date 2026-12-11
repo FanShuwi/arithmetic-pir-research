@@ -1,0 +1,4 @@
+GF(16): all 16 inputs satisfy the zero-test/safe-division involution
+GF(2): exact target on 192 honest target/seed/database triples; both local frozen Jacobians zero on every triple
+Frozen names: 24 complete translated queries give the correct private marginals
+One GF(16) database point: exact unit derivative on all 24 base-graph seed edges; symbol widths unchanged

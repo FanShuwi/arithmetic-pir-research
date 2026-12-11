@@ -1,0 +1,10 @@
+N=2, p=5, wire lengths 1,1,1,1; 8 complete honest edges
+N=3, p=17, wire lengths 1,1,1,1; 24 complete honest edges
+N=4, p=257, wire lengths 1,1,1,1; 64 complete honest edges
+N=5, p=65537, wire lengths 1,1,1,1; 160 complete honest edges
+N=6, p=641, wire lengths 1,1,1,1; 384 complete honest edges
+N=6, p=6700417, wire lengths 1,1,1,1; 384 complete honest edges
+radius 2, 8 bits, P=37: canonical bit projection ranks [256, 256, 256, 256, 256, 172]; tested exact over Q
+radius 3, 12 bits, P=53: canonical bit projection ranks [4096, 4096, 4096, 4096, 4096, 4096]; tested exact over Q
+radius 5, 20 bits, P=83: canonical bit projection ranks [1048576, 1048576, 1048576, 1048576, 1048576, 1048576, 1048576]; tested exact over Q
+radius 6, 32 bits, P=139: canonical bit projection ranks [4294967296, 4294967296, 4294967296, 4294967296, 4294967296, 4294967296, 4294967296, 4294967296]; tested exact over Q

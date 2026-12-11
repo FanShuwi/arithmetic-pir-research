@@ -1,0 +1,6 @@
+F2 original: both complete two-coordinate marginals uniform; 256 honest database/seed/target checks
+F3 original: both complete two-coordinate marginals uniform; 2916 honest database/seed/target checks
+F4 original: both complete two-coordinate marginals uniform; 16384 honest database/seed/target checks
+F2: every original database is on the locally constant branch, so all frozen native answer derivatives there vanish.
+F8: one common anchor (t,t^2,t^2,t); all 16 honest F2-name/target pairs yield the target row over F8, retaining 2,2 query bits and 4,4 answer symbols.
+Decoder: the ambient generic comparison of (y,y^2) fails off the image; freezing on each true answer image selects the recovering difference.
