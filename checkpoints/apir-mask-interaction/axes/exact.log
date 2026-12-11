@@ -1,0 +1,5 @@
+d=5, m=3, orders R/L=2/2, actual (padded) slots R/L=192(192)/192(192), 243 integer columns correct
+Five-axis wrong column 11100: actual R/L contractions +1/-1
+d=4, m=3, orders R/L=1/2, actual (padded) slots R/L=24(48)/72(72), 81 integer columns correct
+d=3, m=3, orders R/L=0/2, actual (padded) slots R/L=8(8)/25(26), 27 integer columns correct
+One common right mask: all 9 free targets against 9 independent database units have identically zero left order-one banks; target evaluation matrix is I_9

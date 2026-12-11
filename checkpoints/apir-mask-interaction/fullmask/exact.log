@@ -1,0 +1,6 @@
+F_2: 256 column identities over every honest cubic seed; both query marginals uniform
+F_3: 1296 column identities over every honest cubic seed; both query marginals uniform
+nonzero honest F3 mask, wrong column: rolewise contractions (1, 2)
+degree seven, integral endpoint contractions [20, 10, 4, 1] [-20, 10, -4, 1]
+degree seven, unequal packets [-15, -10, -6, -3, -1] [15, -5, 1]
+six-axis cubic at all ones, rank of the demanded first jet over Q,F2,F3,F5: [6, 6, 4, 6]

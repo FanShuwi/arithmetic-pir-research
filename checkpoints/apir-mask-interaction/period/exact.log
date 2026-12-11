@@ -1,0 +1,6 @@
+Common nonzero raw right addresses: binary 3 and exact fair ternary slot 4.
+Projected tuples independent of target on all 81 target/record pairs, varying between records: (0,1,2,0) or (1,0,1,2).
+Distinct complete left queries: binary 9, ternary 9.
+All four sparse physical banks identical across nine target choices for the fixed input; implicit zeros included.
+Nonzero coordinates (binary right,left; ternary right,left): 12231 7402 3686 2268
+Exact scaled decoding of all nine coordinates over the integers, scales: 1024 243

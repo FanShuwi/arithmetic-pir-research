@@ -1,0 +1,5 @@
+All eight binary leaf cuts derived by connectivity; 208 off-target mismatch/pattern cases.
+Two outer pairs: all 4096 overlap profiles and four suffix counts; 294900 signed ternary readouts.
+Actual 14-point ternary line: 77175 raw trits, ascending state-block sizes [2, 1, 1]; all 4 slots permute to a different state.
+One outer pair, m=2: U=142704, A=517296, total=1320000; N=94228992.
+Four-axis nonconstant honest edge: all rows vanish for both roles, all four pivot choices, target coefficient +1.

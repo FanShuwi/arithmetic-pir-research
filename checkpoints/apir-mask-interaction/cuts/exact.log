@@ -1,0 +1,3 @@
+Archived nonzero mask: all 256 possible tagged-by-role, pattern, pivot and symbol rows vanish; target = 1
+One fixed nonconstant right address with even parity on each axis: separately for all 256 targets, one signed 16-record face annihilates both complete all-pivot banks
+Pooled M=3, m=2: 384 named edge tests (192 per orientation), 9216 exact unit coefficients at physical row indices; four lengths 12,12,16,16
