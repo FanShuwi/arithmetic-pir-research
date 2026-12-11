@@ -1,0 +1,3 @@
+s=7 k=3 d=3 D=7: all degree-3 fiber characters vanish; 8 barycentric moments verified in Z[T].
+Cleared Vandermonde has degree 40, leading coefficient 268435456, scale after unnormalized fiber sums 4294967296.
+Width-count calibration: no single 12-bit displacement contracts all 6-bit parents by 3.

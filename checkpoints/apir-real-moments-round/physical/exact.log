@@ -1,0 +1,6 @@
+small physical power: s=4 d=1 p=3 directions-times-measure-columns=64; all sigma and seed differences checked
+small physical above: s=4 d=1 p=5 directions-times-measure-columns=64; all sigma and seed differences checked
+production parameters n=4096 s=4096 d=32 tstar=1792 D=4160 p=3; t=81; rank/augmented=4096/4097, minor determinant=2, cut=0
+production parameters n=4096 s=4096 d=32 tstar=1792 D=4160 p=101; t=101; rank/augmented=4096/4097, minor determinant=57, cut=0
+production parameters n=4096 s=4096 d=32 tstar=1792 D=4160 p=4093; t=4093; rank/augmented=4096/4097, minor determinant=4085, cut=0
+production parameters n=4096 s=4096 d=32 tstar=1792 D=4160 p=4133; exponents 1/2/3 multiplicities=4064/27/5 projected coefficient=1090; rank/augmented=4096/4097, minor determinant=4004, cut=0

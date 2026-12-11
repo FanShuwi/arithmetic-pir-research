@@ -1,0 +1,10 @@
+Digit budget verified by exact dynamic programming for p=3,5,7; r=1..4; E<=70
+Majority repair: 2 disjoint labels, d=2, 1024 targets for every center; wrap-inclusive honest cut 3, p=3,5,7
+p=3 GF(p²) d=1 s=4 single label: same allowed-row combination; targets +1,-1
+p=3 GF(p²) d=3 s=6 single label: same allowed-row combination; targets +1,-1
+p=5 GF(p²) d=2 s=4 single label: same allowed-row combination; targets +1,-1
+p=7 GF(p²) d=4 s=6 single label: same allowed-row combination; targets +1,-1
+p=5 GF(p²) d=1 s=4 m=3 powers=[3, 1, 1]: normalized top RHS 1; sum of honest singleton constraints RHS 0
+p=7 GF(p²) d=2 s=4 m=3 powers=[5, 1, 1]: normalized top RHS 1; sum of honest singleton constraints RHS 0
+p=11 GF(p²) d=4 s=4 m=3 powers=[9, 1, 1]: normalized top RHS 1; sum of honest singleton constraints RHS 0
+p=7 GF(p²) d=1 s=4 m=5 powers=[3, 1, 1, 1, 1]: normalized top RHS 1; sum of honest singleton constraints RHS 0

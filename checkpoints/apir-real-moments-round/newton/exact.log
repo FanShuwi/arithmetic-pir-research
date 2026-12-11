@@ -1,0 +1,7 @@
+Sharp gcd: exhaustive unordered positive compositions for 561 (D,m) pairs, 1 <= m <= D <= 33.
+Top finite differences: exact integer comparison on the shifted step -2 progression.
+m=5 d=1 D=7 primes=[2, 3, 5, 7] mixed_columns=7 span_checks=28 sharp_gcd=420
+m=8 d=2 D=12 primes=[2, 3, 5, 7, 11] mixed_columns=26 span_checks=130 sharp_gcd=665280
+m=11 d=3 D=17 primes=[2, 3, 5, 7, 11, 13, 17] mixed_columns=75 span_checks=525 sharp_gcd=5881075200
+m=14 d=4 D=22 primes=[2, 3, 5, 7, 11, 13, 17, 19] mixed_columns=187 span_checks=1496 sharp_gcd=309744468633600
+All 2179 prime × Newton-column memberships verified on the full sign cubes.

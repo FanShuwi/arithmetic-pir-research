@@ -1,0 +1,4 @@
+4 fair slots for both hidden bit values; all 3x3 ternary Fourier shifts verified.
+All 729 public points; 9 equal fibers. Every one of 8 nonzero shifts cancels at least 2 parent coordinates.
+D=3, polynomial Vandermonde leading coefficient (-27, -27) with norm 729.
+All syndromes, two hidden bit values, three actual cyclic-pad fixtures (including wraps), ordinary degree-three flat kernel and its exact constant residual verified.

@@ -1,0 +1,10 @@
+n=3 w=2: 32 distinct full tables, h=5; 2048 whole-query/seed states verified
+n=3 w=2: all mask pairs exact; four varying cut templates, conservative and actual-sign moments
+n=2 w=3: 256 distinct full tables, h=8; 4096 whole-query/seed states verified
+n=2 w=3: all mask pairs exact; four varying cut templates, conservative and actual-sign moments
+w=2: all 4 scalar cuts fail on one physical edge; aligned masks form dimension one
+w=3: all 8 scalar cuts fail on one physical edge; aligned masks form dimension one
+w=4: all 16 scalar cuts fail on one physical edge; aligned masks form dimension one
+w=5: all 32 scalar cuts fail on one physical edge; aligned masks form dimension one
+w=6: all 64 scalar cuts fail on one physical edge; aligned masks form dimension one
+w=7: all 128 scalar cuts fail on one physical edge; aligned masks form dimension one

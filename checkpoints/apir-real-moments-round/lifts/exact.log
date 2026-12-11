@@ -1,0 +1,3 @@
+L=8 anchored=False pair count=28 E=2 Var=3/2 calibrated success=1/8 universal cap=3/11
+L=4 anchored=True pair count=6 E=1 Var=3/4 calibrated success=5/16 universal cap=3/7
+Q=8 s=3 raw monomials=7 nonempty Mobius generators=6 physical phase evaluations=8192

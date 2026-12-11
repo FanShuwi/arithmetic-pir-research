@@ -1,0 +1,5 @@
+grid normal-form degree: 129 parameter triples
+p=3, m=2, t=5, D=2: 729 top coefficients zero, 93312 shifts exact
+p=5, m=1, t=6, D=2: 625 top coefficients zero, 160000 shifts exact
+p=5, m=1, t=7, D=4: 90 top coefficients zero, 184320 shifts exact
+two-digit scalar row: 336 translated centers

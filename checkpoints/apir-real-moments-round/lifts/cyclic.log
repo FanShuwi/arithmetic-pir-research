@@ -1,0 +1,4 @@
+B=2, G=1: optimum 3/4 over all local vector readouts modulo 3.
+B=4, G=1: optimum 7/8 over all local vector readouts modulo 3.
+B=8, G=1: optimum 15/16 over all local vector readouts modulo 3.
+B=2, G=2: optimum 10/16 over all local vector readouts modulo 3.

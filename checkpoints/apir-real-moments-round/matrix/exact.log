@@ -1,0 +1,5 @@
+dirty joint rows: 4608 column checks, 2752 nonzero off-target nuisance terms; 3 odd off-target pairs
+constant unit difference over F2 on an 8-cycle; integer cycle sum 0
+low precision: 4096 joint point tables on 64 targets, feature rank 32 <= 35
+adaptive selection: all 65535 nonempty events on a genuine dyadic target slice satisfy both exceptional-column bounds
+even-scale example: K=2311801440 > ug=8111480, valuation 5; lifted power 6 isolates the diagonal modulo 64

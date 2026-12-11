@@ -1,0 +1,3 @@
+Walsh transitions: 170 physical-sign transforms; two-level reachable labels 31/128
+Honest common-prefix collisions: 56 pairs, three layers of dependent hidden labels
+Digit thresholds: 1530 exact comparisons; signed diagonal of 32x32 matrix verified mod 3
