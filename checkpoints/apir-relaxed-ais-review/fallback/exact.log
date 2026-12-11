@@ -1,0 +1,5 @@
+p=2, e=5, X=(1, 3), old rank=5, H=1: headers=(3,), joint basis size=2, 8 low-mode target/mask decodes, both marginal TVs=0
+p=2, e=11, X=(1, 2, 4, 8), old rank=11, H=1: headers=(2,), joint basis size=4, 64 low-mode target/mask decodes, both marginal TVs=0
+p=3, e=7, X=(1, 3, 9), old rank=7, H=1: headers=(3,), joint basis size=3, 24 low-mode target/mask decodes, both marginal TVs=0
+p=2, e=10, X=(236, 14), old rank=6, H=1: cover overflow
+p=2, e=10, X=(236, 14), old rank=6, H=2: headers=(236, 14), joint basis size=3, 8 low-mode target/mask decodes, both marginal TVs=0

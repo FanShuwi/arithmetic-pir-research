@@ -1,0 +1,4 @@
+F_257: two flat-product layers; 11 formal low branches; 1024/1024 complete public addresses
+cuts=3,2; repeated label x^2; non-Boolean top=245, x^2=64
+mod 8: 512 lifted wrap identities
+mod 16: 2048 lifted wrap identities

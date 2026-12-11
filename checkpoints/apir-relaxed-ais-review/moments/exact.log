@@ -1,0 +1,5 @@
+All 64 local Gram choices: observed second moment 96, predicted 96.
+Local ranks, exact determinants: [9, 9, 9, 9, 9, 9, 9, 9], [29892972380160, 40768634880000, 17394617548800, 40768634880000, 29892972380160, 14383174385664, 17394617548800, 14383174385664].
+K=2, d=3, D=7, M=8: 852 monomial classes (carry-coordinate symmetry only), 3408 vanishing correlations over Q and F_101; normalized leading correlation 1.
+616 residue-independent raw monomial moments differ from uniform; actual tested moment denominator primes [2, 3, 5, 7, 29].
+Boundary witness, degree 4 (coordinates (0, 1) in both blocks): raw means by residue ['1006163/15259104', '46315/701568', '35016605/530385408', '46315/701568', '508661161/7690588416', '46315/701568', '35016605/530385408', '46315/701568'].

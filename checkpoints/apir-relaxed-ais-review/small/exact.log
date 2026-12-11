@@ -1,0 +1,5 @@
+p=2, e=5, N=2, X=(1, 3), rank=5, cap=4, high=30/32, errors=['1/16', '1/16'], labelled tests=256, both full marginal TVs=0
+p=2, e=5, N=2, X=(1, 1), rank=1, cap=4, high=30/32, errors=['0', '0'], labelled tests=256, both full marginal TVs=0
+p=2, e=5, N=2, X=(0, 0), rank=0, cap=4, high=30/32, errors=['0', '0'], labelled tests=256, both full marginal TVs=0
+p=3, e=3, N=3, X=(1, 3, 7), rank=2, cap=6, high=24/27, errors=['0', '0', '0'], labelled tests=648, both full marginal TVs=0
+p=5, e=2, N=5, X=(1, 2, 6, 8, 0), rank=2, cap=10, high=0/25, errors=['0', '0', '0', '0', '0'], labelled tests=4000, both full marginal TVs=0

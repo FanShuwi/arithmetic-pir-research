@@ -1,0 +1,8 @@
+gate: exact.log matches
+packing: exact.log matches
+queries: exact.log matches
+randupper: exact.log matches
+terminal: exact.log matches
+robust: exact.log matches
+errors: exact.log matches
+ambient: exact.log matches
