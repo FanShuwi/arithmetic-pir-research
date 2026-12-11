@@ -1,0 +1,15 @@
+seeds per target 4096 named full marginals uniform on both roles
+full private edges 16384 with ranks 3,3 and intersection 2 5376
+target subsets; certified clean edges; exact recovered; genuine misses outside event
+(0, 1) 1536 1536 1152
+(0, 2) 1536 1536 1152
+(0, 3) 1536 1536 1152
+(1, 2) 1536 1536 1152
+(1, 3) 1536 1536 1152
+(2, 3) 1536 1536 1152
+own prefixes (0, 1) jointly surjective 4700 unequal lengths 1728
+own prefixes (0, 2) jointly surjective 4700 unequal lengths 1728
+own prefixes (0, 3) jointly surjective 4700 unequal lengths 1728
+own prefixes (1, 2) jointly surjective 4700 unequal lengths 1728
+own prefixes (1, 3) jointly surjective 4700 unequal lengths 1728
+own prefixes (2, 3) jointly surjective 4700 unequal lengths 1728

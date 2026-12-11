@@ -1,0 +1,5 @@
+verified flag/block_check.py against flag/block.log
+verified flag/matrix_check.py against flag/matrix.log
+verified soft/check.py against soft/exact.log
+verified forced/check.py against forced/exact.log
+verified wrapper/check.py against wrapper/exact.log

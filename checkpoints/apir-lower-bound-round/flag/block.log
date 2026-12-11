@@ -1,0 +1,5 @@
+true complete edge checks 2048 private marginals 256
+two protected targets: onto/success counts [((False, False), 96), ((True, True), 416)]
+locally unequal prefix depths on guaranteed successes 168
+all blocks shifted; global minimum innovation 2 forced nonzero local rows across left sites 768
+zero common space, unique decomposition, probability 1/8
