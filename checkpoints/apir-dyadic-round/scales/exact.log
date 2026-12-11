@@ -1,0 +1,4 @@
+orders (4, 4) profile [2, 2] r 4 a 2 lambda 1 projected elements reached 16
+orders (8, 4, 2) profile [3, 2, 1] r 4 a 2 lambda 2 projected elements reached 64
+orders (8, 4, 2) profile [3, 2, 1] r 4 a 2 lambda 4 projected elements reached 64
+one-label-bit actual moment support: 32 edges; single-difference absolute scales [2, 3] ; two common offsets give gcd one on every edge

@@ -1,0 +1,4 @@
+target (0, 0), 1024/4096 integer unit edges, right marginal uniform
+target (0, 1), 1024/4096 integer unit edges, right marginal uniform
+target (1, 0), 1024/4096 integer unit edges, right marginal uniform
+target (1, 1), 1024/4096 integer unit edges, right marginal uniform

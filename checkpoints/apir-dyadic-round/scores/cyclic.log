@@ -1,0 +1,6 @@
+n,N,r,m: 15 32768 16 32 target 0
+Genuine x, y: [0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] [1, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Verified 32 ->16 ->8 ->4 via reference subtraction and exact division by 8 on every one of 32768 columns.
+Distinct parity profiles on the retained 16 test rows: 32768 nonzero: 32767
+Populated reduced shifts and all left-bin representatives: [((2, 0), 14), ((2, 1), 2), ((2, 2), 4), ((2, 3), 6), ((3, 0), 1), ((3, 1), 3), ((3, 2), 5), ((3, 3), 7)]
+Path: [1, 2, 3] integer witness: {0: 1, 1: -1, 2: 1, 3: -1} directly zero on all 32 left and all 32 right original bins, target value 1.

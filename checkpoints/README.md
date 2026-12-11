@@ -4,6 +4,7 @@ The paths below preserve the sibling layout needed by the local replay scripts. 
 
 | Question | Proof and replay |
 |---|---|
+| Can short integral rows on the full dyadic translation support be transported or assembled from edge scales? | [Verdict](apir-dyadic-round/RESULT.md), [intrinsic symmetry and density](apir-dyadic-round/symmetry/DENSITY.md), [uniform arithmetic gluing](apir-dyadic-round/spectral/ODD.md), [replay](apir-dyadic-round/REPLAY.md) |
 | Does a fully specified asymmetric compiler yield short integral replies, and can the dense query support be simplified? | [Verdict](apir-asymmetric-round/RESULT.md), [single-query obstruction](apir-asymmetric-round/MOVEMENT.md), [two-way dense-box reduction](apir-asymmetric-round/BOX.md), [replay](apir-asymmetric-round/REPLAY.md) |
 | Can bounded-degree integer histograms at the two physical endpoints serve every honest edge of the growing ternary compiler? | [Growth obstruction and scope](apir-growth-audit/RESULT.md), [multistage symmetry proof](apir-growth-audit/symmetry/RESULT.md), [exact replay](apir-growth-audit/REPLAY.md) |
 | Can real overlapping endpoints share integer rows and where do they fail? | [Overlap results](apir-overlap-round/RESULT.md), [finite certificates](apir-overlap-round/REPLAY.md) |

@@ -1,0 +1,4 @@
+n,r,m,i: 8 9 16 85 ; left (empty,singletons): [0, 0, 0, 0, 0, 15, 0, 15, 0] ; right: [1, 1, 0, 1, 0, 0, 0, 0, 0]
+Integer database relation: [(85, 1), (86, -1), (89, -1), (90, 1), (101, -1), (102, 1), (105, 1), (106, -1), (149, -1), (150, 1), (153, 1), (154, -1), (165, 1), (166, -1), (169, -1), (170, 1)]
+Number of live role/bucket/hash/weight rows checked: 56 all sums 0; target value 1.
+First score displacement is distance in [0,8] mod 16, hence the target is uniquely stationary on the full 256-column database.

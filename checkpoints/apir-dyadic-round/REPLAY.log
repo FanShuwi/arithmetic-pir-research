@@ -1,0 +1,6 @@
+PASS symmetry/check.py -> symmetry/exact.log
+PASS symmetry/density.py -> symmetry/density.log
+PASS scores/cyclic_check.py -> scores/cyclic.log
+PASS scores/check.py -> scores/exact.log
+PASS scales/check.py -> scales/exact.log
+PASS spectral/check.py -> spectral/exact.log
