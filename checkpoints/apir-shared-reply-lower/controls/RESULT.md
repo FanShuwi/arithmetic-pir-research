@@ -1,0 +1,16 @@
+# Which bit can be forgotten in binary dot-product PIR?
+
+The database is X in F_2^n. On demand i the original queries are r and s=r+e_i with r uniform. Each reply equals the ordinary dot product of the local query and X. Thus their sum is X_i. Client randomness and i remain available for picking a decoder on each honest edge.
+
+A local quotient preserves a reply verbatim exactly when its truth table as a function of the entire database is constant on every fiber. If the client knows the original local query, local alphabet relabelings are also harmless when the responses determine each other by the known permutation. In particular, adding an independent fair tag to each server changes the full marginal law but both local response maps factor through deletion of their tag. The new marginals push forward to the original ones and zero-error decoding remains intact. The same argument applies to the two correlated BCH tags since on each server they are independent of the original query and neither appears in its reply.
+
+Now drop a nonempty set J of active query coordinates on the left, keep the right dot product, and even allow the left answer to be an arbitrary new function of the projected query and the database. Suppose there is some index k outside J. At the single projected left query e_k, the target k and original mask e_k give right query zero. The new left answer Y must therefore determine X_k by itself. For every j in J, use original mask e_k+e_j and demand j. The projected left query is again e_k and the original right answer is X_k. Thus Y together with X_k determines X_j, and Y alone determines all 1+|J| independent bits. This lower bound on its fixed length is tight: send the dot product with the retained coordinates plus the |J| omitted data symbols. The client can reconstruct the original left dot product. For one forgotten bit the two original answer widths were equal to one, but width one at the modified endpoint is impossible even with a new joint decoder. The bit matters to the function, not merely to its name.
+
+A distinct operation is to discard one coordinate j at both ends and choose two entirely new reply functions. With roles distinguished it actually works at one bit per server. Put
+
+    A(r)=sum_{k != j} r_k (X_k+X_j)
+    B(s)=X_j+sum_{k != j} s_k (X_k+X_j).
+
+Their sum recovers X_i, including when i=j and the projected queries coincide. Both full projected marginals are uniform. Separate roles here can be specified by the interface or by a fixed role bit if a common circuit requires it. The new functions are not local recodings of the old dot products. Further, if two coordinates j,k are omitted at both ends, and n>2, the two projected queries coincide on either demand j or k for every projected mask. At any such local mask the pair of answers would have to encode both independent bits exactly. With one bit per answer the pair would be a function solely of (X_j,X_k), by equality of cardinalities. This holds for every projected mask on both sides, making retrieval of a third coordinate impossible even after changing both reply maps. This small example illustrates why a quotient theorem must state what is held fixed.
+
+Run python3 -B check.py for truth-table and projection checks.

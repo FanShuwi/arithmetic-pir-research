@@ -1,0 +1,4 @@
+m=10, N=252, physical seed (23,303), zero-based targets [3, 12, 15, 18, 21]: peer rank 193, with target units 198, one-sided lower bound 5 bits
+m=12, N=792, physical seed (23,303), zero-based targets [20, 30, 40, 50, 70, 100, 130, 300]: peer rank 392, with target units 400, one-sided lower bound 8 bits
+m=10, incoming star ending at (23,303), targets [0, 3, 12, 18, 21]: peer rank 195, with target units 200, one-sided lower bound 5 bits
+Dot-product control: unused bit quotients exactly; 0/16 local one-bit recodings survive an erased active bit with original peer; two-sided recoding verified on all 3-bit inputs and queries.

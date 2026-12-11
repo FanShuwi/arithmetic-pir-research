@@ -1,0 +1,2 @@
+N=2^1024, p=11, q=13, L=142, m=8000; exact U = 569140015946740942961462128779886180800
+All physical endpoint counts allow two per role (rho<11/10); shared-answer entropy forces equal width >=895.

@@ -1,0 +1,13 @@
+explicit v0.1.5 N=2^511 m/U/min equal F2 width: 3115 93453842688651879000096893902 415 ; endpoint cover < 3/2
+explicit v0.1.5 N=15504 m/U/min equal F2 width: 20 400 5
+three-bit dot product exact harmonic profile = 13/24 at each target
+published cycle, shared functions (index, ranks L/R/joint, locally known L/R, conditional alphabet mean):
+28 0 26 26 0 1 67108865/2
+29 25 26 43 1 0 196608
+33 25 32 46 0 0 1056768
+32 10 32 37 0 1 67108880
+44 10 32 37 0 1 67108880
+43 25 32 46 0 0 1056768
+47 25 26 43 1 0 196608
+48 0 26 26 0 1 67108865/2
+cycle mean inverse conditional alphabet: 192821402881721/126913631376842162176

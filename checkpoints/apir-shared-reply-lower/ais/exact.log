@@ -1,0 +1,4 @@
+cycle: D=2, triangles=0, distinct targets=18; partial layer 13/20, permutation mean=117/10, best=12
+two triangles: D=2, triangles=2, distinct targets=20; partial layer 13/20, permutation mean=13, best=13
+complete bipartite: D=3, triangles=0, distinct targets=18; partial layer 13/20, permutation mean=117/10, best=12
+Euler compression over F3: all 729 physical queries x 20 unit databases = 14580 exact packet identities

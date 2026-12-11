@@ -1,0 +1,3 @@
+3-bit databases: both tagged query marginals uniform; ignoring tags preserves the original dot products
+256 candidate one-bit truth tables at the merged left endpoint; with the frozen peer none works
+2-bit left repair and simultaneous one-bit-per-side redesign: all 192 target/seed/database triples pass

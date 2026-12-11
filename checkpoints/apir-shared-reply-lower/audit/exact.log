@@ -1,0 +1,8 @@
+dot-product law 0: D=8, E[mean^2]=11/4, grid hit=3947/8192, guard multiplies D by 16
+dot-product law 1: D=56/9, E[mean^2]=83/36, grid hit=18563/32768, guard multiplies D by 16
+GF(16), h=2: all 1,940 subsets of 1..4 distinct tags independent in the no-zero-sum sense; repeated-label 4-cycle exists
+N=2^32, p,q=2,3, m=223, U bits-of-length=16, trace lower=8, second-moment lower=12, rho<11/10 certified=False
+N=2^1024, p,q=11,13, m=8000, U bits-of-length=129, trace lower=448, second-moment lower=891, rho<11/10 certified=True
+N=2^4096, p,q=17,19, m=809157, U bits-of-length=304, trace lower=1897, second-moment lower=3788, rho<11/10 certified=True
+genuine two-bit dot-product, decorated physical names: d=28, every database and index mean=target sign, exact second moment 7/4
+56-target true address graph: 2^56=72057594037927936 > 4*(2^8*3^28)=23425835473880064, one bit per role impossible

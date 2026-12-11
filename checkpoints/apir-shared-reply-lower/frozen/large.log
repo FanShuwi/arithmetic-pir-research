@@ -1,0 +1,4 @@
+Public parameter algorithm: log2(N)=183617, primes 101,103, L=10402, minimal m=788613315
+7808051 disjoint p-blocks available outside the common core; bitlength of the exact family size = 1798
+All 2278 joint target shifts allowed by the two neighboring colors, all 103 possible overlap levels: frozen published peer columns vanish in F2.
+This checks a necessary condition for honest partners; their existence is supplied by the published complete matching and full endpoint support.
