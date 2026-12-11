@@ -1,0 +1,7 @@
+F_64: 24576 true target/old-mask/native-t edges; full local marginals uniform at fixed g
+F_64: largest possible covered-set estimates for one test 2-plane: [4, 4], among 64 scalar masks
+F_64: six target shifts at full-degree g force scalar orbits of size 32
+F_101: 38784 true target/old-mask/native-t edges; full local marginals uniform at fixed g
+F_101: largest possible covered-set estimates for one test 2-plane: [2, 1], among 101 scalar masks
+F_101: codimension 1, 2 protected records, 25/26 nonexceptional target signatures; 1818 true edges with all linear combinations tested
+F_101: largest exact one-menu hit counts after restriction: left=1, right=1, of 101 scalar masks

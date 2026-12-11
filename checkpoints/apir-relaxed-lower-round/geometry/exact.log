@@ -1,0 +1,6 @@
+F_281, orders (5, 7), 562 native edges: unit row at every checked edge; 6 distinct powers to degree 2; all target marginals uniform
+F_211, orders (3, 5, 7), 633 native edges: unit row at every checked edge; 10 distinct powers to degree 2; all target marginals uniform
+F_20984393, orders (11, 13, 17), 21 native edges: unit row at every checked edge; 20 distinct powers to degree 3; selected seeds incl both repairs
+Characteristic 2: mask projection shatters 6 positions; degree-2 exact interpolation rank 3 of 3
+Characteristic 3: mask projection shatters 4 positions; degree-2 exact interpolation rank 1 of 1
+Characteristic 5: mask projection shatters 6 positions; degree-2 exact interpolation rank 3 of 3

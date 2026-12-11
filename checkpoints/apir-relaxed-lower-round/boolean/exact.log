@@ -1,0 +1,3 @@
+F_67: 2144 complete mask/sample runs, worst wrong samples 2/67
+F_131: 4192 complete mask/sample runs, worst wrong samples 2/131
+Integer specialization t=3: 32 distinct labels; nonzero trace polynomial vanishes at exactly 16 odd-mask labels

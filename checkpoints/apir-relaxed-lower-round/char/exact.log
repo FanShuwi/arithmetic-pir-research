@@ -1,0 +1,6 @@
+F_2(T): 484 reduced words of lengths 1..5; nonscalar, polynomial degree at most 7 times length
+F_3(T): 484 reduced words of lengths 1..5; nonscalar, polynomial degree at most 7 times length
+F_5(T): 484 reduced words of lengths 1..5; nonscalar, polynomial degree at most 7 times length
+F_11: 67584 complete unguarded target/mask/parameter/matrix cases, every native unit column correct
+F_5: all 480 invertible matrices permuted for every native parameter and target class
+F_5: 1250 covector pairs on two incident ordinary targets; the two different required directions are unique

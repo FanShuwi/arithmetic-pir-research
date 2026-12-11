@@ -1,0 +1,3 @@
+F_2, N=3: 96 complete honest seed-targets; perfect marginals; worst data error 0
+F_4, N=3: 3072 complete honest seed-targets; perfect marginals; worst data error 1/8
+Generic-translate simulation: 98304 edges; 12-bit local names; target-independent complete marginals; lost-rank fractions 0, 1/4, 0

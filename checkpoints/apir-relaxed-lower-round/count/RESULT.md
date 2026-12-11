@@ -1,0 +1,66 @@
+# Small private subsystems of true edges can fail after all local row pruning
+
+Let $N\ge 11$. Start with any circuit family in the question, with original errors $\epsilon_0,\eta_0$ and widths $(u_L,u_R,d_L,d_R)$. There is a uniform family on the **same $N$ independently selectable records** with widths at most $(u_L+8,u_R+8,d_L+3,d_R+3)$, privacy error at most $\eta_0$ and correctness error at most $\epsilon_0+(5/8)^N$. If the original has perfect privacy, so does the new one. In particular the construction also applies to any hypothetical family with near-logarithmic communication. It has the following obstruction at fixed $N$ on all sufficiently large **prime fields**.
+
+Fix any subset of $K\ge3$ ordinary target indices (there are $N-8$ ordinary targets). Give them uniform prior. On each target, arbitrarily reweight its genuine physical edges, with no density bound relative to their original probabilities. At each endpoint retain any linear subspace of the offered local Jacobian rows; one can also use arbitrary randomized subspace choices and give the result a new name, as long as the name specifies its subspace. The argument also allows linearly re-encoding/specializing these rows over a common extension. Suppose the resulting name marginal at each side has pairwise TV at most $\eta$, and a mass at least $1-\beta$ of the reweighted edges has the target unit in the sum of the retained subspaces. If a set of $h$ names at either side has target-average mass $\delta$, then
+\[
+ K(\delta-\beta-2\eta)\ \le\ \delta+3
+\]
+whenever the tag graph defined below has girth greater than $2h$ (parallel edges count as 2-cycles). For each fixed $N,h$ this holds for all sufficiently large primes. Thus in the limit of growing $K$, even a new small private subgraph sampled from extremely rare original edges cannot give a constant-mass short type menu on these fields with small $\eta,\beta$. In contrast, mere dispersion of types in the original measure does not exclude this reweighting strategy.
+
+## Query tags
+
+Set $A=\left(\begin{smallmatrix}1&2\\0&1\end{smallmatrix}\right)$ and $B=\left(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\right)$. For an ordinary target $i$ (numbered from one) let $g_i=A^iBA^{-i}$ and $w_i=(2i,1)^\top$. Then $g_i w_i=w_i$ over the integers. Independently of the old sampler, draw $N$ uniform native $2$ by $2$ matrices and one uniform column $t\in F^2$. Take $T$ to be the first invertible candidate, setting a failure flag if there is none. Conditional on success $T$ is uniform on $\mathrm{GL}_2(F)$. Success of each draw is $(1-q^{-1})(1-q^{-2})\ge3/8$ at $q=|F|$. On success the left receives $(T,t)$ and the right $(U,v)=(Tg_i,t)$ for an ordinary target. The reserved targets use transformations specified below. Every one of them preserves the product of the uniform group and uniform vector laws. The flag is sent to both; on failure use constant tag payloads and zero **all** server outputs. In a given field the flag and the normalized complete local tag law are independent of target and old local name. This also applies to the exact all-field uniform tape sampler, without presuming that a finite tape samples the group uniformly without rejection. Use a role bit if needed for the common answer circuit. The total is at most eight extra native uploads per role, counting four matrix entries, two vector entries, flag and role. In characteristic two one may simply run the original protocol with fixed padding; the distinguishing field test is public.
+
+## Active readings and every reserved target
+
+Work in odd characteristic. Use eight auxiliary variables $Y=(b_L,b_R,c)$ with $b_L,b_R\in F^3$ and $c\in F^2$. Put $M(T,t)=[T\mid t]$ (two by three). The two extra packets, each with three genuine field readings, are
+\[
+ H_L=b_L+M(T,t)^\top c,\qquad H_R=b_R+M(U,v)^\top c.
+\]
+Write $b_{L,j},b_{R,j}$ for their respective coordinates and $e_1,e_2$ for the standard basis of $F^2$. At every ordinary target the extraction is $(w_i,0)^\top(H_L-H_R)$. Its independent-variable row is $L_iY=w_i^\top(b_{L,1:2}-b_{R,1:2})$. The $c$-terms cancel on that specific adjacent pair. The two additional packets are both used.
+
+For the eight reserved indices choose the eight rows in the following table. The first two entries of an auxiliary extraction column are denoted by $x$; in the first four entries below its third coefficient is zero. The remaining four use only the third readings.
+
+| Reserved row $L_iY$ | Right tag change on success | Extraction |
+| --- | --- | --- |
+| $b_{L,1}-b_{R,1}$ | $U=T,v=t$ | $x=e_1$ on the difference |
+| $b_{L,2}-b_{R,2}$ | $U=T,v=t$ | $x=e_2$ on the difference |
+| $b_{L,1}-b_{R,1}+b_{R,2}$ | $U=Th,v=t,\ h=I+e_2 e_1^\top$ | $x=e_1$ on left, $-h^{-1}x$ on right |
+| $b_{L,2}-b_{R,2}+b_{R,1}$ | $U=Th,v=t,\ h=I+e_1 e_2^\top$ | $x=e_2$ on left, $-h^{-1}x$ on right |
+| $b_{L,3}-b_{R,3}$ | $U=T,v=t$ | third difference |
+| $b_{L,3}+b_{R,3}$ | $U=T,v=-t$ | third sum |
+| $b_{L,3}-b_{R,3}+c_1$ | $U=T,v=t-e_1$ | third difference |
+| $b_{L,3}-b_{R,3}+c_2$ | $U=T,v=t-e_2$ | third difference |
+
+These rows have determinant of absolute value two: subtract the first two rows from the third and fourth, and the fifth from the last two; the remaining third-coordinate difference/sum pair has determinant two. Both servers use the inverse of this fixed reserved matrix to obtain $Y$ from the eight reserved records of the actual input $X$. With $L$ the matrix of all rows above and the ordinary rows, answer the old protocol on $X-LY$. The client adds $L_iY$ recovered from the table or ordinary projection to that protocol's decoded value. Consequently every target is handled with the old error bound on all successful tags. Only native operations and a polynomial number of bounded sampling gates are used. Guard the constant denominator two in inactive characteristic-two branches. This data embedding extends the [previous split-block device](../../apir-shared-symbolic-round/shared-data/IDENTIFICATION.md).
+
+## What every successful local row selection must preserve
+
+Restrict the database directions to $X=LY$. The transformed old input is identically zero there. The restriction of each old row vanishes, either by differentiating on this embedded database or by the chain rule on the affine directions $L$ of a generic database: $(I-L L_{\mathrm{res}}^{-1}P_{\mathrm{res}})L=0$ for the projection $P_{\mathrm{res}}$ onto the reserved records. This also holds after freezing zero tests along true answer images. If an arbitrary physical row belongs to a selected subspace, its restriction belongs to a subspace of the graph
+\[
+ a\longmapsto (a,0,M(T,t)a)\quad\text{or}\quad a\longmapsto (0,a,M(U,v)a),\qquad a\in F^3 .
+\]
+At a failing tag the rows are all zero. At a certified ordinary edge the local coefficients on the two disjoint $b$ blocks are forced to be $(w_i,0)$ and $-(w_i,0)$, respectively. Thus a restricted subspace whose projection on the local $b$ block fails to contain the plane $P=F^2\times0$ can serve at most one ordinary target, **even across different physical lifts of that same subspace**. Indeed its intersection with $P$ is at most a line, and the directions $w_i$ are projectively distinct for odd $p>N$. Call such types thin. If the projection contains $P$, the restricted subspace recovers the associated tag $T$ or $U$ uniquely by reading the $c$ projections above the two basis vectors of $P$. Call these types thick. This conclusion depends only on the offered subspaces, not on an original or preferred decoder. One can use the restricted subspaces themselves as the new names: the map of names contracts TV. The linear-algebra assertions persist over any common extension of the data field, since a native $2$ by $2$ matrix still has uniquely specified entries there.
+
+## Girth and arbitrary new edge weights
+
+The tag graph has one left and one right copy of $\mathrm{GL}_2(\mathbb F_p)$ and an edge from $T$ to $Tg_i$ for each ordinary $i$. The integer matrices $A,B$ freely generate a subgroup. For an elementary ping-pong verification, $A^k$ maps $|x|<|y|$ into $|x|>|y|$, and $B^k$ maps $|x|>|y|$ into $|x|<|y|$ for every nonzero integer $k$. A reduced mixed word can be conjugated so it begins and ends with a power of the same generator (choose an initial conjugating power avoiding cancellation); it then sends the opposite cone into that generator's cone. Pure powers are also nonidentity. The conjugates $g_i$ freely generate: after grouping successive equal indices a reduced word expands as $A^{i_1}B^{k_1}A^{i_2-i_1}B^{k_2}\cdots B^{k_s}A^{-i_s}$, with all intermediate exponents nonzero. A simple bipartite cycle of length at most $2h$ gives an alternating word in these $g_i^{\pm1}$ with adjacent indices distinct that equals the identity modulo $p$. Finitely many words are involved for fixed $N,h$. Each differs integrally from the identity in at least one entry, so every sufficiently large prime excludes all such cycles. Quantitatively, the entries of any such product have magnitude at most $(C N^2)^{2h}$ for an absolute $C$, by a submultiplicative matrix norm. [Sanov's theorem](https://shpilrain.ccny.cuny.edu/2x2matrices.pdf)
+
+Independently maximally couple each target's two local name marginals to their sitewise target averages $\pi_L,\pi_R$, as in the [robust curve proof](../../apir-relaxed-ais-round/robust/RESULT.md). The event $G$ that the old edge was certified and neither endpoint changed has mass at least $1-\beta-2\eta$ on a uniform target. Pointwise conclusions above are valid on $G$. After exactification the unconditional target and each endpoint are independent, so the average mass of $G$ with either endpoint thin is at most $2/K$: at each such fixed name at most one target is possible. Given a left set of $h$ names of mass $\delta$, the probability of $G$ with the left in this set and both endpoints thick is therefore at least $\delta-\beta-2\eta-2/K$.
+
+Map each thick left name in that set to its unique tag, and each thick right name (no size restriction) to its unique tag. Let $a(T),b(U)$ be the resulting pushforwards of the target-average marginals, retaining the indicated restrictions. Their total masses are at most $\delta,1$ and the left tag support has size at most $h$. At target $i$, for each pair of such tags the retained certified mass is at most $\min(a(T),b(Tg_i))$ by the exact common marginals, since $T\mapsto Tg_i$ is a matching. Sum over all target matchings. By integrating the threshold identity for the minimum, this gives
+\[
+ \sum_{i,T}\min(a(T),b(Tg_i))
+   =\int_0^\infty |\{\text{tag edges from }\{a>s\}\text{ to }\{b>s\}\}|\,ds
+   \le\sum_T a(T)+\sum_U b(U)\le\delta+1 .
+\]
+Each counted bipartite graph is a forest since it uses at most $h$ left tags. Girth greater than $2h$ suffices regardless of the number of right tags. Dividing by $K$ and comparing with the lower estimate gives the claim. Exchange the two sides for a right name set.
+
+At fixed $N$ both the name budget $2^{O(u_s)}$ and larger finite budgets can be prescribed before taking large prime fields. The theorem quantifies over genuinely reweighted true edges on those fields, exceptional original edge collections of arbitrarily small mass included. The numerical native communication lower for arbitrary protocols does not increase as a consequence. Rewriting both sites' responses to a different protocol, enlarging their spans, using fresh edges, or restricting attention to another size/characteristic regime can evade this obstruction. In particular this construction uses the **old underlying protocol** as an ingredient and does not assert efficient protocols of logarithmic cost exist. Its conclusion concerns attempts to normalize every protocol *inside its given local responses* with a short-name curve-counting subsystem.
+
+## An alternative that preserves zero correctness error
+
+If all sampling attempts fail, take $T=I$ and carry out the same target-specific tag transformation and recovery as on success. No erasure occurs at either end, and the fixed-edge row identity is valid on every seed (assuming the underlying protocol was correct there). In this version do not transmit the flag, or use a constant mode marker instead. The left tag law is target independent. The right tag law is a common distribution with weight $1-f$ mixed with a target-dependent distribution with weight $f\le(5/8)^N$. Its pairwise TV is at most $f$; adding the old query gives at most $\eta_0+f$ by the product bound. The forest/pruning result is unchanged because all ordinary tags now satisfy $U=Tg_i$, including every fallback seed. This distinguishes the two relaxations: one version keeps perfect privacy, the other preserves zero error. The second version does not contradict the previous zero-error bound, which uses the honest binary graph; the obstruction here is on large **prime** fields.
+
+Run python3 -B check.py and compare to exact.log. The test checks all successful tag-target pairs at $p=3,5$ for every column of the restricted embedded database, both complete conditional tag distributions, all eight independent reserved coordinates, exact two-attempt sampling probabilities at $p=3$, and reduced alternating words plus a weighted forest test at $p=1000003$. The asymptotic girth and normalization claims follow from the proof.
