@@ -1,0 +1,7 @@
+n=2: all 16 central Walsh blocks verified by integer Gram matrices
+n=2: tested deleting each individual color and the sharp quarter cube
+n=3: all 512 central Walsh blocks verified by integer Gram matrices
+n=3: tested deleting each individual color and the sharp quarter cube
+Pauli n=3 F_3: recoverable 7680/32768; invisible database on invertible B,Y (x,alpha,u,B,Y,diff)=(1, 6, 7, [4, 2, 1], [4, 5, 6], (1, 1, 0, 0, 0, 0, 1, 1))
+Pauli n=3 F_5: recoverable 7680/32768; invisible database on invertible B,Y (x,alpha,u,B,Y,diff)=(1, 6, 7, [4, 2, 1], [4, 5, 6], (1, 1, 0, 0, 0, 0, 1, 1))
+Rank-one signed banks: 262144 integer coefficient equalities, eight records, every honest edge
