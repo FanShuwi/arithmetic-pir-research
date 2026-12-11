@@ -1,0 +1,11 @@
+p=2, left raw slot=546, shift scalar=1
+p=3, left raw slot=41610, shift scalar=1
+records=243, coordinates=51, CRT shift=1
+(0, 0, 0, 0, 0)  +1  L=0 R=0
+(0, 0, 0, 0, 2)  -1  L=0 R=1
+(0, 0, 0, 1, 1)  +1  L=3 R=1
+(0, 0, 1, 2, 2)  -1  L=3 R=0
+integer zero histograms for both sites and every scalar, target=1
+invertible transvection mask: two whole-database projections per side, both CRT units, integer collision
+exact Fourier Gram second moment for all 256 matrices over Z/4: 4
+lcm divisibility sanity check: D=2..79

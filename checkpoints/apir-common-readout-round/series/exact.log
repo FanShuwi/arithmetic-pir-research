@@ -1,0 +1,3 @@
+N=3: all 24 honest target/seed edges, 8 distinct joint-exponent query values; all 4 integer databases recovered on each edge; top-orbit rank 3 over 2,3,5,7,101; triangular pivots are integer units
+N=5: all 160 honest target/seed edges, 30 distinct joint-exponent query values; all 6 integer databases recovered on each edge; top-orbit rank 5 over 2,3,5,7,101; triangular pivots are integer units
+N=7: all 896 honest target/seed edges, 94 distinct joint-exponent query values; all 8 integer databases recovered on each edge; top-orbit rank 7 over 2,3,5,7,101; triangular pivots are integer units

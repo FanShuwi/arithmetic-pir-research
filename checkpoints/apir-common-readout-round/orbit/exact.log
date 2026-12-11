@@ -1,0 +1,5 @@
+two-bit Heisenberg selector: 4 targets, 16384 fair slots each, 65536 honest pairs
+full right/left slot laws and 262144 signed integer column identities verified; widths 13,13,27,27
+dense p=11, n=9: disjoint bit supports 0x30 and 0xd, equal nonzero pair (7, 10)
+nonzero physical first-slot edge checked; both complete projected group histograms zero over Z, target one
+p=11: primitive integral central-shift orbit rank 10; abelianized true square invisible

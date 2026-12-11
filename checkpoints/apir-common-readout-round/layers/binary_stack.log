@@ -1,0 +1,5 @@
+Quadratic q, all eight units, 8192 actual restricted records, ambient 2^48
+F_2 rank 3770 rank with target 3771 target 1 support 1892
+SHA-256 of 1024-byte little-endian witness: 02b43440abea5f94c22bc5e07a4e08e5ef6f5d272362eb4dd6f32f16dd749582
+For linear q mod 2, four simultaneous right slopes recover the target.
+Four F16 coefficient codes: [13, 11, 8, 15] all 30 q residues and eight sieve patterns checked.

@@ -1,0 +1,2 @@
+Euler annihilation, triangular shifted supports, and signed rational evaluations verified
+N=49, four messages 6,6,2,2: all full query permutations exact; 147 honest target/seed sparse banks fail the native F1009 unit test

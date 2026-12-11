@@ -1,0 +1,20 @@
+Blocks 23+25, N=2^48, 624 orbits, units (1, 7, 11, 13, 17, 19, 23, 29)
+Unimodular first row mask q = 1+b+0c
+  F_101 all units stacked: rank 269, target in orbit-restricted row space
+  F_2 all units stacked: rank 95, target in orbit-restricted row space
+  F_3 all units stacked: rank 119, target in orbit-restricted row space
+  F_5 all units stacked: rank 133, adding target gives 134, target value 1, nonzero orbits 6
+  F_5 certificate (b,c,value): [(0, 0, 1), (0, 1, 1), (0, 25, 4), (15, 0, 1), (15, 1, 1), (15, 25, 4)]
+  F_101 single units (unit, rank, normalized witness support or None): [(1, 145, 80), (7, 145, 41), (11, 145, 80), (13, 145, 35), (17, 145, 70), (19, 145, 42), (23, 145, 80), (29, 145, 37)]
+  F_2 single units (unit, rank, normalized witness support or None): [(1, 88, 4), (7, 94, 4), (11, 92, 6), (13, 92, 4), (17, 93, None), (19, 88, 4), (23, 93, None), (29, 92, 6)]
+  F_3 single units (unit, rank, normalized witness support or None): [(1, 100, 6), (7, 100, 8), (11, 100, 6), (13, 100, 6), (17, 100, 8), (19, 100, 8), (23, 100, 6), (29, 100, 8)]
+Unimodular first row mask q = 1+b+7c
+  F_101 all units stacked: rank 205, adding target gives 206, target value 1, nonzero orbits 72
+  F_101 certificate (b,c,value): [(0, 0, 1), (0, 1, 9), (0, 3, 16), (0, 5, 38), (0, 7, 92), (0, 9, 31), (0, 11, 26), (0, 13, 30), (0, 14, 95), (0, 15, 63), (0, 16, 11), (0, 17, 30), (0, 18, 90), (0, 19, 91), (0, 20, 63), (0, 21, 42), (0, 23, 62), (1, 0, 39), (1, 1, 52), (1, 2, 22), (1, 3, 22), (1, 5, 6), (1, 7, 52), (1, 8, 43), (1, 20, 4), (1, 22, 40), (2, 1, 15), (2, 5, 78), (2, 7, 82), (2, 9, 61), (2, 11, 93), (2, 15, 51), (2, 17, 39), (2, 19, 84), (2, 21, 8), (2, 25, 14), (3, 0, 1), (3, 4, 81), (3, 6, 78), (3, 8, 83), (3, 10, 5), (3, 14, 44), (3, 18, 55), (3, 24, 31), (4, 5, 37), (4, 8, 9), (4, 9, 67), (4, 13, 38), (4, 15, 50), (4, 17, 30), (4, 19, 7), (4, 22, 70), (4, 23, 78), (4, 24, 37), (4, 25, 67), (5, 0, 41), (5, 4, 64), (5, 8, 61), (5, 9, 91), (5, 10, 60), (5, 11, 100), (5, 12, 93), (5, 13, 66), (5, 15, 86), (5, 22, 1), (6, 0, 39), (6, 1, 56), (6, 2, 74), (6, 3, 50), (6, 5, 59), (8, 16, 68), (20, 25, 29)]
+  F_2 all units stacked: rank 104, target in orbit-restricted row space
+  F_3 all units stacked: rank 137, adding target gives 138, target value 1, nonzero orbits 10
+  F_3 certificate (b,c,value): [(0, 0, 1), (0, 2, 2), (0, 3, 1), (0, 5, 1), (0, 9, 2), (0, 15, 1), (3, 0, 2), (3, 6, 1), (3, 21, 1), (3, 24, 1)]
+  F_5 all units stacked: rank 108, target in orbit-restricted row space
+  F_101 single units (unit, rank, normalized witness support or None): [(1, 162, 67), (7, 162, 76), (11, 162, 88), (13, 162, 80), (17, 162, 69), (19, 162, 85), (23, 162, 70), (29, 162, 86)]
+  F_2 single units (unit, rank, normalized witness support or None): [(1, 104, None), (7, 104, None), (11, 98, None), (13, 104, None), (17, 98, None), (19, 102, 33), (23, 98, None), (29, 98, None)]
+  F_3 single units (unit, rank, normalized witness support or None): [(1, 120, 10), (7, 120, 10), (11, 118, 10), (13, 120, 10), (17, 118, 10), (19, 120, 10), (23, 118, 10), (29, 118, 10)]

@@ -1,0 +1,10 @@
+Integer affine group laws checked: 256
+Native modulus Z unit tests: 2304
+Native modulus 2 unit tests: 2304
+Native modulus 3 unit tests: 2304
+Native modulus 5 unit tests: 2304
+Hankel ranks over 2 with and without coset, respectively: (6, 3)
+Hankel ranks over 3 with and without coset, respectively: (10, 5)
+Hankel ranks over 5 with and without coset, respectively: (10, 5)
+GL2 over 3 types and maps: (10, 76)
+GL2 over 5 types and maps: (10, 184)

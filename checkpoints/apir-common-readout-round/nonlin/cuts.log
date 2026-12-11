@@ -1,0 +1,4 @@
+K_4, N=6, t=4, lengths 4,4,11,11; all 96 true edges and integral target rows
+K_5, N=10, t=6, lengths 5,5,16,16; all 320 true edges and integral target rows
+K_6, N=15, t=8, lengths 6,6,20,20; all 960 true edges and integral target rows
+K_7, N=21, t=10, lengths 7,7,25,25; all 2688 true edges and integral target rows
