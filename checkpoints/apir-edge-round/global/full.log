@@ -1,0 +1,2 @@
+n=3 records=8 fair_seeds=256 addresses_per_role=153 oriented_labelled_edges=1504 honest_seed_target_occurrences=2048 max_same_oriented_edge_multiplicity=4 integer_width=2 joint_recovery_cover=2+4 labels=8 min_width_at_least=2
+n=4 records=16 fair_seeds=65536 addresses_per_role=5817 oriented_labelled_edges=134592 honest_seed_target_occurrences=1048576 max_same_oriented_edge_multiplicity=111 integer_width=4 joint_recovery_cover=4+4 labels=16 min_width_at_least=2

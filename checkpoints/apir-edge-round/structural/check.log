@@ -1,0 +1,5 @@
+two arbitrary field-2 factor-space banks, 2500 cases: 800 members, 64 requiring both; Hall defects verified
+actual full pair/single/empty counting table: 73 cells; 64 incoming targets at one right address
+left singleton signatures collapse both frozen bits for 16 targets; integer +/-1 witnesses recover 16 independent right-only symbols
+integer alternating witness at genuine grouped-score edge: [(0, (1, 1), (2, 3), 1), (1, (1, 1), (1, 3), -1), (6, (1, 3), (2, 3), -1), (7, (1, 3), (1, 3), 1)]
+individually primitive rows: target minimum integral scaling 2; residue fields 2,3,5,7,11 checked

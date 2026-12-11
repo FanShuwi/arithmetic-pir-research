@@ -1,0 +1,3 @@
+bounded-degree crossing: H=3, all degree-2/3 ordered input pairs = 288
+distinct extracted degree-6 parameters: 48 ; two-query rational decoder checks: 1152
+T^3-T vanishes at all three base-field parameters; high-degree specialization denominators all nonzero

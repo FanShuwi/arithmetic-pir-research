@@ -1,0 +1,4 @@
+Normalized digit and Boolean valuation-footprint test: 260 signed cases, 8320 values
+Singleton-sum obstruction with arbitrary phase: 966 column/cut combinations checked
+Disjoint-slot native product majority: 540 exact complete sign tables at D=3,5
+Mixed independent-word coefficient after naive symmetric polarization at m=2,d=1: -1/12

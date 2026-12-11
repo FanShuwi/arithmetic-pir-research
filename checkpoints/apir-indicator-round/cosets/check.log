@@ -1,0 +1,2 @@
+distribution (max stacked, max pure stacked, contains simultaneous full): [((16, 16, False), 9), ((16, 16, True), 72)]
+min/max number of simultaneous full queries per coset: 0 77

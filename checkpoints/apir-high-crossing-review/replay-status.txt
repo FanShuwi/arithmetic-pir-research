@@ -1,0 +1,13 @@
+verify_high_crossing.py exit=0 agrees_with_log=true
+middle_boundary.py exit=0 agrees_with_log=true
+central_projector.py exit=0 agrees_with_log=true
+systematic_cover.py exit=0 agrees_with_log=true
+grid/audit.py exit=0 agrees_with_log=true
+grid/incidence.py exit=0 agrees_with_log=true
+bilinear/confirm.py exit=0 agrees_with_log=true
+global/check.py exit=0 agrees_with_log=true
+factor/full_offsets.py exit=0 agrees_with_log=true
+factor/cell_audit.py exit=0 agrees_with_log=true
+joint/check.py exit=0 agrees_with_log=true
+offset/check_grid.py exit=0 agrees_with_log=true
+Boundary.lean exit=0 (4.19.0; see lean.log)

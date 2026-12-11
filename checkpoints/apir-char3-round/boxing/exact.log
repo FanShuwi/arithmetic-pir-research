@@ -1,0 +1,3 @@
+positive block Fourier tests (all pads/bits at the stated sizes): 3456
+ordinary flat nonzero terms have ternary digit weight <= d at d=1..50
+honest bad letter, original flat slice: value at 0 = 1 Walsh support (index, coefficient) = [(1, 1)]

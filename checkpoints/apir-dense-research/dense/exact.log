@@ -1,0 +1,8 @@
+tail bits, nondegenerate forms / all 2 1 2 1/2
+tail bits, nondegenerate forms / all 4 28 64 7/16
+tail bits, nondegenerate forms / all 6 13888 32768 217/512
+quadratic Fourier checks over F3 132
+honest M=16 matrix update and anchor contraction 108
+native F3 full honest singleton alpha=0, polar rank=2; bare/optimal-linear-right rank 4 1 coefficients (1, 1, 1, 1)
+low-weight physical monomials, full pair bilinear Fourier submatrix 16 nonzero row combinations 4992
+all nonempty paired subsets of 8x8 Walsh over F3, rank mass 65025

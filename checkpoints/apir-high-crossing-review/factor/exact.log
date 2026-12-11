@@ -1,0 +1,3 @@
+Complete singleton-array components; vertices per component: (16, 128)
+Two-branch two-stage honest star/cross edges; rows where full queries vary: (9, 2)
+Bit-one successes over 32 possible masks; interpolation dimensions, tested polynomials: ([16, 16, 16, 16], 6, 26, 729)

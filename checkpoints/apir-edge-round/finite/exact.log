@@ -1,0 +1,2 @@
+d k = 4 2 sites= 40 undirected edges= 96 role-labeled edges= 192 targets= 16 each target multiplicity= {6} routing= 3 integer coding= 2 exact coefficient checks= 3072
+d k = 5 2 sites= 112 undirected edges= 320 role-labeled edges= 640 targets= 32 each target multiplicity= {10} routing= 3 integer coding= 2 exact coefficient checks= 20480

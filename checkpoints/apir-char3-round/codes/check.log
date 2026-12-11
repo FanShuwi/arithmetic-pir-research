@@ -1,0 +1,4 @@
+word system D 3 h 2 m 2 unknowns 20 equations 9 nonzero weights 5
+three-row formal expansions terms 41 centers 27
+signed ternary design increments bits=6 10368 nonconstant exponent digit-weight 2
+complete-vector slot permutations T=1..4, all nonzero Boolean shifts 26

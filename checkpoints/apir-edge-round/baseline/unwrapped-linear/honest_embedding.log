@@ -1,0 +1,4 @@
+n=11, 2048 genuine seed bits, 23 actual table cells encoded by 12 counts
+induced actual edges across all 2048 directions: 16
+balanced true center: (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512) disjoint reservoir planes per target: 9
+verified 16 signed certificate edges and their reverse at 8 genuine addresses

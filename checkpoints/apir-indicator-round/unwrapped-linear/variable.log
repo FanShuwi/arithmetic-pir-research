@@ -1,0 +1,3 @@
+connected 4-regular bipartite graph, 16 edges, 8 colors; each color is a 2-edge matching
+two prescribed database indices per site: [((0, 0, 0, 0), [7, 3]), ((0, 1, 0, 0), [0, 6]), ((1, 1, 0, 0), [1, 6]), ((1, 1, 0, 1), [4, 5]), ((1, 1, 1, 0), [2, 5]), ((1, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [2, 4]), ((2, 2, 1, 1), [7, 3])]
+locally selected coordinate: 4096 exact binary decodes; coordinate identities work in every field

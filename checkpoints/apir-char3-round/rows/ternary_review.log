@@ -1,0 +1,4 @@
+P=2Z^5+2Z^7, gap 2 on all ternary shifts; two repeated basis pairs, F9
+7776 signed lowering identities; 243 full mask-Mobius degree checks
+three lifts of the naive quotient first difference: [1, 0, 2]
+216 affine-section monomial checks

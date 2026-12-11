@@ -1,0 +1,5 @@
+independent full-mask bit identity 64 grid points 16 all-seed failures of the one-anchor rule at u_k=0 16 of 32
+singletons full bipartite graph, edges 4096 different unordered row pairs 6144 four-cycles 0
+two-stage interior gauge, scalar observations checked 144400
+symmetric rank-one update pairs (B,z,v) 4096 odd alternating closed-walk length 7
+three-target F3 test: target rank 3, optimal linear right rank 2 common kernel dimension 0

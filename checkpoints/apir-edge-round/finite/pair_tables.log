@@ -1,0 +1,3 @@
+singletons honest projected pair sites 65 histogram of #unordered pairs per site [(1, 32), (2, 24), (4, 8), (8, 1)]
+path honest projected pair sites 100 histogram of #unordered pairs per site [(1, 80), (2, 20)]
+all-pairs honest projected pair sites 120 histogram of #unordered pairs per site [(1, 120)]

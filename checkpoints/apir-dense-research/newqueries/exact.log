@@ -1,0 +1,6 @@
+Nontrivial exact toy BPP moment equations p,s,d,max_hidden: 1009 6 1 6 individual constraints: 195
+Raw seed choices: 5 all address targets per seed: 64 actual admissible cuts: [2, 5] wrapped words: 800
+Maximum count of nonzero root Fourier residual rows in this toy: 56
+Bit-plane aux-field exact recoveries: 1280 native F3 scalar recoveries: 640
+Single auxiliary copy, canonical trit decoded over all same inputs: 640
+F3 Frobenius obstruction: z^9 = z on all 128 public points, higher Walsh coeffs zero: 120

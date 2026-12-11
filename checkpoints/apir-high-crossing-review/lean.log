@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'MiddleBoundary.exact_distance' depends on axioms: [propext, Quot.sound]
+'MiddleBoundary.boundary_iff_ball' depends on axioms: [propext, Quot.sound]
+exit_code=0

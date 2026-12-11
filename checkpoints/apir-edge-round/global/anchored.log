@@ -1,0 +1,3 @@
+old balanced center= (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512) ; all 8 absolute addresses and 16 original undirected edges retained
+actual induced sites=98 edges=2056 role-labelled edges=4112 colors=2048; multiplicity histogram={1: 2040, 2: 8}
+32-by-64 subrectangle enforces width >= 22; fixed routing of every real edge, including both upper attachments, has load 22; exact optimum 22

@@ -1,0 +1,5 @@
+5 block bits, 6 actual records; physical raw integer query: 5*2 + 10*4=50 cells
+384 actual fair seed/target trials, two unequal native pure scales (8,3), all signed integer outputs exact
+right physical query law identical at all targets; support count: 64
+selected changed bit and sign counts: {(2, 0, -1): 192, (2, 0, 1): 192, (3, 0, -1): 180, (3, 0, 1): 180, (3, 1, -1): 12, (3, 1, 1): 12}
+projective-only coherent lift in singleton 2x2 marginals: [(1, 2, 2, 2), (2, 1, 1, 1)] distinct raw compressed addresses: 15

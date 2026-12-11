@@ -1,0 +1,4 @@
+n, indices, actual table cells, disjoint punctured planes: 6 64 13 5
+chosen planes: [(0, 1, 2, 3), (0, 4, 8, 12), (0, 7, 16, 23), (0, 11, 32, 43), (0, 13, 50, 63)]
+q_star: (32, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16)
+target-flip edge checks: 384 adjacent raw-query equalities: 320 integer coordinate comparisons per equality: 13

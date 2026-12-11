@@ -1,0 +1,4 @@
+archived center (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512)
+All 8 original absolute sites and all 16 original edges present; 7 old offsets in the 153-site translated cube;
+154 physical sites, 756 induced increasing edges, 1512 verified role-oriented edges; colors [0, 1, 2, 3, 4, 5, 6, 7]
+All endpoints of all edges backed by honest 2048-bit masks; both integer menus fixed sitewise; equal-width optimum 2 by original lower certificate.

@@ -1,0 +1,5 @@
+n,R = 4 0 systematic/boundary 11 5 integer fallback evaluations at all valid cuts 5
+n,R = 6 1 systematic/boundary 32 32 integer fallback evaluations at all valid cuts 49
+n,R = 7 1 systematic/boundary 84 44 integer fallback evaluations at all valid cuts 64
+n,R = 8 2 systematic/boundary 98 158 integer fallback evaluations at all valid cuts 333
+n,R = 9 2 systematic/boundary 276 236 integer fallback evaluations at all valid cuts 460

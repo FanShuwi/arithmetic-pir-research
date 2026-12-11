@@ -1,0 +1,3 @@
+(0, 0, 0, 0) bad nonzero ternary differences 22 exact fiber upper 3 max fiber witness [(0, 0, 0), (1, 0, 1), (2, 0, 2)] arbitrary fixed-width lower/linear upper 2 2
+(0, 0, 1, 0) bad nonzero ternary differences 26 exact fiber upper 1 max fiber witness [(0, 0, 0)] arbitrary fixed-width lower/linear upper 3 3
+(0, 0, 0, 1) bad nonzero ternary differences 8 exact fiber upper 3 max fiber witness [(0, 0, 0), (0, 0, 1), (0, 0, 2)] arbitrary fixed-width lower/linear upper 2 2

@@ -1,0 +1,9 @@
+Synthetic F3: terminal coefficient / fixed-second public / fixed-first tail ranks: [6, 16, 16]
+Integer support-center comparisons, n=4 R=2 ell=2,3: 8192
+Integer signed-core contractions, n=5 |P|=3 R=2: 256
+Two-block slice grid: local label counts and ranks in F2,F3,F5: (7, 11, [77, 77, 77])
+Deleted-zero-address columns, branch and prime: 2 97 24
+Deleted-zero-address columns, branch and prime: 2 193 24
+Deleted-zero-address columns, branch and prime: 3 97 44
+Deleted-zero-address columns, branch and prime: 3 193 44
+Same-parity terminal slice model, difference rank: 22

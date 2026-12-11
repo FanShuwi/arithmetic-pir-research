@@ -1,0 +1,5 @@
+field F3^6, nonzero inverse tests=728; metadata (element ids, relative degrees)=[(129, 2), (144, 3)]; tower basis=[1, 129, 144, 95, 381, 200]
+Moore round trips=729; all 64 bit-plane packs recovered
+opaque field two-record tests=128, both marginals uniform on 32 physical queries, honest-cut counts={0: 112, 1: 8, 2: 8}
+p=3, logical d=2, D=7, all lower moments zero; normalization=645120, forced divisor=9
+p=5, logical d=2, D=11, all lower moments zero; normalization=81749606400, forced divisor=25

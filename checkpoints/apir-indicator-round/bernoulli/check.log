@@ -1,0 +1,6 @@
+selected-color site width lower bound histogram F2: [(0, 1), (2, 8), (3, 8), (6, 16), (8, 48), (12, 64), (13, 16), (14, 64), (15, 18)]
+fixed S vector (16, 9) seeds 65536 full joint address support 243
+per-target conditional support sizes (+,-): [[243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243], [243, 243]]
+common sites permitting both signs for every target 243
+multiplicities (number of addresses for each value): [(266, 80), (267, 80), (268, 40), (281, 32), (285, 10), (334, 1)]
+joint marginals compared for each target; all 1048576 seed/target signs and row differences verified

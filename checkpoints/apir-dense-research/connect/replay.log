@@ -1,0 +1,6 @@
+n=4 forced two late-stage dictionaries, both branches, all 8 coordinate 3-faces at SAME complete first query, round-trip branch walks 16
+binary stages / ternary stages raw scalar counts: (16, 1360) (192, 193728)
+n=6 oriented 3-face checks over F3: rows 160 rank 42 low-weight side information 22 recovered coordinates 64
+one honest 8-cycle, all 6561 ternary databases: raw target-row rank 8, constructed two-sided scalar transport width 1 at every vertex, exact on the cycle
+G=Z4 x Z3, |G|=12, 2 blocks of 4 flexible bits, one signed anchor pair: flips [0, 3, 1, 2] [6, 4, 5] different local keys 4 2 all signed integer bucket sums zero; target value +1
+F3 full per-coordinate keys, genuine interior masks [8,9,8,9], 8-point signed middle input: both full histograms vanish

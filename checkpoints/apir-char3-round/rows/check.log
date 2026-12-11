@@ -1,0 +1,6 @@
+F3(T) symbolic-rank check, all 127 nonempty subgraphs of K2,3 + one parallel edge
+target-edge tests: 448 symbolic coloops: 393 additional coefficient-expansion successes: 55
+honest-address table check: 64 covers x 64 targets
+diagonal actual named projection-table sizes: (8, 8)
+mixed cover actual named projection-table sizes: (16, 12)
+full actual named projection-table sizes: (64, 8)

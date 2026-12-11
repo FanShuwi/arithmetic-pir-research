@@ -1,0 +1,8 @@
+all 19683 physical queries F2-rank histogram c= 0 [18, 9, 0, 216, 252, 0, 0, 144, 1044, 1008, 720, 1440, 5904, 288, 3600, 0, 5040]
+all 19683 physical queries F2-rank histogram c= 1 [18, 9, 378, 0, 90, 0, 0, 288, 1800, 648, 1872, 864, 5256, 3384, 504, 288, 4284]
+constant queries, colors 0 1 full-rank count 81 first 1
+constant queries, colors 0 2 full-rank count 81 first 2
+constant queries, colors 1 0 full-rank count 63 first 1
+constant queries, colors 1 2 full-rank count 81 first 1
+first forced-row certificate q, constant parameters, bitmask rows, count: (4482, (0, 0, 1, 0, 2), [97, 146, 148, 104, 22, 41, 73, 134]) 81
+own-color integer weight sum / best odd subcube (dimension,table tuple,mask,three weights): 810 (3, (0, 0, 1, 0, 2), 7, [3, 2, 3])

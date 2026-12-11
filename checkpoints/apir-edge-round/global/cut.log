@@ -1,0 +1,5 @@
+n=3 true singleton cell count=7, left=2, right=4, distinct_targets=8, verified role occurrences=16, optimal integer and nonlinear uniform width on this induced graph=2
+n=4 true singleton cell count=9, left=4, right=4, distinct_targets=16, verified role occurrences=32, optimal integer and nonlinear uniform width on this induced graph=2
+n=8 true singleton cell count=17, left=16, right=16, distinct_targets=256, verified role occurrences=512, optimal integer and nonlinear uniform width on this induced graph=8
+n=11 true singleton cell count=23, left=32, right=64, distinct_targets=2048, verified role occurrences=4096, optimal integer and nonlinear uniform width on this induced graph=22
+n=12 true singleton cell count=25, left=64, right=64, distinct_targets=4096, verified role occurrences=8192, optimal integer and nonlinear uniform width on this induced graph=32

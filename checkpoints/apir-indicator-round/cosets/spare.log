@@ -1,0 +1,4 @@
+marginal right inverse: all 81 entries of identity verified
+affine coset 0 full mod-2 rank counts over 81 true lifts {(False, 0): 36, (False, 1): 36, (True, 0): 24, (True, 1): 24}
+affine coset 1 full mod-2 rank counts over 81 true lifts {(False, 0): 36, (False, 1): 36, (True, 0): 24, (True, 1): 24}
+exact trit column identities, counting both algebraic signs: 165888

@@ -1,0 +1,103 @@
+
+baseline/unwrapped-linear/honest_embedding.py
+n=11, 2048 genuine seed bits, 23 actual table cells encoded by 12 counts
+induced actual edges across all 2048 directions: 16
+balanced true center: (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512) disjoint reservoir planes per target: 9
+verified 16 signed certificate edges and their reverse at 8 genuine addresses
+
+baseline/unwrapped-linear/variable.py
+connected 4-regular bipartite graph, 16 edges, 8 colors; each color is a 2-edge matching
+two prescribed database indices per site: [((0, 0, 0, 0), [7, 3]), ((0, 1, 0, 0), [0, 6]), ((1, 1, 0, 0), [1, 6]), ((1, 1, 0, 1), [4, 5]), ((1, 1, 1, 0), [2, 5]), ((1, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [2, 4]), ((2, 2, 1, 1), [7, 3])]
+locally selected coordinate: 4096 exact binary decodes; coordinate identities work in every field
+
+global/full.py
+n=3 records=8 fair_seeds=256 addresses_per_role=153 oriented_labelled_edges=1504 honest_seed_target_occurrences=2048 max_same_oriented_edge_multiplicity=4 integer_width=2 joint_recovery_cover=2+4 labels=8 min_width_at_least=2
+n=4 records=16 fair_seeds=65536 addresses_per_role=5817 oriented_labelled_edges=134592 honest_seed_target_occurrences=1048576 max_same_oriented_edge_multiplicity=111 integer_width=4 joint_recovery_cover=4+4 labels=16 min_width_at_least=2
+
+global/cut.py
+n=3 true singleton cell count=7, left=2, right=4, distinct_targets=8, verified role occurrences=16, optimal integer and nonlinear uniform width on this induced graph=2
+n=4 true singleton cell count=9, left=4, right=4, distinct_targets=16, verified role occurrences=32, optimal integer and nonlinear uniform width on this induced graph=2
+n=8 true singleton cell count=17, left=16, right=16, distinct_targets=256, verified role occurrences=512, optimal integer and nonlinear uniform width on this induced graph=8
+n=11 true singleton cell count=23, left=32, right=64, distinct_targets=2048, verified role occurrences=4096, optimal integer and nonlinear uniform width on this induced graph=22
+n=12 true singleton cell count=25, left=64, right=64, distinct_targets=4096, verified role occurrences=8192, optimal integer and nonlinear uniform width on this induced graph=32
+
+global/floor.py
+2 rational tetrahedron duals with denominator 2; 160 group/address pairs have nonintegral coordinates; all 2048 actual edges passed exact integral floor differences
+
+global/extend_eight.py
+archived center (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512)
+All 8 original absolute sites and all 16 original edges present; 7 old offsets in the 153-site translated cube;
+154 physical sites, 756 induced increasing edges, 1512 verified role-oriented edges; colors [0, 1, 2, 3, 4, 5, 6, 7]
+All endpoints of all edges backed by honest 2048-bit masks; both integer menus fixed sitewise; equal-width optimum 2 by original lower certificate.
+
+global/anchored.py
+old balanced center= (1024, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512, 512) ; all 8 absolute addresses and 16 original undirected edges retained
+actual induced sites=98 edges=2056 role-labelled edges=4112 colors=2048; multiplicity histogram={1: 2040, 2: 8}
+32-by-64 subrectangle enforces width >= 22; fixed routing of every real edge, including both upper attachments, has load 22; exact optimum 22
+
+finite/gadget.py
+d k = 4 2 sites= 40 undirected edges= 96 role-labeled edges= 192 targets= 16 each target multiplicity= {6} routing= 3 integer coding= 2 exact coefficient checks= 3072
+d k = 5 2 sites= 112 undirected edges= 320 role-labeled edges= 640 targets= 32 each target multiplicity= {10} routing= 3 integer coding= 2 exact coefficient checks= 20480
+
+finite/pair_tables.py
+singletons honest projected pair sites 65 histogram of #unordered pairs per site [(1, 32), (2, 24), (4, 8), (8, 1)]
+path honest projected pair sites 100 histogram of #unordered pairs per site [(1, 80), (2, 20)]
+all-pairs honest projected pair sites 120 histogram of #unordered pairs per site [(1, 120)]
+
+finite/nonlinear_cert.py
+Boolean scalar arbitrary local answers: 137 databases, 96 edges, 5728 variables, 40704 clauses
+RUP additions independently checked: 2144 ; empty clause verified
+
+construction/check.py
+5 block bits, 6 actual records; physical raw integer query: 5*2 + 10*4=50 cells
+384 actual fair seed/target trials, two unequal native pure scales (8,3), all signed integer outputs exact
+right physical query law identical at all targets; support count: 64
+selected changed bit and sign counts: {(2, 0, -1): 192, (2, 0, 1): 192, (3, 0, -1): 180, (3, 0, 1): 180, (3, 1, -1): 12, (3, 1, 1): 12}
+projective-only coherent lift in singleton 2x2 marginals: [(1, 2, 2, 2), (2, 1, 1, 1)] distinct raw compressed addresses: 15
+
+structural/verify.py
+two arbitrary field-2 factor-space banks, 2500 cases: 800 members, 64 requiring both; Hall defects verified
+actual full pair/single/empty counting table: 73 cells; 64 incoming targets at one right address
+left singleton signatures collapse both frozen bits for 16 targets; integer +/-1 witnesses recover 16 independent right-only symbols
+integer alternating witness at genuine grouped-score edge: [(0, (1, 1), (2, 3), 1), (1, (1, 1), (1, 3), -1), (6, (1, 3), (2, 3), -1), (7, (1, 3), (1, 3), 1)]
+individually primitive rows: target minimum integral scaling 2; residue fields 2,3,5,7,11 checked
+
+honest/center_star_check.py
+1024 honest seed-star edges verified, every eligible lookup constant on each J-fiber.
+Projected kernel dimensions over F3 for the two active colors: [4, 8]; claimed minimum 4.
+
+honest/alphabet.py
+Native alphabet F5 with unrestricted symbol coding, 5^4 databases, 4 targets, all 16 integer-count seeds: 40000 restored. Both old physical address marginals match. Each reply is 7 five-symbols for 10 trits.
+
+matrix/check.py
+two roles, N=4, two public singleton tables of two cells each
+seed count 16, physical addresses per role 15
+multiplicities: {1: 14, 2: 1}
+honest events per target 16 all four marginal tables agree
+unseparated-port offending cycle, vertex addresses with roles:
+0 (1, 1, 1, 1) seed 6
+1 (2, 1, 2, 1) seed 7
+0 (2, 0, 1, 1) seed 5
+1 (1, 0, 1, 0) seed 1
+0 (1, 1, 1, 1) seed 9
+four edge colours: 0,1,2,3; integrated parity syndrome 15
+two ports where needed: edges 64 port vertices 32
+native-field signed-decoding equalities 46208 on all x in F2,F3,F5
+total rational variable-port capacity 9/4 folded-direction overlaps [Fraction(9, 4), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+two parallel edges with distinct colours: syndrome 3
+
+lift/check.py
+free bits=3, table size=1: 153 honest tables, 752 edges, radius=1, maximum ball=17, all 1504 orientations covered
+free bits=3, table size=2: 255 honest tables, 1024 edges, radius=3, maximum ball=185, all 2048 orientations covered
+All decoder tables with two arbitrary three-bit database functions: {'unbalanced': 1944, 'balanced': 4608}
+
+algebra/check.py
+n, labels, whole tables, interactions = 8 256 13 2
+integer-coordinate dictionary size = 33
+d_s = 67 monomials by degree = [1, 8, 28, 24, 6, 0, 0, 0, 0]
+ranks mod 2,3,7 = [67, 67, 67]
+honest star centers checked = 1, orientation counts = [128, 128]
+greedy translates = 8 [0, 85, 170, 255, 5, 80, 10, 160]
+exact integer recoveries = 256 ; each also compared mod 2,3,7
+
+All portable checks passed.

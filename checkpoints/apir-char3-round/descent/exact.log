@@ -1,0 +1,6 @@
+F81: verified all 80 inverses; 16 candidate labels
+64 original edges; 16384 edge/slot decodings; 32768 exact column identities
+8192 distinct addresses/side and target; equal exact target marginals
+16384 native F9 decodings in the split auxiliary tensor algebra
+16 genuinely failing candidates; 1166 nonidentity paired slots
+PASS

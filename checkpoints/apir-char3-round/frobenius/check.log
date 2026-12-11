@@ -1,0 +1,5 @@
+g(Z)=(Z+1)^2. Ordinary degree-six roots of T^9+2T^3+T: 6 example: 37
+H=2 all one-record native databases: {'small': 9, 'individual': 714, 'lcm': 6} distinct specialized values: 708
+bad high-degree input repaired: 37 (38, 'lcm')
+All nonzero operators of order <=2 on these parameters: 18408
+native two-address example: every target/seed recovers; both marginals agree

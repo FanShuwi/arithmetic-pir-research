@@ -1,0 +1,7 @@
+n, labels, whole tables, interactions = 8 256 13 2
+integer-coordinate dictionary size = 33
+d_s = 67 monomials by degree = [1, 8, 28, 24, 6, 0, 0, 0, 0]
+ranks mod 2,3,7 = [67, 67, 67]
+honest star centers checked = 1, orientation counts = [128, 128]
+greedy translates = 8 [0, 85, 170, 255, 5, 80, 10, 160]
+exact integer recoveries = 256 ; each also compared mod 2,3,7

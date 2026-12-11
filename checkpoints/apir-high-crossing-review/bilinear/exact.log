@@ -1,0 +1,8 @@
+actual n=2, M=4, all 4096 (alpha,u,beta) configurations; primitive identities: 16384
+full honest subchannel, one label, n=3, M=8, eta weight / components: 1 4
+full honest subchannel, one label, n=3, M=8, eta weight / components: 2 4
+full honest subchannel, one label, n=3, M=8, eta weight / components: 3 2
+untwisting test m=5, s=2, chirp flattening rank over F3: 16 / 16
+raw target coefficient rank / optimal second rank for actual chirped band: 6 1
+gated two-seed projection sanity check n_tail=4,k=3, rank (abstract quotient test): 7
+ternary physical masks; two probes each with both Eisenstein coordinates; checks: 5000 nonzero projections: 5000 true cuts: [0, 1, 2, 3]

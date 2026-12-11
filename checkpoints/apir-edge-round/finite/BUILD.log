@@ -1,0 +1,9 @@
+$ /workspace/pir-dec03/pir-mathlib/lakew env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+exit 0
+$ /workspace/pir-dec03/pir-mathlib/lakew env lean /workspace/apir-edge-round/finite/NoWidthOne.lean
+'no_width_one' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+exit 0
+$ /workspace/pir-dec03/pir-mathlib/lakew env lean /workspace/apir-edge-round/finite/ProjectiveSupport.lean
+'projective_support_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+exit 0

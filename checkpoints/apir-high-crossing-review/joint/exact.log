@@ -1,0 +1,12 @@
+branch, raw coordinates each stage, actual cycle vertices and edge targets: 2 (9, 522) 4 4 [0, 4, 5, 1, 3, 7, 6, 2]
+branch, raw coordinates each stage, actual cycle vertices and edge targets: 3 (72, 32904) 4 4 [0, 4, 5, 1, 3, 7, 6, 2]
+second bit proof including wraps: 240 cases
+three-bit target functions, all degree<=2, excluded: 128 128
+signed pair source contractions: 8
+two-pair middle kernel integer costs: 128 column contractions verified
+common-star actual branch-edge checks and binary nonzero-row address recovery: 16
+systematic exact (n,R,good,all): 4 0 11 16
+systematic exact (n,R,good,all): 5 0 26 32
+systematic exact (n,R,good,all): 6 1 32 64
+systematic exact (n,R,good,all): 7 1 84 128
+systematic outside-middle integer contractions: 3732

@@ -1,0 +1,4 @@
+two-branch complete-offset column restrictions constant or unary: 3168
+full-offset pointer correction, nonzero row/seed pairs: 24
+pure middle anchor/unit-tail evaluations: 256 native F3, ternary coefficients all zero
+standalone full singleton graph components: 16 sizes [128]

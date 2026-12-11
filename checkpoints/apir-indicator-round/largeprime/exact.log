@@ -1,0 +1,7 @@
+p=3: 3 full formal translates after two-slot substitution, gap >= 2; two-row product term total 12 digit sum 2 coefficient 1
+p=5: 5 full formal translates after two-slot substitution, gap >= 4; two-row product term total 30 digit sum 2 coefficient 1
+p=7: 7 full formal translates after two-slot substitution, gap >= 6; two-row product term total 56 digit sum 2 coefficient 1
+p=11: 11 full formal translates after two-slot substitution, gap >= 10; two-row product term total 132 digit sum 2 coefficient 1
+p=13: 13 full formal translates after two-slot substitution, gap >= 12; two-row product term total 182 digit sum 2 coefficient 1
+p=17: 17 full formal translates after two-slot substitution, gap >= 16; two-row product term total 306 digit sum 2 coefficient 1
+p=19: 19 full formal translates after two-slot substitution, gap >= 18; two-row product term total 380 digit sum 2 coefficient 1
