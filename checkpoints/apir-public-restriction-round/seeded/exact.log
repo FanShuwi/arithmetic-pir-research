@@ -1,0 +1,6 @@
+N,K,b,W-seed field degree,R-seed field degree: 256 224 102 256 512
+true fixed-left star: 224 neighbors; h=4, distinct two-sums in original catalog: 50402
+all physical integer target coefficients on true star: 57344
+coordinate rank modulo old edge space 204 on all 224 honest edges; checked all 224 alternative old lifts
+dense killing old left row rank modulo old edge space 204 on all 224 honest edges; checked all 448 alternative old lifts
+chosen sketch kernel codimension 204 (seed-dependent restriction, outside theorem)

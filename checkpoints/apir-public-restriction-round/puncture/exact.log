@@ -1,0 +1,4 @@
+compound basis matching 3 56 unusable principal minors 54 all target selection probabilities 3/8
+true target/seed edges 4096 unrestricted d [(2, 96), (3, 1664), (4, 2336)]
+named uniform marginal sizes [256, 256, 256, 256, 256, 256, 256, 256] integer physical coefficient checks 32768
+removing changing Y columns yields equal banks; individual Y-block cuts preserve two independent targets on all their edges
