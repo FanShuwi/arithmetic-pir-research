@@ -1,0 +1,3 @@
+single-cut h: 4 integer coefficients by (role, subset-size): [(0, 0, 3), (0, 1, 2), (0, 2, 1), (1, 0, -3), (1, 1, 1)] evaluated 81 type patterns.
+native trit bit difference: verified 41472 raw boundary patterns.
+synchronized three-phase h: 4 integer terms 316 max key support 1 evaluated 256 type patterns.

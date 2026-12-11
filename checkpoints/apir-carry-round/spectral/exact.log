@@ -1,0 +1,3 @@
+Primitive order-16 test over the integers: 4 overlapping names, 16 true wrapped edges
+10 weighted tensor pairings zero; target coefficient (0, 0, 1, 0, 0, 0, 0, 0)
+Three-axis sharp boundary: 8 Walsh identities; integer scale 8

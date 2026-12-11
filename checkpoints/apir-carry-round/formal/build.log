@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling TwoPhase.lean with lake env lean
+'TwoPhase.no_two_weight_spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPhase.contrast_zero' depends on axioms: [propext, Quot.sound]
+'TwoPhase.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPhase.left_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPhase.right_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPhase.spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoPhase.sum_linearity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_code=0
+Compiling TwoDiagonals.lean with lake env lean
+'TwoDiagonals.mixed_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_code=0

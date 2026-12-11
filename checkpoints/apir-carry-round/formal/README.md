@@ -1,0 +1,9 @@
+# Two independent weighted low-degree banks on one Boolean cube
+
+`TwoPhase.no_two_weight_spike` rules out writing the indicator of the all-zero point as a sum of two expressions over any field. The left expression consists of a separable weight times an arbitrary linear combination of tensor monomials, each with fewer supported axes than the number reserved to the left. The right expression is defined independently, using the complementary reserved axes. The weight for a reserved side must be nonzero at bit one, on that side's reserved axes. Monomial factors on the support are arbitrary unary functions.
+
+The proof uses the same tensor contrast on every term. On each reserved axis with weight g it takes values g(1), −g(0). A monomial independent of that axis pairs to zero after weighting, while the spike pairs to a product of nonzero g(1). This works also in characteristic two and for constant weights. Choosing d_L+1 and d_R+1 reserved axes suffices for the corresponding multilinear degrees. Other outside coordinates may be fixed first. The formal theorem requires precisely the separable weights and support bounds stated; no claim about which genuine protocol grids meet those conditions is implied by the Lean file.
+
+On the archived machine use `./verify.sh`. For another Mathlib 4.19.0 workspace, set LAKE_WRAPPER to a wrapper dispatching Lake in that environment, or run `lake env lean /absolute/path/TwoPhase.lean` from that workspace. `build.log` contains the actual version, exit code and axiom audit. No new project dependency is required.
+
+`TwoDiagonals.mixed_entry` verifies the field-level cancellation used to bound the ranks of arbitrary asymmetric static selector matrices behind one local phase. The file imports the two tactic modules it uses. The rank, counting and asymptotic statements are proved in `../mixed-phase/RESULT.md`.

@@ -1,0 +1,4 @@
+ordinal gaps, off target: [(-3, 116), (0, 532), (3, 120)]
+ordinal gaps, on target: [(-2, 91), (1, 165)]
+all 64 physical roots, 4 targets, 4 columns; prime-power checks: 5120
+24 period-three Newton sections, precision 1..8; highest coefficient valuation exact

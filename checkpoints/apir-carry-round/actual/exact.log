@@ -1,0 +1,7 @@
+b, labels, torus modulus, valid cuts, physical coordinate checks: 3 4096 32 30 960
+representative real keys (target is last in each row): [[4, 5, 0, 7], [2, 1, 0, 7], [4, 5, 0, 7], [4, 5, 0, 7]]
+Q ranks: 200 201
+actual archived bank: 339 rows on 256 real columns, zero integer dot products; target -216 nonzero columns 174 max absolute 10068
+verified 768 native mod-3 unit-coordinate differences
+all-zero target-key state, one cut / all cuts: 0 6
+split-symbol rows on obstruction, all cuts, integer order: 1

@@ -1,0 +1,4 @@
+True moment directions: 10 modulus: 16 wrapped honest edges: 32 exact column-phase checks: 2048
+Whole-edge channel choices: 32768 edges, 3 channels; common sites (0, 0, 0, 1) (0, 0, 0, 0) common targets [4, 5, 6]
+mostly inactive good 32 active 3 ranks (32, 32) active by shift [3, 3, 3] largest inactive coset occupancy 4
+mostly active, irregular diagonal good 21 active 21 ranks (32, 15) active by shift [10, 10, 16] largest inactive coset occupancy 0
