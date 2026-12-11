@@ -1,0 +1,4 @@
+p=2, k=1..256 and 1024: full Lucas gate, integral Newton weights, pure target scale; at 1024 gate degree 31, weight degree 32
+p=2, general scalar gate: all binomial basis functions through degree 51 periodic on the tested interval
+p=3, k=1..256 and 1024: full Lucas gate, integral Newton weights, pure target scale; at 1024 gate degree 26, weight degree 37
+p=3, general scalar gate: all binomial basis functions through degree 51 periodic on the tested interval

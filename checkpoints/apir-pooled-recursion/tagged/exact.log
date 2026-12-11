@@ -1,0 +1,6 @@
+m=2, M=1,3,9: translation ranks M(3m-2), difference ranks one less
+m=3, M=1,3,9: translation ranks M(3m-2), difference ranks one less
+m=4, M=1,3,9: translation ranks M(3m-2), difference ranks one less
+m=7, M=1,3,9: translation ranks M(3m-2), difference ranks one less
+m=2, M=2: 256 whole-query seeds, 4096 true edges, 65536 integral column equalities, every left marginal is uniform
+m=2, M=3: 4096 whole-query seeds, 98304 true edges, 2359296 integral column equalities, every left marginal is uniform
