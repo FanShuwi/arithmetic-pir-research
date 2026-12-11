@@ -1,0 +1,12 @@
+Incidence lowering: 2072 exact comparisons over F3
+Honest star: one left address, 56 distinct right addresses, 56 labels
+Cube: integer alternating incidence sum vanishes; F3 rank 7; all eight deletions have rank 7
+Actual rainbow cycle; columns are zero-based target, binary seed, ternary seed, right binary and ternary address codes:
+28 0 0 213 8002347171150
+29 48 7154915071824 213 8002347171150
+33 48 7154915071824 217 8017313081157
+32 0 1970583228 217 8017313081157
+44 0 1970583228 230 11016866764881
+43 48 4144237069248 230 11016866764881
+47 48 4144237069248 234 11029862096028
+48 0 0 234 11029862096028

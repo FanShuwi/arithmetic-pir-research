@@ -1,0 +1,22 @@
+# What a short answer forces about the actual distribution of each complete query
+
+Let H(A,B) count distinct database coordinates with at least one honest query pair in A×B. A preimage seed of each chosen true edge can be fixed for the counting argument. Consequently H(A,B) ≤ |A|l + |B|r for native fixed-width answers l and r even with arbitrary nonlinear decoding. Give the database all field values independently; the tuple of table answers must distinguish every assignment to the caught coordinates. The client and servers in the protocol are unchanged throughout.
+
+Write μ,ν for the original, target-independent whole-query marginal laws. Fix a deterministic set A of s left names, of mass τ=μ(A). For each i let B_i(A) be the right names adjacent to A in the *actual support for i*. The joint probability of the left query landing in A is τ. Whenever that occurs the right query is in B_i(A), whence ν(B_i(A))≥τ. Draw t independent samples from ν for the right table. The probability it misses all these neighbors is at most (1−τ)^t. Expectations of the indicators for distinct i add even when correlated. Deduplicating the right table can only decrease the cost. Thus for every s,t and either choice of roles,
+
+    N[1−(1−μ(A))^t] ≤ sl + tr.                                      (1)
+
+No privacy is asserted after fixing A or any native random input. Taking A to be the s most probable complete queries gives a bound on their **total** mass. For 1≤l,r≤N/8 set s=floor(N/(4l)), t=floor(N/(4r)). Their combined reply cost is at most N/2. Hence τ≤1−2^(−1/t)≤ln(2)/t≤8 ln(2) r/N. If the support had at most s points, (1) with its entire support would contradict τ=1, so the top s points exist. Every atom outside those points has probability at most τ/s≤64 ln(2) lr/N². This proves the following finite-field statement:
+
+* Outside a set of μ-mass at most 8 ln(2) r/N, all left probabilities are at most 64 ln(2) lr/N².
+* Outside a set of ν-mass at most 8 ln(2) l/N, all right probabilities obey the same pointwise bound.
+
+Equivalently trim that much mass without renormalizing. The min-entropy of each remaining subprobability measure is at least 2 log₂ N−log₂(lr)−log₂(64 ln 2). In particular, for polylogarithmic downloads even a highly nonuniform protocol must distribute essentially all of each marginal over N²/polylog(N) or more physical names. Very rare long-address outliers alone cannot produce this distribution. See [the sampling proof](../threshold/THRESHOLD.md) for the complementary asymmetric support-size bound. Neither inequality selects a bad prime from the circuit beyond what already follows by considering the actual marginals of each prime independently.
+
+## Which purely fair-bit graphs may change with the field?
+
+With no native randomness or division/zero tests, fix N, target, and all fair bits. Evaluate the query generator over the integers. Each honest edge over characteristic p is the componentwise reduction of that specific integer edge. At fixed N there are finitely many integral endpoint names. For each unequal pair of names of the same role choose a coordinate with nonzero difference. All primes outside the divisors of the product of these differences are injective on the names in both roles (empty product 1). Hence every such characteristic has the same colored support and seed multiplicities as the integer one. At the remaining primes the graph is its actual image after endpoint identifications; projecting a witnessing table cannot lose its labels and can decrease its cost. This proves possible improvement only via identifications for the pure-bit-randomness case. If the entire transmitted tuple is literally bits accepting the same values over the integers, there are no identifications in any field, even after an injective bit-string packing. The claim is about physical names. Merely having fair random input wires does not ensure the output names are bits. Query generators using native randomness require their actual laws at each field.
+
+## Finite check
+
+Run the adjacent Python script. It computes (1) with exact fractions by tracing *unmodified* honest seeds for the masked matrix protocol with a public three-to-one refinement of its query names. The unrefined masked matrix and its exact optimum are proved in [the unrefined protocol](../classic/CLASSIC.md). The additional nonuniform bit is only a fixture for checking the inequality and the counting of repeated witnesses.
