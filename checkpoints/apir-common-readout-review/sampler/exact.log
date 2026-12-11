@@ -1,0 +1,4 @@
+prime 2 states 16 slots 16 observed multipliers (1, 1) fixed-address slots (4, 4)
+prime 3 states 48 slots 64 observed multipliers (2, 2) fixed-address slots (0, 0)
+prime 5 states 480 slots 512 observed multipliers (2, 2) fixed-address slots (0, 0)
+CRT 2x3: 1,024 independent slot pairs per target; full two-sided laws agree on 768 named matrices. Two distinct targets, all physical slot pairs checked.

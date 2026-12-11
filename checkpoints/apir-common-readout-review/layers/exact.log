@@ -1,0 +1,2 @@
+F3 character evaluation, two-set slice: 243 masks, 10 physical rows, 2 characters x 5 label features; exact expected squared Gram error 5
+CRT m=30, residue shifts [1, 16, 21, 25]: signed path reproduces both zero endpoints in all 240 unit/scalar images, including degenerate images
