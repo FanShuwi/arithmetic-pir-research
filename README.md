@@ -2,6 +2,8 @@
 
 Private working archive for the cyclotomic constructions. The earlier interpolation-based paper remains separate in [`arithmetic-pir`, v0.1.5](https://github.com/FanShuwi/arithmetic-pir/tree/v0.1.5).
 
+For the current research and reproducible results, start with the [checkpoint index](checkpoints/README.md).
+
 | Snapshot | Total communication in native field elements | Status |
 | --- | --- | --- |
 | Subcubic | $2^{\Theta((\log\log N)^2\log\log\log N)}$ for the allocated messages | Current result; independently checked. [Proof](arithmetic-pir-subcubic.md) · [PDF](arithmetic-pir-subcubic.pdf) · [Checks](verify_subcubic_pir.py) · [Audit and generator corrections](SUBCUBIC-AUDIT.md) |

@@ -1,0 +1,14 @@
+phase 0 true insertion seed 0 integer query (0, 0, 0, 0, 0, 0, 0, 0, 0) target histogram (0, 0)
+phase 1 true insertion seed 113 integer query (4, 3, 1, 3, 1, 1, 3, 4, 0) target histogram (1, 0)
+phase 2 true insertion seed 118 integer query (5, 3, 2, 3, 2, 2, 3, 5, 0) target histogram (0, 1)
+off-target phase 1 pairs: [((0, 0), 1), ((1, 1), 14)]
+degree one signed readout r-s recovers on the three real insertions at this n; all 243 lookup vectors obey entry sign symmetry
+Original six-bit single lowering; true seed b=0, target 63, left query all-zero.
+  actual column 63 common left bins (0,0), right bins (1, 0)
+  actual column 7 common left bins (0,0), right bins (6, 0)
+  actual column 13 common left bins (0,0), right bins (1, 4)
+  degree 4 rational original/augmented ranks 15 16 integer unit membership False
+  degree 5 rational original/augmented ranks 18 18 integer unit membership True
+F81 normal basis [4, 28, 40, 49] project(1)=1; 3 nonconstant genuine lookup vectors tested on all 256 final names under rotation.
+All 16 subset-seed, target and column triples on the invariant-record cube verified on both endpoints; nonempty-name counts vanish mod 2.
+This archived-algebra one-step example has only two invariant records and supplies no rate lower bound by itself.

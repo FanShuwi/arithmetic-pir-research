@@ -1,0 +1,3 @@
+real seed/target/column triples inspected 32
+projection, seed, i, z, A, rotate(A), coefficients: ((1, 0, 0, 1), (0,), 0, 255, 3, 6, 0, 1)
+projection, seed, i, z, integer hist, expected empty-bin residue: ((1, 0, 0, 1), (0,), 255, 255, (114, 65), (0, 0))

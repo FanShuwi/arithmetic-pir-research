@@ -1,0 +1,9 @@
+Python 3.12.14, SymPy 1.14.0
+PASS core/verify_paths.py -> core/verify_paths.log
+PASS symmetry/check.py + symmetry/cyclic.py -> symmetry/exact.log
+PASS core/projection.py -> core/projection.log
+PASS actual/native_torsion.py -> actual/native_torsion.log
+PASS paths/check.py -> paths/exact.log
+PASS freedom/verify.py -> freedom/exact.log
+PASS growthrank/averaging.py -> growthrank/averaging.log
+All seven finite output comparisons passed.

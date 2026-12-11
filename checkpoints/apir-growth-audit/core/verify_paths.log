@@ -1,0 +1,4 @@
+six-bit zero-mask insertion, modulus 3 path labels [] cut size 4
+six-bit zero-mask insertion, modulus 4 path labels [13] cut size 0
+six-bit zero-mask insertion, modulus 5 path labels [7] cut size 0
+all 64 integer column coefficients checked for the mod-3 cut; mod-4, mod-5 paths independently retraced

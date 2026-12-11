@@ -1,0 +1,5 @@
+Actual count witnesses for every element of S and each target absent: 108 orders: 27 4
+degree 0 mod-2 admissible true edges 0 / 108
+degree 1 mod-2 admissible true edges 92 / 108
+degree 2 mod-2 admissible true edges 108 / 108
+joint coefficient degree in the two target bits at an attained center: 2 ; all 16 odd-group averaged matrix entries match the identity
