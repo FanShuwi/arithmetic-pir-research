@@ -1,0 +1,5 @@
+n=4, degree<=1, independent target evaluations=5, ranks=[5, 5, 5, 5]
+n=6, degree<=2, independent target evaluations=22, ranks=[22, 22, 22, 22]
+n=7, degree<=3, independent target evaluations=64, ranks=[64, 64, 64, 64]
+19683 ternary encoders examined; optimum joint success=1/3
+anchored slice: 7 independent ternary targets, 224 target/seed incidences, conditional mass=1/4

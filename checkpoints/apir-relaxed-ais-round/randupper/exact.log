@@ -1,0 +1,9 @@
+F_2^7, N=3: low-degree samples 2/128, 3072 target/seed paths, 48 pessimistic fallback errors, exact marginals
+F_3^2, N=3: low-degree samples 9/9, 216 target/seed paths, 0 pessimistic fallback errors, exact marginals
+F_3^5, N=2: low-degree samples 3/243, 1944 target/seed paths, 24 pessimistic fallback errors, exact marginals
+1 binary phases: 4 subset terms, 4 distinct test points, all 2 velocity projections vanish, target survives
+2 binary phases: 16 subset terms, 15 distinct test points, all 4 velocity projections vanish, target survives
+3 binary phases: 256 subset terms, 153 distinct test points, all 8 velocity projections vanish, target survives
+4 binary phases: 65536 subset terms, 5817 distinct test points, all 16 velocity projections vanish, target survives
+F_101, 8 residues, two 6-bit blocks, degree 3: 72 raw moments differ from cube average yet are residue-independent
+global unary lift and finite difference: 1176 monomial/low-moment equations vanish, degree-6 target moment normalizes to 1

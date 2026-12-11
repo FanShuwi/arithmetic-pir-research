@@ -1,0 +1,5 @@
+F_2^1, cap=2, m=3, flagged=2/2 per sample, exact worst failure=0, queries TV=0
+F_2^2, cap=2, m=3, flagged=4/4 per sample, exact worst failure=0, queries TV=0
+F_2^3, cap=2, m=3, flagged=2/8 per sample, exact worst failure=1/64, queries TV=0
+F_2^4, cap=2, m=3, flagged=4/16 per sample, exact worst failure=1/64, queries TV=0
+Exact degree enumeration verified the density bound for 8192 parameter triples.

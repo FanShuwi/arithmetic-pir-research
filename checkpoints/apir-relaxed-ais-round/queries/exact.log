@@ -1,0 +1,5 @@
+GF(5), N=3: 5/5 low-degree g, 0/120 failures, all full marginals match
+GF(4), N=3: 4/4 low-degree g, 0/96 failures, all full marginals match
+GF(8), N=3: 2/8 low-degree g, 0/192 failures, all full marginals match
+GF(16), N=3: 4/16 low-degree g, 96/384 failures, all full marginals match
+Global finite differences: 60 symmetric monomial/exponent tests over Q and F_101; D=6 normalization exact

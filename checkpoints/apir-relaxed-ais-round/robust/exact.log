@@ -1,0 +1,5 @@
+two-sided coupling: pairwise TV=1/8, original bad mass=1/8, retained=55/72 for each target; both resulting marginals identical
+q=2, native-coin trials=3, all Boolean names: generic bad-names mass=1, worst pointwise error=0
+q=4, native-coin trials=3, all Boolean names: generic bad-names mass=1/8, worst pointwise error=1/8
+q=8, native-coin trials=3, all Boolean names: generic bad-names mass=1/64, worst pointwise error=1/64
+q=16, native-coin trials=3, all Boolean names: generic bad-names mass=1/512, worst pointwise error=1/512
