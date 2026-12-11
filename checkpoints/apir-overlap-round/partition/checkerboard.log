@@ -1,0 +1,4 @@
+n, audited seed sources, addresses encountered, decoder counts = 2 16 15 {'difference': 56, 'left-only': 4, 'right-only': 4}
+n, audited seed sources, addresses encountered, decoder counts = 3 256 255 {'difference': 2032, 'left-only': 8, 'right-only': 8}
+n, audited seed sources, addresses encountered, decoder counts = 4 44 443 {'difference': 672, 'left-only': 16, 'right-only': 16}
+n, audited seed sources, addresses encountered, decoder counts = 5 76 1387 {'difference': 2368, 'left-only': 32, 'right-only': 32}

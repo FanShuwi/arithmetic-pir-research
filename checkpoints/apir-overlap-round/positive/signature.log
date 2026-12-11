@@ -1,0 +1,4 @@
+unrefined square: target is not an ordinary bridge
+signed rows over Z give [2, 0, 0, 0] (off-target equations force even scale)
+same signed rows over F3 give [1, 0, 0, 0]
+refined endpoints, integer cut: 5 [1, 0, 0, 0]

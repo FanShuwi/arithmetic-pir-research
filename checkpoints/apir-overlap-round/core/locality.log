@@ -1,0 +1,2 @@
+4 label bits, all six true pair tables; all 696 nonempty proposed supports of size below 4 tested; 2496 equal-address pairs with all other support bits fixed.
+Key-cell count has exactly 4 essential mask bits and attains the bound.

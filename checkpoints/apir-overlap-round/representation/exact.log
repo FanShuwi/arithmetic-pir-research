@@ -1,0 +1,11 @@
+n=3 tables=[3, 6] physical_cells=8 D_rank=6 center_seeds=4 Gram_rank=3 center_covariance_rank=2 Gram_rank_mod_2=2 both_direction_scales=2 unit_coefficient_equalities=128 split_center_seed_pair=90,165
+n=4 tables=[3, 6, 12] physical_cells=12 D_rank=8 center_seeds=56 Gram_rank=9 center_covariance_rank=8 Gram_rank_mod_2=2 both_direction_scales=28 unit_coefficient_equalities=512 split_center_seed_pair=23130,42405
+n=4 tables=[3, 5, 9, 6, 10, 12] physical_cells=24 D_rank=11 center_seeds=10 Gram_rank=6 center_covariance_rank=5 Gram_rank_mod_2=1 both_direction_scales=5 unit_coefficient_equalities=512 split_center_seed_pair=38550,26985
+N=256; complete 28 two-bit tables; 112 count entries
+4 lifts of the same edge, separately certified by both 256-case face enumerations
+all 257 degree <=1 basis weights have even scale; one degree 2 scale is exactly 1
+31 disjoint parallel checkerboard edges at the same target: a fixed product weight can give odd scale on at most one
+n=14, N=16384, 20 real names, 52 cells; no name joins a tag to data, or joins the two groups
+base-8 exposing score: 12531 positive records, 16 zero records, L(0) = -1
+root seed size 12539 score 3025810241 one common original-address edge, exactly 4 seed lifts
+constant and all 16384 degree-one weight traces even; degree-two witness has trace 1

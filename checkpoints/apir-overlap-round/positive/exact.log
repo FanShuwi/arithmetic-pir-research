@@ -1,0 +1,6 @@
+tables (3, 6) actual integer addresses 225 maximal reversible quotient addresses per role 64 rank 6 closure rounds 2 honest oriented role-seed-edges 4096
+first distinct integer addresses forced equal at each role, seeds: (32, 19) addresses: ((0, 1, 0, 0, 0, 0, 1, 0), (2, 1, 0, 0, 2, 0, 1, 0))
+binary quotient named marginal mass 4 / 256 for each class at every target
+tables (3, 6, 5) actual integer addresses 255 maximal reversible quotient addresses per role 128 rank 7 closure rounds 3 honest oriented role-seed-edges 4096
+first distinct integer addresses forced equal at each role, seeds: (128, 127) addresses: ((0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1), (2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1))
+binary quotient named marginal mass 2 / 256 for each class at every target

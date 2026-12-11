@@ -1,0 +1,8 @@
+K,Z,labels,left/right sites,certified width 2 2 8 3 4 2
+K,Z,labels,left/right sites,certified width 4 2 32 7 8 3
+K,Z,labels,left/right sites,certified width 4 4 64 13 16 3
+L,R,partition sizes,exact integer cut-duality checks 2 2 [3, 1] 10
+L,R,partition sizes,exact integer cut-duality checks 2 4 [5, 3] 34
+L,R,partition sizes,exact integer cut-duality checks 4 4 [7, 6, 3] 94
+L,R,partition sizes,exact integer cut-duality checks 4 8 [11, 11, 10] 342
+3-bit databases, all unordered scalar truth-table pairs; XOR, projection-only, nonlinear-only recoveries [768, 1521, 432]

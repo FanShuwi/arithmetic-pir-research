@@ -1,0 +1,7 @@
+Overlap: 5 genuine index bits, T=28, rational rank=18, integral cycle basis size=14, audited insert/delete steps=172
+square primitive edge system: p=2, levels 1..1 pass; first failure level 2, top Smith invariant 4
+square primitive edge system: p=2, levels 1..7 pass; first failure level 8, top Smith invariant 16384
+square primitive edge system: p=3, levels 1..5 pass; first failure level 6, top Smith invariant 59049
+square primitive edge system: p=5, levels 1..4 pass; first failure level 5, top Smith invariant 390625
+local/global distinction: seven actual sites carry binary Fano columns; all 21 integer pairs saturated, one triple has determinant 2
+cographic exact check: rank 9, 16 common features, congestion 4; two free dense exceptional dimensions leave 3 independent tests at congestion <=4

@@ -1,0 +1,4 @@
+Archived two-bit five-row ternary code on genuine count table:
+number of complete fair seeds 16 records 4 ordered neighbor-coordinate evaluations 128
+K for nonzero support alone: [(1, 1), (3, 8), (4, 7)]
+mean fraction of active bits: 5/8 mean fraction detected by diagonal-minus-neighbor: 5/8

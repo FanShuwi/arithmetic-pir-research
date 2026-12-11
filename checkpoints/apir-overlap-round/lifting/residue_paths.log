@@ -1,0 +1,5 @@
+modulus 2 shortest off-target path length (0 means separated) [(0, 14), (1, 78), (3, 164)]
+  one nonparallel path, target then ordered actual columns: ((0, 0, 0, 0), [(0, 0, 0, 1), (0, 1, 3, 2), (0, 3, 1, 0)])
+modulus 3 shortest off-target path length (0 means separated) [(0, 256)]
+modulus 4 shortest off-target path length (0 means separated) [(0, 256)]
+modulus 5 shortest off-target path length (0 means separated) [(0, 256)]

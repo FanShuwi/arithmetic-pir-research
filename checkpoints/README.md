@@ -4,6 +4,7 @@ The paths below preserve the sibling layout needed by the local replay scripts. 
 
 | Question | Proof and replay |
 |---|---|
+| Can real overlapping endpoints share integer rows and where do they fail? | [Latest results](apir-overlap-round/RESULT.md), [finite certificates](apir-overlap-round/REPLAY.md) |
 | Which integral readouts work jointly on the true edge? | [Edge-dependent integer decoding](apir-edge-round/RESULT.md), [replay](apir-edge-round/REPLAY.md) |
 | Which conclusions need fixed client coefficients? | [Unwrapped counts](apir-indicator-round/UNWRAPPED.md), [indicator audit](apir-indicator-round/REPORT.md), [replay](apir-indicator-round/REPLAY.md) |
 | How does the native ternary construction cover arbitrary extension degree? | [Ternary design](apir-char3-round/codes/TERNARY.md), [uniformity](apir-char3-round/carry/uniformity.md), [replay](apir-char3-round/REPLAY.md) |
