@@ -1,0 +1,6 @@
+Actual four-bit complete quadratic moment dictionary: r=11, m=16, all 16 neighbors of one mixed-wrap center, odd determinants everywhere; rational determinants differ from unwrapped determinants on 7 targets.
+Mod-2 rank across all inverse-entry columns and the constant is 11, attaining 1+n+binom(n,2).
+Odd-normalized Cauchy true zero star: rational rank 16 (nonzero determinant), F2 rank 1.
+490 exact signed instances of the valuation-sensitive parity formula.
+Independent wrap-cost boundary: exact E[2^s]=(5/4)^3 for a 3-coordinate, modulus-4 honest torus.
+Sharp even-divisor test: e=3, n=7, L=840, m=32; all 16384 genuine zero-star entries give the binary identity of rank 128. Degree exactly 7; a different honest center misses the Boolean chart on every target.

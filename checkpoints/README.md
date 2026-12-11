@@ -4,6 +4,7 @@ The paths below preserve the sibling layout needed by the local replay scripts. 
 
 | Question | Proof and replay |
 |---|---|
+| Which replies on every true translation edge give an exact integer unit, and how much cross-block information do they need? | [All-edge construction and verdict](apir-unit-round/RESULT.md), [unimodular readout](apir-unit-round/cover/RESULT.md), [full-support test](apir-unit-round/support/RESULT.md), [low-rank update obstruction](apir-unit-round/pencils/RESULT.md), [replay](apir-unit-round/REPLAY.md) |
 | Can short integral rows on the full dyadic translation support be transported or assembled from edge scales? | [Verdict](apir-dyadic-round/RESULT.md), [intrinsic symmetry and density](apir-dyadic-round/symmetry/DENSITY.md), [uniform arithmetic gluing](apir-dyadic-round/spectral/ODD.md), [replay](apir-dyadic-round/REPLAY.md) |
 | Does a fully specified asymmetric compiler yield short integral replies, and can the dense query support be simplified? | [Verdict](apir-asymmetric-round/RESULT.md), [single-query obstruction](apir-asymmetric-round/MOVEMENT.md), [two-way dense-box reduction](apir-asymmetric-round/BOX.md), [replay](apir-asymmetric-round/REPLAY.md) |
 | Can bounded-degree integer histograms at the two physical endpoints serve every honest edge of the growing ternary compiler? | [Growth obstruction and scope](apir-growth-audit/RESULT.md), [multistage symmetry proof](apir-growth-audit/symmetry/RESULT.md), [exact replay](apir-growth-audit/REPLAY.md) |

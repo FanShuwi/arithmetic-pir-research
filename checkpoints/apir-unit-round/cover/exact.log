@@ -1,0 +1,3 @@
+n 4 block sizes [1, 2] R 1 moment rank 7 m 8 width 6 half-weight subsets 0 wrap-edge samples 1759 integer coefficients checked 32768
+n 4 block sizes [2, 2] R 0 moment rank 7 m 8 width 9 half-weight subsets 2 wrap-edge samples 1759 integer coefficients checked 32768
+n 4 block sizes [1, 1, 1, 1] R 0 moment rank 5 m 8 width 33 half-weight subsets 6 wrap-edge samples 431 integer coefficients checked 8192

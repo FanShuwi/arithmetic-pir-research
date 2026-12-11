@@ -1,0 +1,11 @@
+true torus addresses 32768 effective pairs 32 equal preimage size 1024
+shared lifts: left/right states 2 3
+label 0 global odd fraction 3/16 exact scale 3 events 1
+label 1 global odd fraction 3/16 exact scale 3 events 1
+label 2 global odd fraction 3/16 exact scale 3 events 1
+label 3 global odd fraction 5/32 exact scale 3 events 1
+label 4 global odd fraction 3/16 exact scale 3 events 1
+label 5 global odd fraction 3/16 exact scale 3 events 1
+label 6 global odd fraction 3/16 exact scale 3 events 1
+label 7 global odd fraction 5/32 exact scale 3 events 1
+sum of integer-odd target probabilities 23/16 shared-list bound 6 maximum on a shifted list 3

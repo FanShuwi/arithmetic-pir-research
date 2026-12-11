@@ -1,0 +1,5 @@
+n,N,r,m: 15 32768 16 32 target 0; x: [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] ; y: [1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Original group Z/4 x Z/4, reference residues: (1, 0) (0, 2) ; verified two parity descents on every column.
+After dividing the common parity in both components, F2^2 shifts and distinct pairwise-independent F4 profiles: {2: 4096, 1: 4096, 3: 4096}
+All 12 off-target joint shift/bucket combinations realized. No two populated shifts connect the target bins.
+All three shifts give path: [4, 9, 5] ; unit-coefficient witness: {0: 1, 4: -1, 9: 1, 5: -1} ; summed back in the full original group at both endpoints.
