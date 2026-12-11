@@ -1,0 +1,4 @@
+p=2: 16 complete matrix states, 16 fair slots, 3 full slot permutations
+p=3: 48 complete matrix states, 64 fair slots, 3 full slot permutations
+p=5: 480 complete matrix states, 512 fair slots, 3 full slot permutations
+Weighted Gram: 256 binary matrices, slice size 6, degree-one rank 4, 3 frequencies, exact mean-square error 16

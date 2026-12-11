@@ -6,6 +6,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 CHECKS = [
     ("mv/check.py", "exact.log"),
+    ("cross/slots.py", "exact.log"),
     ("layers/certificate.py", "certificate.log"),
     ("layers/integer.py", "integer.log"),
     ("layers/exceptions.py", "exceptions.log"),

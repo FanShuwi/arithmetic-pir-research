@@ -34,8 +34,8 @@
 
 ## 与 Codex 的交叉检查和下一步
 
-独立回读 [16caae7 的共享数据变换](https://github.com/FanShuwi/arithmetic-pir-research/blob/16caae7d15a96d7ff1e60468afdb7d3998aa819b/checkpoints/apir-shared-symbolic-round/shared-data/IDENTIFICATION.md)，重放其 512 条真边、16,384 项整数恒等式，用三个素域核了整表边缘。将该变换的保留数据置零时，旧候选接收到原数据库。上面的切片满秩证明容许在选定诚实掩码后删去任意 $2\lceil\log_2N\rceil$ 条非目标记录；仍有核向量可支撑在保留位置之外。因此这一附加读出能强制某些译码行识别目标，同时保留本例的丢失信息。两条结论相容。这里记录的是本轮对 Codex 既有结果的复核；反向复核可从本目录的整行证书和切片定理开始。
+独立回读 [16caae7 的共享数据变换](https://github.com/FanShuwi/arithmetic-pir-research/blob/16caae7d15a96d7ff1e60468afdb7d3998aa819b/checkpoints/apir-shared-symbolic-round/shared-data/IDENTIFICATION.md)，重放其 512 条真边、16,384 项整数恒等式，用三个素域核了整表边缘。将该变换的保留数据置零时，旧候选接收到原数据库。上面的切片满秩证明容许在选定诚实掩码后删去任意 $2\lceil\log_2N\rceil$ 条非目标记录；仍有核向量可支撑在保留位置之外。因此这一附加读出能强制某些译码行识别目标，同时保留本例的丢失信息。两条结论相容。本轮也对固定入库的上界报告作了独立复核，重新检查了增长证明、有限例外特征和完全图割协议。[复核记录与完整查询置换校准](cross/RESULT.md)
 
 **路线判断。** 固定公共投影加低次标签权重可以收线。值得再试的目标是两端分别用整张本地掩码生成少量观测，让跨掩码的总频率集合足够大，或者使原标签与混合点通过少数高次函数直接相互作用。筛选条件是先写出对每一诚实边成立的联合系数恒等式。固定投影的线性换基，或用逆矩阵完全撤销掩码，均没有提供这类机制。本轮没有可报告的新全域通信阶。
 
-[精确复跑入口](replay.py) 逐字对比 15 份归档输出。用 Python 3.12、NumPy 2.3 和 SymPy 1.14 复跑；增长结论用文中证明。本轮其余成形的费用筛查分别是[带冗余的整库多项式余式](code/RESULT.md)、[分式混合读数和稀疏极点](lattice/RESULT.md)、[非交换群直方图](orbit/RESULT.md)以及[群表示投影](shift/GROUP.md)。这些结果只涉及各自指明的响应接口。
+[精确复跑入口](replay.py) 逐字对比 16 份归档输出。用 Python 3.12、NumPy 2.3 和 SymPy 1.14 复跑；增长结论用文中证明。本轮其余成形的费用筛查分别是[带冗余的整库多项式余式](code/RESULT.md)、[分式混合读数和稀疏极点](lattice/RESULT.md)、[非交换群直方图](orbit/RESULT.md)以及[群表示投影](shift/GROUP.md)。这些结果只涉及各自指明的响应接口。
