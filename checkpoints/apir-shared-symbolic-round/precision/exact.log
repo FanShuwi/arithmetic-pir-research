@@ -1,0 +1,5 @@
+cubic gradients mod 2: 16 polynomial column checks; raw sum nonzero off-target mod 8 on 12/12
+cubic gradients mod 4: 16 polynomial column checks; raw sum nonzero off-target mod 8 on 12/12
+cubic gradients mod 8: 16 polynomial column checks; raw sum nonzero off-target mod 8 on 12/12
+Z/4 squared-mask protocol: 8,192 complete honest seeds across two targets; both marginals uniform on 16 names; all column units exact
+integer Boolean parity table 16 x 16: two-sided inversion diagonal; mod 4 shared-span invariant factors 4^4, 2^6; minimum ten rows

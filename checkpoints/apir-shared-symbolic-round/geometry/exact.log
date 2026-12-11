@@ -1,0 +1,8 @@
+Exact integral translation syzygy at line shifts 0,1,2, polynomial degrees 8/10; residual target coefficients (1,-2,1)
+First-jet shared-row generator counts: line 2; plane 3 (rational exact ranks)
+Four-row determinant: 6 distinct Laplace exponents, generic-line order 2 ≤ 5
+Sharp plane-pivot bound: generic rank 6, pivot order 3, generators/independent labels 9; 729 genuine F3 unit coefficients
+Plane over F2: both complete site marginals uniform, 12 target/seeds, 36 unit coefficients; width 1+1 for 3 records
+Plane over F3: both complete site marginals uniform, 27 target/seeds, 81 unit coefficients; width 1+1 for 3 records
+Plane over F5: both complete site marginals uniform, 75 target/seeds, 225 unit coefficients; width 1+1 for 3 records
+Matched 160 genuine F2 edges including effective decoder coefficients; native and bit symbolic lifts separately give integer units

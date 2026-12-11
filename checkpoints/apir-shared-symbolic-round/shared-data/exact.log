@@ -1,0 +1,5 @@
+F2: 512 honest edges, 22 ordinary labels each identifiable by either projection; projected joint rank 10 at every edge
+integer unit identities on database columns: 16384
+F2: both complete marginal laws uniform on 16 names for all 32 targets
+F3: both complete marginal laws uniform on 81 names for all 32 targets
+F5: both complete marginal laws uniform on 625 names for all 32 targets

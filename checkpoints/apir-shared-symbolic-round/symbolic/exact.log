@@ -1,0 +1,6 @@
+native: rank conditional coefficient table=2, rank canonical contribution=0, rank mean carry=6
+native numerator = 8 I_6; previous power exact, next power fails
+literal: rank conditional coefficient table=6, rank canonical contribution=6, rank mean carry=0
+F_2: all targets, both complete marginals, 576 seed-column coefficients
+F_3: all targets, both complete marginals, 1260 seed-column coefficients
+F_5: all targets, both complete marginals, 4788 seed-column coefficients

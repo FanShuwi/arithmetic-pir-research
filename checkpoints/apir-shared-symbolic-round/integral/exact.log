@@ -1,0 +1,6 @@
+integer unit-column identities: 59904
+complete marginal laws agree for 6 targets; 1664 distinct (mask,reduced tag) addresses per side
+all full name triples have target-independent exact multiplicity because right mask is a target-dependent permutation at each triple
+ordered triples: 512 supported reduced tags: 26
+direct sum K3 catalog: rank 6 elements 9 total expected rank 9/2 minimum functional-support weight 1
+real zero-mask contraction gives seven Fano points and 7 lines
