@@ -1,0 +1,10 @@
+native four-block annihilator: physical 4096-record pool, 16 real support columns, 1980 all-cut row restrictions checked on the two homogeneous sites; target 1
+unique genuine cut 1 outer addresses (3, 1, 0) (0, 2, 1) diagonal shares (0, 1)
+unique genuine cut 3 outer addresses (3, 2, 1) (0, 3, 2) diagonal shares (1, 0)
+extended full-period cut calibration passed at eight boundary ranks
+all physical edges 256 native off-target left coefficients mod 3 {0: 252, 1: 258, 2: 258}
+explicit three-edge detours on all target edges: 256 wrapped: 109
+channels per role 1 raw F3 detoured honest edges 181/256 max forced inner units at a single site L,R 4 4 out of 4
+channels per role 1 F9 gauge detoured honest edges 1 max forced inner units at a single site L,R 4 4 out of 4
+channels per role 2 raw F3 detoured honest edges 31/512 max forced inner units at a single site L,R 2 4 out of 4
+channels per role 2 F9 gauge detoured honest edges 121/512 max forced inner units at a single site L,R 2 4 out of 4

@@ -1,0 +1,5 @@
+honest full child r=64, m=128, all 64 directions flip just their physical key
+signed isolated adjacent-pair differences: 1024 ; exact triangular minors: 40
+ordinary coarse rectangles on all 64 mask words: 3584
+two-sided integral invisible ranks on 4096 independent targets for the chosen honest root: 2739 example (i,j,z2,b2,maskL,maskR): (0, 2, 1, 3, 28, 30)
+all-edge success probability upper bound at M=64,T=8,H_L=H_R=c_L=c_R=u=v=1: 3/4

@@ -1,0 +1,55 @@
+# Independent labels and shared query-dependent comparisons
+
+Let the database be an arbitrary \(M\)-by-\(M\) matrix over a field \(F\). The target \((i,j)\) ranges over *all* \(M^2\) label pairs. Draw it uniformly; for that target sample the actual honest pair of queries \((q,p)\). Each whole endpoint marginal is target-independent. The coupling may depend arbitrarily on the target. In particular the statements apply to the two dyadic child queries and their honest product on the original graph. There is no requirement of symmetry or of a target-independent conditional law \(q\mid p\).
+
+## Sparsely supported comparisons, even when their weights and supports change with the query
+
+Grant the left site *every* linear readout in \(U(q)\otimes F^M\), \(\dim U(q)\le u\), and grant the right site every readout in \(F^M\otimes V(p)\), \(\dim V(p)\le v\). This already contains its prescribed same-side child tensor products, even if the opposite child space is unrestricted. In addition the left site can access all the database entries in a set \(E_L(q)\) and the right site those in \(E_R(p)\). The actual replies and the final edge decoder may be arbitrary functions of these grants. If \(|E_L|\le h_L M\) and \(|E_R|\le h_R M\), then zero error on every honest edge requires, for all positive integers \(s,t\le M\),
+\[
+   1\le {u\over s}+{v\over t}+{h_Lt\over M}+{h_Rs\over M}.
+\]
+This covers all weights, all possible mixing and all functions supported on the union of \(h\) query-dependent permutations per site, without charging one reply per permutation. The number of touched entries, not the number of output words, is the left-hand architectural restriction. For a rule treating only \(M\) correlated labels, the sampling below would be invalid.
+
+**Proof.** Choose independent uniform sets \(A,B\) of \(s,t\) physical indices; then choose \(i\) uniformly in \(A\) and \(j\) uniformly in \(B\) independently. Run the given protocol for this pair. Each single site's query is independent of the *entire joint tuple* \((A,B,i,j)\) by marginal privacy and the order of this sampling. Define
+\[
+ A'=\{z\in A:E_L(q)\cap(\{z\}\times B)=\varnothing\},\qquad
+ B'=\{b\in B:E_R(p)\cap(A\times\{b\})=\varnothing\}.
+\]
+At left, \(\Pr(i\notin A')\le |E_L|t/M^2\) using the uniform row and independent \(t\)-set at a fixed query. Conditional on \(A,B,q\), there are at most \(u\) indices in \(A'\) such that the restricted coordinate row \(e_i\) belongs to \(U(q)|_{A'}\): the unit rows are independent. Thus the unconditional probability of \(i\in A'\) and this event is at most \(u/s\). The symmetric estimates at right are \(|E_R|s/M^2\) and \(v/t\). If their sum is less than one, some honest edge avoids all four obstructions, so there are \(g,h\), supported respectively inside \(A',B'\), with \(g_i=h_j=1\) annihilating \(U(q),V(p)\). This is elementary separation of a row from a proper subspace over \(F\). The two databases \(0,gh^{\mathsf T}\) give identical full grants at both sites (their sparse observations vanish on both masks), but the entry at the target differs by 1. This proof permits seed-specific decoding. It also bounds the probability of good edges under uniform targets by the displayed right side when the all-edge requirement is relaxed. Expected rather than pointwise mask sizes and rank bounds suffice.
+
+For example, with \(u=v=w\), \(h_L=h_R=h\), and \(1\le 4w\le M\), take \(s=t=4w\). One must have \(hw\ge M/16\). The bound holds in a single field, including \(\mathbb F_2\); any integer all-characteristic implementation of this form is subject to it.
+
+## Dense public operators, including grouping many different permutation offsets into one readout
+
+A dense union may touch the entire matrix. Here is a different obstruction using row slices. Allow the left site all \(U(q)\otimes F^M\) and a list of additional linear comparison matrices. For each fixed physical row \(z\), suppose the \(z\)-th row of every such comparison belongs to a subspace \(K_z\) of dimension at most \(H\) independent of the left query. The list length and mixing coefficients may be arbitrary; all final replies can be nonlinear functions of these linear grants. Allow the right site all \(F^M\otimes V(p)\) and **any** \(w_R\) joint database-linear comparison matrices depending on its full query. Then necessarily
+\[
+             1\le u/s + \bigl(v+s(H+w_R)\bigr)/M
+             \qquad(1\le s\le M).
+\]
+This handles arbitrary \(q,z\)-dependent weights and linear combinations applied to the row slices of \(H\) public comparison operators. The operators can already mix *all* the permutations with arbitrary public coefficients. If \(u,v,H,w_R=2^{O(a^2)}\) and \(M=2^{\Theta(n)}\), \(a\asymp\log n\), the inequality is impossible; take \(s=\lceil 4(u+1)\rceil\). For the same rank budgets, simply replacing one row-weighted public operator by a growing, separately indexed menu of quasi-small operators cannot solve the independent-label problem.
+
+In fact the spaces \(K_z\) can vary along the actual graph. At fixed \(p,i\), vary the second target \(j\) and every actual left neighbor \(q\) paired to \(p\) for \((i,j)\). Denote by \(\kappa_z(p,i)\) the dimension of the span of the \(z\)-th physical row of every left comparison returned at all these **actual** neighbors. In the product translation case the left neighbors are precisely \((p_1-v(i),p_2-v(j))\); a method may depend on both such query components. The more general necessary bound is
+\[
+ 1\le {u\over s}
+   +{1\over M}\left[v+sw_R+\mathbb E_{p,i}
+   \left(\kappa_i(p,i)+\frac{s-1}{M-1}\sum_{z\ne i}\kappa_z(p,i)\right)\right]
+\]
+for \(M\ge2\). Subadditivity can be saved by taking the joint dimension of those slice spaces and the right grants instead.
+
+**Proof.** Draw \(A,i\) as before, and \(j\) independently uniform on all \(M\) columns. The left rank failure probability on \(A\) is at most \(u/s\). At fixed \(A,i,p\), collect a subspace \(W\subset F^M\): include \(V(p)\); all \(s w_R\) rows of the right comparisons on \(A\); and for each \(z\in A\), all the indicated left slices over the \((p,i)\) star. The target \(j\) is *still uniform* given \(A,i,p\), so its chance of having \(e_j\in W\) is at most \(\dim W/M\). On an edge where neither event occurs, take \(g\) supported on \(A\), annihilating \(U\), and take \(h\) annihilating \(W\), with \(g_i=h_j=1\). Every dense comparison also vanishes on \(gh^{\mathsf T}\), by expansion row by row. Averaging over the uniform \(s\)-set containing \(i\) gives the stated formula. The exceptional slice \(z=i\) is paid at full weight. In particular a prospective truly query-dependent weighted comparison must provide enough new independent second-label slices *on actual incoming target stars*, or break the specified first-factor envelope. High global rank of one public comparison says nothing about this variation.
+
+## A field-specific rigidity requirement on actual coefficient matrices
+
+Fix any private one-round pair-target protocol whose physical replies are database-linear, with at most \(w\ge1\) scalar coefficient matrices per site. For a matrix \(C\) over \(F\), write \(\mathcal R_C(k)\) for the fewest entries one must alter to reduce its rank to at most \(k\). For every integer \(1\le k\le M/(8w)\), at least one of the two site marginals has probability at least \(1/4\) of supplying a matrix \(C\) with
+\[
+                 \mathcal R_C(k)>M^2/(64w^2k).
+\]
+This applies separately in the native field in which the protocol is run. It does not assert an impossibility of obtaining sufficiently rigid matrices from a cheap endpoint query, or any communication lower bound for general PIR. Products of a dense public matrix with diagonal weights, for instance, can already be rigid over some fields. Modulo two, matrices all of whose entries were integral signs become rank one, providing an especially cheap check before further recursion.
+
+**Proof.** Call a site good if every returned matrix has a rank-at-most-\(k\) approximation differing on at most the displayed threshold entries. Select one such approximation at each good site. At a good left site the joint first-factor column space of the approximations has dimension \(\le wk\). Granting this space tensored with every column and the union of all their exceptional entries dominates all the true answers. At a good right site use the analogous joint second-factor row space. In the sparse proof accept either bad site as a failure event and apply the four previous estimates on the good sites (the definition of each good site depends only on its own query). With \(s=t=8wk\), the rank terms contribute at most \(1/4\) together and the two mask terms at most \(1/4\) together. Consequently \(\Pr(q\text{ bad})+\Pr(p\text{ bad})\ge1/2\). This proof also covers physical replies that are arbitrary functions of at most \(w\) such scalar linear summaries. It does not cover arbitrary nonlinear replies with no specified linear summaries.
+
+The rigidity theorem also applies inside **every fixed public square product sublibrary** of side m, with M replaced by m: restrict independent targets and set all records outside that rectangle to zero. Restriction preserves exact marginal privacy, honest-edge correctness and widths, and simply restricts each coefficient matrix to the chosen rows and columns. Thus on each such sublibrary at least one endpoint has a positive query density carrying high *local* entry rigidity; which endpoint can depend on the rectangle. For any fixed partition into such rectangles, averaging ensures some site on some role has this property on a positive fraction of the rectangles (at least 1/4 on average over both roles using the bad-probability sum bound). This criterion applies even when physical readouts vary arbitrarily with the two independent local query components.
+
+## Exact calibration
+
+Run `python3 -B check.py`. On one two-bit child with all four true Boolean monomial names and dyadic modulus eight, the low bit of each key value is its signed superset sum modulo two. The moment-to-key change of variables is triangular and invertible modulo two, so the four local key bits range over all 16 patterns under uniform dyadic queries. Translation by the actual target direction flips just that key. This gives each child an all-seed integer-signed width-one coefficient difference. The product calibration uses an endpoint-adaptive permutation depending on *both* of its lookup patterns. It checks every projected source and both independent target labels, verifying the exact marginals of all 4096 edges. Even after granting the entire left and right factor spaces and every database entry on both permutations, 1,393 edges have a binary rank-one invisible database difference. Among them is the recorded example with different endpoint permutations and an integer rank-one invisible database, with target value one in every field. Random-rectangle inequalities are rechecked as exact fractions over all two-point auxiliary subsets. The growth results follow from the proofs, not these finite fractions.

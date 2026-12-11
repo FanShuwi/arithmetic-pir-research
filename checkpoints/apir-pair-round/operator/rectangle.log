@@ -1,0 +1,4 @@
+nonuniform correlated projected support 32 honest target colors 16 K=4 k=2 min/max hit 103/128 479/512
+fixed projected left/right tables 4 and 4 carry 16 independent targets
+true cross moments [5, 6, 10, 7] dyadic modulus 16 unit lower-triangular minor size 4 interaction group cardinality 65536
+joint S3 query actions: noncommuting outer factors, anchored defect orbit 2 true edge for all nine labels in orbit tables

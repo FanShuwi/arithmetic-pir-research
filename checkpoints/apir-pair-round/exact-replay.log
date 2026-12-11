@@ -1,0 +1,11 @@
+verified lift/check.py
+verified tensor/check.py
+verified operator/check.py
+verified operator/choices.py
+verified operator/radon.py
+verified bundles/check.py
+verified adaptive/check.py
+verified adaptive/dense_check.py
+verified adaptive/affine_check.py
+verified local-update/check.py
+verified prior/replay.py

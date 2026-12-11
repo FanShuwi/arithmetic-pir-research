@@ -1,0 +1,5 @@
+phases (0, 1) rank before and after appending target (110, 111)
+phases (0, 2) rank before and after appending target (110, 111)
+phases (1, 2) rank before and after appending target (184, 185)
+phases (0, 1, 2) rank before and after appending target (199, 199)
+restricted 256-column native fixture; joint minimum positive integer scale 6

@@ -1,0 +1,4 @@
+p 2 target-seed edges 96 integer column checks 576 named sites 16 slot multiplicities [1]
+p 3 target-seed edges 768 integer column checks 4608 named sites 81 slot multiplicities [1, 2]
+six independent targets; all 2048 joint seeds per target; complete marginals identical; scales 3-2=1
+two independent eleven-subsets: every 12 x 12 intersection type, both primes, every sign, bit and residue

@@ -1,0 +1,20 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+lake env lean lift/Tagged.lean
+'PairedGate.tag_split' depends on axioms: [propext]
+exit_code 0
+lake env lean tensor/TensorGlue.lean
+'PairGlue.mixed_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairGlue.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairGlue.cold_columns' depends on axioms: [propext, Quot.sound]
+'PairGlue.cold_rows' depends on axioms: [propext, Quot.sound]
+exit_code 0
+lake env lean operator/Cycle.lean
+'AffineDirections.cycleObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_code 0
+lake env lean adaptive/Flat.lean
+'PrivatePair.globalize' depends on axioms: [propext, Quot.sound]
+exit_code 0
+lake env lean bundles/ForcedCut.lean
+'StructuralCut.wrap_iff' depends on axioms: [propext, Quot.sound]
+'StructuralCut.unique_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_code 0

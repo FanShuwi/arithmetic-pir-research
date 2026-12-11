@@ -1,0 +1,6 @@
+all true projections per child: 16 all oriented product edges: 4096
+each target has both uniform whole endpoint marginals on 256 sites
+rank-one obstruction on projected edges: 1393 out of 4096; distinct targets: 16
+integer witness (qL,qR,i,j,piL,piR,g,h): ((5, 1), (4, 5), 0, 2, (3, 0, 1, 2), (1, 2, 3, 0), [1, 0, -1, 0], [-1, 0, 1, 0])
+exact pruning probabilities: {'both invisible': '263/3072', 'left rank': '5/24', 'left support': '1/2', 'right rank': '5/24', 'right support': '1/2'}
+guaranteed growing balanced example M=64,u=v=hL=hR=1,s=t=8; upper bound 1/2

@@ -1,0 +1,8 @@
+plane orders 3,4 integer line identities: 337 Bezout unit columns: 81
+site (0, 0, 0) directional centered ranks [1, 2, 1, 1, 2] aggregate centered rank 7
+site (7, 5, 2) directional centered ranks [1, 1, 2, 0, 2] aggregate centered rank 6
+site (7, 7, 7) directional centered ranks [1, 2, 2, 1, 2] aggregate centered rank 8
+theta 0 all real two-colour cycles 512 vertices counted 8192 per-cycle mismatch requires at least one nonconstant site
+theta 1 all real two-colour cycles 512 vertices counted 8192 per-cycle mismatch requires at least one nonconstant site
+theta 2 all real two-colour cycles 512 vertices counted 8192 per-cycle mismatch requires at least one nonconstant site
+honest edges in calibrated cycle equations: 24576
