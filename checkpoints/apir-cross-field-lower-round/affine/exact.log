@@ -1,0 +1,4 @@
+two branches agree on F2; F4 test recovers 0 versus 1 contained branch
+2x2 sampling: EZ=4/3, EZ^2(moment of square)=8/3, hit=7/9, bound=2/3
+char 3: 3+3 honest addresses cover 81 labels; each pair covers 9; download sum >= 27
+chars 2 and 5: 1458 unit coefficient checks on genuine queries

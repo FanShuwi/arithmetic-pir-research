@@ -1,0 +1,8 @@
+integer correction 1; active joint Jacobian determinant u; generic inverse verified
+F_2: exact named marginals plain/shared; target-seed draws 16; physical coefficients 32; missing pair (0,0); fixed d,r left [1, 0]
+F_3: exact named marginals plain/shared; target-seed draws 36; physical coefficients 72; missing pair (0,0); fixed d,r left [1, 0]
+F_5: exact named marginals plain/shared; target-seed draws 100; physical coefficients 200; missing pair (0,0); fixed d,r left [1, 0]
+three-target masked shift F_2 correct database-seed checks 1536
+three-target masked shift F_3 actual zero/zero honest rows for all three targets
+three-target masked shift F_5 actual zero/zero honest rows for all three targets
+identical rational marginal closure is insufficient for privacy over F_3

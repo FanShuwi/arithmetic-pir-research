@@ -1,0 +1,5 @@
+Bezout, true/harmless rank loss and all 4 honest cells checked at 6 primes; y/00 fails mod 4
+repair quotient (Z/4)^3: all 4096 ordered pairs of extra rows fail; 3 units succeed
+one-coordinate all-field privacy calibration: 13 targets; 6 native prime checks; complete mixed-ring leakage at moduli [32, 81, 125, 343]
+common-bit product supports [(0, 0), (1, 1)] [(0, 1), (1, 0)] ; exact affine Smith-class counts for 9 p^k
+all checks passed

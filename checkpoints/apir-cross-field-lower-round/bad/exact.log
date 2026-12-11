@@ -1,0 +1,5 @@
+calibrations: Bezout 3-2, genuine target loss only at p=2, other unit survives rank drop, hidden target fails mod 4
+N=32, k=16, marked partners=4, auxiliary marginal pairs=512, true target/seed draws=16384
+repaired integer basis coefficients=524288; all complete named marginals equal; unsigned prime list=(2, 3, 5, 7)
+whole marked star: p^2-image of all joint right rows zero; p-layer target rank=16; every tested prime recovers all 16 before repair
+distinct-role uploads=9 each; short widths=13,13; sharp uniform repaired widths=16,13
