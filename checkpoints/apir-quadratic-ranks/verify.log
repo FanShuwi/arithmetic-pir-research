@@ -1,0 +1,6 @@
+Quadratic coefficient masks, in ascending column order (hex):
+ffff 03c2 1c44 0040 6488 0080 0400 8031 a910 0100 0800 4029 2000 1025 0223 d23f d220 0200 1000 2019 4000 0815 0113 a93f 8000 040d 008b 64bf 0047 1c7f 03ff fffe
+Integer matrix identities: 1024
+Full 16-bit pads: 65536
+Target/column/pad cases: 67108864
+Uploads 16,16; replies 2,2; same circuit on both sites.

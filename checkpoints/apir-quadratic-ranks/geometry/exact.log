@@ -1,0 +1,15 @@
+n=5 exact rank 2+2, two 16-point classes, 1024 matrix entries; 65536 attainable projected root cases
+n=4: 2 independent classes, max size 11, exchanges 0
+n=5: 2 independent classes, max size 16, exchanges 0
+n=6: 3 independent classes, max size 22, exchanges 5
+n=7: 5 independent classes, max size 29, exchanges 0
+n=8: 7 independent classes, max size 37, exchanges 17
+n=9: 12 independent classes, max size 46, exchanges 14
+distance mod four, n=5: scale 2^3, rank at most 6
+distance mod four, n=8: scale 2^6, rank at most 37
+distance mod four, n=12: scale 2^8, rank at most 299
+distance mod four, n=16: scale 2^12, rank at most 2517
+distance mod four, n=24: scale 2^17, rank at most 190051
+distance mod four, n=32: scale 2^24, rank at most 15033173
+distance mod four, n=64: scale 2^48, rank at most 713250450657109
+distance mod four, n=128: scale 2^96, rank at most 2184912901896973526753699999573

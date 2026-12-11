@@ -1,0 +1,8 @@
+n=5: cells [16, 16]; 1024 exact integer identities, scale 2.
+rank-one-plus-two necessary: 32 <= 25 (fails).
+n=6: cells [22, 21, 21]; 4096 exact integer identities, scale 2.
+rank-one-plus-two necessary: 64 <= 31 (fails).
+F3 rank-two-plus-two necessary with no null rows or columns: 64 <= 60 (fails).
+n=3: shortened-code dimension verified on all 256 subsets.
+n=4: 30 affine 3-flats; 480 exact product identities.
+F3 anchored-flat lemma: 663 coset graphs; 11735 certified oriented merges.

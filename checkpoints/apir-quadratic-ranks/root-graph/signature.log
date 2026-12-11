@@ -1,0 +1,3 @@
+Quaternary characters on three bits: all 512 exponent templates, 4096 targets.
+Exact degree counts for full character-equality predicate: [8, 504, 1792, 1792]
+Actual two-dimensional matrices: 512 targets; degree counts: [8, 168, 336, 0]

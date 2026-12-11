@@ -1,0 +1,9 @@
+rainbow: disjoint palettes 0..7 and 8..15 through both anchors; n=4..9
+cover n=4, t=1, (left,right)=(8, 6)
+cover n=5, t=2, (left,right)=(8, 20)
+cover n=10, t=2, (left,right)=(256, 256)
+cover n=13, t=2, (left,right)=(2048, 1280)
+cover n=16, t=3, (left,right)=(8192, 22528)
+one-left-per-u t=1, k=2, functions=64, least right vertices (all maps/linear maps)=4/4
+one-left-per-u t=2, k=2, functions=4096, least right vertices (all maps/linear maps)=12/12
+one-left-per-u t=3, k=2, functions=262144, least right vertices (all maps/linear maps)=28/28

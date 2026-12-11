@@ -1,0 +1,12 @@
+Distance-polynomial integer certificates: m=1..40, all 860 distances checked.
+m=2 raw Boolean phases: verified 1,048,576 integer entries, scale four.
+One m=2 cell has exact ranks 31 in F3, F5, F7; total each-bank rank 124.
+m=1: width bound 2; n=5; scale exponent 1.
+m=2: width bound 124; n=10; scale exponent 2.
+m=4: width bound 22576; n=20; scale exponent 4.
+m=8: width bound 957227776; n=40; scale exponent 8.
+m=12: width bound 45679326846976; n=60; scale exponent 11.
+Higher mixed-distance differences vanish for m=1..12.
+Radial lower bound: 3256 directly computed spectral entries,
+plus integer even-difference tests and multiplicity comparisons through m=30.
+m=4: checked all 1,048,576 entries of the 1,024-record constant principal minor.
