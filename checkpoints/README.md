@@ -4,6 +4,7 @@ The paths below preserve the sibling layout needed by the local replay scripts. 
 
 | Question | Proof and replay |
 |---|---|
+| Does a fully specified asymmetric compiler yield short integral replies, and can the dense query support be simplified? | [Verdict](apir-asymmetric-round/RESULT.md), [single-query obstruction](apir-asymmetric-round/MOVEMENT.md), [two-way dense-box reduction](apir-asymmetric-round/BOX.md), [replay](apir-asymmetric-round/REPLAY.md) |
 | Can bounded-degree integer histograms at the two physical endpoints serve every honest edge of the growing ternary compiler? | [Growth obstruction and scope](apir-growth-audit/RESULT.md), [multistage symmetry proof](apir-growth-audit/symmetry/RESULT.md), [exact replay](apir-growth-audit/REPLAY.md) |
 | Can real overlapping endpoints share integer rows and where do they fail? | [Overlap results](apir-overlap-round/RESULT.md), [finite certificates](apir-overlap-round/REPLAY.md) |
 | Which integral readouts work jointly on the true edge? | [Edge-dependent integer decoding](apir-edge-round/RESULT.md), [replay](apir-edge-round/REPLAY.md) |

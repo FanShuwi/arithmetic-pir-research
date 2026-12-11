@@ -1,0 +1,6 @@
+Global checkerboard centre: largest raw-cell deviation from half capacity 7.
+Physical n=13, N=8192; 14 table names, 30 true cells, r=15, m=16.
+Reserved 1152 disjoint faces, 2680 distinct vertices. Verified 12 boundary and locked-face lifts by full physical counting.
+All-ones target: among 16 scalar cuts only cut 15 works; both oriented true toggle edges verified in all 30 raw cells.
+Mixed wrap in the original torus coordinate representatives and both conditional target bits checked.
+Reverse simulation read the physical key tables alone on a separate true mixed-wrap edge; both role orders verified.

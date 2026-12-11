@@ -1,0 +1,7 @@
+Python 3.12.14, SymPy 1.14.0, python-flint 0.9.0
+PASS actual/basis.py -> actual/basis.log
+PASS sym/first_row.py -> sym/exact.log
+PASS actual/power_star.py -> actual/exact.log
+PASS positive/triad.py -> positive/exact.log
+PASS box/mini.py -> box/mini.log
+PASS integral/flow_test.py -> integral/flow_test.log

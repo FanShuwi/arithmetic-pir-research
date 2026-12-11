@@ -1,0 +1,11 @@
+m 48 h 2 irreducibles tested through first 45 low/coefficient pairs [(0, 1), (44, 1), (45, 1), (46, 2), (47, 2), (48, 1)]
+pinned unary code active positions [33, 34, 35]
+pair deficits (1,) c 0 values 0 2
+pair deficits (1,) c 1 values 2 2
+pair deficits (1, 0, 1) c 0 values 0 1
+pair deficits (1, 0, 1) c 1 values 0 2
+pair deficits (1, 1, 0, 0, 1) c 0 values 1 2
+pair deficits (1, 1, 0, 0, 1) c 1 values 0 1
+distinct evaluated ordered pairs 5
+repeated honest block pairs [(0, 1)] three real lookups (1, 1, 0)
+repeated honest block pairs [(0, 1), (0, 2), (1, 1)] three real lookups (0, 2, 0)

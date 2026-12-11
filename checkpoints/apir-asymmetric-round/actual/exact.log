@@ -1,0 +1,12 @@
+physical bits 8 first monic irreducible in low-to-high lex order (1, 0, 1, 1, 1) true pair-count patterns 81 total columns 256
+distinct off-target bins 51 off range r,s 62 50
+largest one-column prime-power collision 7 matching position counts and actual histogram ((1, 1, 0, 2), (1, 7))
+degree 6 rational ranks 28 29 unit scale gcd (0=infinite order) 0
+degree 7 rational ranks 36 37 unit scale gcd (0=infinite order) 0
+degree 8 rational ranks 45 46 unit scale gcd (0=infinite order) 0
+degree 9 rational ranks 50 50 unit scale gcd (0=infinite order) 5
+   modulus 5 ranks 44 45
+   dual relation on true coordinate bins, target coefficient 1: [((1, 0), 1), ((6, 0), 2), ((6, 15), 3), ((26, 20), 4)]
+   one genuine column per dual index (target first): [255, 19, 124, 119]
+degree 10 rational ranks 51 51 unit scale gcd (0=infinite order) 1
+checked all pair count profiles and 5 independent Boolean Möbius reconstructions

@@ -1,0 +1,10 @@
+Adjacent-group / power-coordinate local stage: (1, 0, 1, 1, 1) true masks (sorted): [[0, 25, 113, 243, 252], [0, 25, 113, 243, 253, 254], [0, 25, 113, 247, 251, 253, 254]]
+All three projected transitions have an actual fair-mask insertion; 768 native column identities checked.
+degree 1 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 2 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 3 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 4 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 5 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 6 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 7 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)
+degree 8 local (0, 0, 0) joint (0, 0, 0) triple dim modulo constants 0 phase-code rank 0 pair-exclusive dims (0, 0, 0)

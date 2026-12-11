@@ -1,0 +1,2 @@
+Signed square: all 4 targets have Smith order 2 then 1; every residual is (1,1,1,1) mod two, and the two partitions have no common pair.
+Original two-input local integer representatives, actual full support 16 seeds x 4 targets; saturated edge results: {(1,): 64}
