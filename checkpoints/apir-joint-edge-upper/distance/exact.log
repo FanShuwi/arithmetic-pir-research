@@ -1,0 +1,13 @@
+m=3, alphabet=2, periods=(2, 3), fair slot selection=all
+  branch coefficient checks 1024, 262144; both include every target at the fixed right zero slot
+  scales 2, 3; Bezout -1, 1; lengths 16,16,12,12
+m=7, alphabet=2, periods=(4, 3), fair slot selection=fixed plus deterministic sample
+  branch coefficient checks 229376, 245760; both include every target at the fixed right zero slot
+  scales 4, 9; Bezout -2, 1; lengths 110,110,66,66
+m=4, alphabet=3, periods=(2, 3), fair slot selection=fixed plus deterministic sample
+  branch coefficient checks 91854, 98415; both include every target at the fixed right zero slot
+  scales 8, 3; Bezout -1, 3; lengths 62,62,51,51
+  F5 right rank before/after adjoining target: 18/19
+  F5 left rank before/after adjoining target: 18/19
+  F5 joint rank before/after adjoining target: 35/35
+  honest 81-record edge x=(0, 1, 0, 2), right slot 1002783120652701, left slot 6564385553043142

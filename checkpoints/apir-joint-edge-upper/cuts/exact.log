@@ -1,0 +1,14 @@
+target mask  right cut  left cut
+000          6506       1079
+001          9059       4d06
+010          1071       6586
+011          4d86       9051
+100          1279       6504
+101          4d04       9259
+110          6584       1271
+111          9251       4d84
+m=2: 8 records, 64 complete right seeds, 4096 integer coefficients
+m=3: 27 records, 512 complete right seeds, 373248 integer coefficients
+m=5: 125 records, 6 complete right seeds, 93750 integer coefficients
+four axes: full signed unit-target witness zero in every possible one-pivot bin, both endpoints
+four-axis signed checksum: tested 81 targets on one real mask, 39 bridges, 42 failures; explicit alternating rectangle confirmed

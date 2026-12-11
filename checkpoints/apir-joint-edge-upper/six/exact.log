@@ -1,0 +1,5 @@
+110 exact confluent systems with integral inverse determinant +/-1, through order 10.
+Both sixth-root rotations checked, including the unscaled target unit.
+4 shared moments, 3 overlapping names: 8192 full honest edges, all four targets.
+Whole-left queries permute all 2048 binary fair strings for each target. Global +/- = 7456/736.
+Four physical field-element lengths: 11,11,18,18. No role bit.

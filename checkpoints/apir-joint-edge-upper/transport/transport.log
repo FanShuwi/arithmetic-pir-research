@@ -1,0 +1,4 @@
+n=3: all 8 fixed-right targets feasible; 28 feasible target/center pairs; maximum reference matching 4.
+n=4: all 16 fixed-right targets feasible; 60 feasible target/center pairs; maximum reference matching 4.
+n=7: all 128 fixed-right targets feasible; 508 feasible target/center pairs; maximum reference matching 4.
+n=8: all 256 fixed-right targets feasible; 1020 feasible target/center pairs; maximum reference matching 4.

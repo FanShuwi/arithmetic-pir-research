@@ -1,0 +1,5 @@
+order 6, rank 2, degrees 0..1: exact Lagrange top coefficient for all 2 CRT-unit steps
+order 15, rank 8, degrees 0..2: exact Lagrange top coefficient for all 8 CRT-unit steps
+order 35, rank 24, degrees 0..4: exact Lagrange top coefficient for all 24 CRT-unit steps
+order 77, rank 60, degrees 0..5: exact Lagrange top coefficient for all 60 CRT-unit steps
+order 35: explicit invisible database for bucket-only attempted packet on a nonzero pad for all unit steps (k=3)
