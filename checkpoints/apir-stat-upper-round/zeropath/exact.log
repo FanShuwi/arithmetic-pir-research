@@ -1,0 +1,4 @@
+p=29 t=9 d=1 D=27 weights=[28, 14, 26, 6, 16, 27, 18, 26, 24] ranks=252/512 (second/staircase), 260 Walsh zeros, top=1
+p=29 t=8 d=2 D=5 weights=[28, 14, 26, 6, 16, 27, 18, 26] ranks=168/256 (second/staircase), 111 Walsh zeros, top=1
+p=29: 2146 flat gate tests on both bits and every scalar offset
+p=29: 222 top and near-top coefficients after full signed shift summation

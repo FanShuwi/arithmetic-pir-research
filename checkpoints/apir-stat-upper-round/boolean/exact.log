@@ -1,0 +1,4 @@
+n=4, family=6, query bits=11, slots=1, TV=(0,0), translated mass=1, min prediction error=1/2
+n=4, family=6, query bits=11, slots=1, TV=(0,1/16), translated mass=1, min prediction error=61/128
+n=4, family=6, query bits=10, slots=2, TV=(0,0), translated mass=1, min prediction error=1/2
+n=4, family=6, query bits=10, slots=2, TV=(0,1/16), translated mass=1, min prediction error=61/128

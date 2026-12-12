@@ -1,0 +1,11 @@
+threshold gate s=1, d=0: 12 integer input triples
+threshold gate s=2, d=1: 72 integer input triples
+threshold gate s=3, d=1: 432 integer input triples
+threshold gate s=4, d=2: 2592 integer input triples
+threshold gate s=5, d=2: 15552 integer input triples
+F3 complete laws: left TV=0, right TV=0, summed coupling TV=0, 2592 glued corners
+F3 complete laws: left TV=1/82, right TV=0, summed coupling TV=7/328, 2592 glued corners
+Gram m=3, d=0: diagonal rank 16/64, verified over Z and four odd primes
+Gram m=4, d=1: diagonal rank 25/256, verified over Z and four odd primes
+Gram m=5, d=2: diagonal rank 36/1024, verified over Z and four odd primes
+Gram m=6, d=1: diagonal rank 484/4096, verified over Z and four odd primes

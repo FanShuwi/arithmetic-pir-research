@@ -1,0 +1,11 @@
+F7: 2401 formal inputs, 512 two-stage decodes on all 64 public bit strings
+a=10 m=16 cap=4688 simulated max-path degree=562 terminal=90 sum(widths)=3144
+a=16 m=256 cap=10496 simulated max-path degree=2512 terminal=139 sum(widths)=12432
+a=24 m=32768 cap=178816 simulated max-path degree=122940 terminal=206 sum(widths)=24816
+a=40 m=1073741824 cap=5368736000 simulated max-path degree=4014553328 terminal=315 sum(widths)=49584
+a=64 m=4503599627370496 cap=22517998136903168 simulated max-path degree=16838787253187300 terminal=527 sum(widths)=197328
+a=100 m=154742504910672534362390528 cap=773712524553362671812037504 simulated max-path degree=578578604994587290941815756 terminal=814 sum(widths)=394368
+mod 5, 3 bits per pad: left TV=11/64, right TV=0, bound=3/5
+mod 5, 5 bits per pad: left TV=19/512, right TV=0, bound=3/20
+mod 5, 7 bits per pad: left TV=179/16384, right TV=0, bound=3/80
+even cuts: override probability=21/256, left TV=129/1024, right TV=0, failure=0

@@ -1,0 +1,10 @@
+R=1, fan=1, K=4: 1 leaf choices, 16 exhaustive states, 16 isolated flips
+R=2, fan=1, K=4: 1 leaf choices, 128 exhaustive states, 128 isolated flips
+R=3, fan=1, K=4: 1 leaf choices, 1024 exhaustive states, 1024 isolated flips
+R=2, fan=2, K=4: 8 leaf choices, 24 fixed states, 192 isolated flips
+R=3, fan=2, K=32: 16 leaf choices, 24 fixed states, 384 isolated flips
+R=4, fan=2, K=128: 32 leaf choices, 24 fixed states, 768 isolated flips
+TV check (denominator 2560542): projected flip 58, maximum left discrepancy 230, right discrepancy 0
+F2: downward-closure rank verified for 255 table families
+F3: downward-closure rank verified for 255 table families
+F5: downward-closure rank verified for 255 table families
