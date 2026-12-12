@@ -1,0 +1,22 @@
+rays p 2 directions 15 incidences 28 max list incl pivot 3 decompositions 64
+rays p 3 directions 40 incidences 86 max list incl pivot 4 decompositions 324
+rays p 5 directions 156 incidences 382 max list incl pivot 4 decompositions 2500
+binary cube dimension 4 nonpivot marks 32 max 2
+binary cube dimension 5 nonpivot marks 80 max 3
+flag F 2 TV 0, worst error 0 unit gradient mass 0
+flag F 3 TV 0, worst error 0 unit gradient mass 0
+flag F 5 TV 0, worst error 0 unit gradient mass 1
+flag F 4 TV 0, worst error 1/8 unit gradient mass 7/8
+flag F 9 TV 0, worst error 1/27 unit gradient mass 26/27
+primitive guard, common prime divisors below 80 [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
+rational two-slot mask p 2 max surviving 1 of 256
+rational two-slot mask p 3 max surviving 4 of 256
+rational two-slot mask p 5 max surviving 16 of 256
+rational two-slot mask p 7 max surviving 36 of 256
+rational two-slot mask p 11 max surviving 100 of 256
+rational two-slot mask p 13 max surviving 144 of 256
+rational two-slot mask p 17 max surviving 225 of 256
+rational trace p 2 TV 0, all correct, protected 44 exceptional unit 0 exceptional nonunit 20
+rational trace p 3 TV 0, all correct, protected 152 exceptional unit 0 exceptional nonunit 64
+rational trace p 5 TV 0, all correct, protected 776 exceptional unit 0 exceptional nonunit 224
+rational trace p 7 TV 0, all correct, protected 2264 exceptional unit 0 exceptional nonunit 480
