@@ -1,0 +1,16 @@
+b,1000*y,1000*coefficient 1 4404 3388
+b,1000*y,1000*coefficient 2 3236 2575
+b,1000*y,1000*coefficient 4 2602 2132
+b,1000*y,1000*coefficient 8 2282 1908
+code w,h,b,L,m,distance 4 2 1 2 3 2
+  t,keys,words,residual terms,max degree 3 6 1 7 2
+  t,keys,words,residual terms,max degree 4 10 13 59 2
+code w,h,b,L,m,distance 7 3 2 5 5 3
+  t,keys,words,residual terms,max degree 5 25 1 31 4
+  t,keys,words,residual terms,max degree 6 41 91 1017 4
+  t,keys,words,residual terms,max degree 7 63 715 20287 4
+code w,h,b,L,m,distance 8 3 1 3 6 3
+  t,keys,words,residual terms,max degree 6 21 1 63 5
+  t,keys,words,residual terms,max degree 7 28 49 1893 5
+  t,keys,words,residual terms,max degree 8 36 197 26457 5
+three sites U [10, 20, 20] D [1, 1, 1] total bits 53 seeds per target 1048576 edges 16777216 unit columns 268435456 TV 0,0,0
