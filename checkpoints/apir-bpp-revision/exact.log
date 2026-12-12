@@ -1,0 +1,15 @@
+CRT 5,7: ordinary bad moments / 26 = 24 example (bit, exponent) ((0, 0), Fraction(-1, 96))
+corrected stencil degree 33 support points 499 rational top=1, bad moments / 26 = 0
+mod 11: cut 7 both centers x 4096 public arguments, top OK, 12 near-top zeros, nonzero low remainder, direct checks 14
+split identities: 1536 frequencies/width cases
+full prefix permutations: 4 targets x 256 seeds
+characteristic 5 scalar obstruction: 4096 pointwise identities
+binary linear scalar-extension sanity: 16384 dot-product edges (not Theorem 28 end-to-end)
+schedule a 256 b 136 J 128 D cap bits 243
+schedule a 512 b 152 J 228 D cap bits 497
+schedule a 131072 b 280 J 30841 D cap bits 131041
+BPP (44)-(45) F4 word, all true arguments incl. repeated labels: 320
+unrestricted readout on honest interior pads: equal LHS, RHS gap 256 distinct input names 512
+aggregate-table top character invisible below 2p for p=3,5
+threshold-jet F5 toy: center 0 min digit weight 6
+threshold-jet F5 toy: center 1 min digit weight 4

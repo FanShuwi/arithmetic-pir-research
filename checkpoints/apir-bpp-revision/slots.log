@@ -1,0 +1,3 @@
+complete joint query, 4 targets, TV=0 both sides 3 1024 tapes per target [((1, 1), 3572), ((1, 2), 268), ((2, 1), 236), ((2, 2), 20)]
+complete joint query, 4 targets, TV=0 both sides 5 4096 tapes per target [((1, 1), 9124), ((1, 2), 2652), ((2, 1), 3420), ((2, 2), 1188)]
+scaled two-pass decoding F5, all public arguments, selected real tapes [((1, 1), 5936), ((1, 2), 616), ((2, 1), 592), ((2, 2), 24)] failed wrong guesses 9933
