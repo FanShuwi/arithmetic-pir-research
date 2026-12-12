@@ -1,0 +1,5 @@
+p,e,D, pairs rescued, pairs actually bad, higher trace powers needed 2 6 4 24 76 0
+p,e,D, pairs rescued, pairs actually bad, higher trace powers needed 2 12 7 1440 4336 144
+example degrees / inputs / (piece,power) / generator (6, 4, 1006, 1970, ((4, 1), (3, 3)), 181)
+ternary monic polynomial, ascending non-leading coefficients (1, 0, 0, 0, 0, 1)
+p,e,D, pairs rescued, pairs actually bad, higher trace powers needed 3 6 4 23328 64881 0

@@ -1,0 +1,4 @@
+base polynomial fails / equal residues 6 [6, 7] [2, 4]
+admissible d / native roots / nonzero ordered unit differences 6 [2, 3] 240
+honest i,alpha,pad tapes / false project-before-evaluation shortcut errors 384 32
+full-ring repeated-label checks 64

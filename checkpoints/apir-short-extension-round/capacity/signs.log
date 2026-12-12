@@ -1,0 +1,4 @@
+record,bit / mass / min signed mean / max second moment 0 0 1 7/8 49/16
+record,bit / mass / min signed mean / max second moment 0 1 1 7/8 49/16
+record,bit / mass / min signed mean / max second moment 1 0 7/8 49/64 637/256
+record,bit / mass / min signed mean / max second moment 1 1 7/8 49/64 637/256
