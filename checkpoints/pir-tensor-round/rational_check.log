@@ -1,0 +1,5 @@
+q 11 dependent chart, outputs 11 best successes 11 defined 110
+q 11 independent chart, nonsingular outputs 121 max success count per output 2
+q 101 dependent chart, outputs 101 best successes 101 defined 10100
+q 101 independent chart, nonsingular outputs 10201 max success count per output 2
+F5 low individual degrees 3,4; monomial torus outputs 16 joint Jacobian rank 1

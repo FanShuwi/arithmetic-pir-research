@@ -1,0 +1,5 @@
+path 7 role 0 common rank 32 per-edge defect 2 kept proofs 508 least survival 35/48
+path 7 role 1 common rank 32 per-edge defect 2 kept proofs 508 least survival 35/48
+per name: two polar classes, up to four further linear tests
+all 8 residuals determined from one six-row space on all 4096 inputs
+F4 projective alignment: good pairs 3 unscaled cancellation errors 36 of 48

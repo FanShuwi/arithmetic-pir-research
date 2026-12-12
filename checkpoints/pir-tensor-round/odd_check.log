@@ -1,0 +1,4 @@
+Z/9: full image generators 2, reduced rank 1, extensions [(2, 4), (5, 4), (8, 4)] and direct nonunit 3e0
+digit subtraction checks 2408 naive digit addition fails at 1+2 mod 9
+Z/45 low-generator CRT layers checked
+trit interpolation points 6561 degree 6

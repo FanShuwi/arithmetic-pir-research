@@ -1,0 +1,19 @@
+d=1 t=2 r=4 independent=16/22 AND_feasible=False
+d=1 t=2 r=5 independent=32/32 AND_feasible=True
+  row terms=15 degree=30, all translates OK
+d=2 t=1 r=3 independent=26/28 AND_feasible=True
+  row terms=9 degree=7, all translates OK
+d=2 t=1 r=4 independent=36/36 AND_feasible=True
+  row terms=9 degree=15, all translates OK
+d=2 t=2 r=5 independent=201/204 AND_feasible=True
+  row terms=77 degree=31, all translates OK
+d=2 t=2 r=6 independent=292/292 AND_feasible=True
+  row terms=59 degree=63, all translates OK
+d=3 t=2 r=6 independent=1226/1232 AND_feasible=True
+  row terms=143 degree=63, all translates OK
+d=3 t=2 r=7 independent=1688/1688 AND_feasible=True
+  row terms=153 degree=127, all translates OK
+d=2 t=3 r=7 independent=1512/1516 AND_feasible=True
+  row terms=313 degree=127, all translates OK
+d=2 t=3 r=8 independent=2308/2308 AND_feasible=True
+  row terms=465 degree=255, all translates OK

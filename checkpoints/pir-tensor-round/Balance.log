@@ -1,0 +1,7 @@
+'BinaryBalance.rowTwoStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBalance.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBalance.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBalance.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBalance.active' depends on axioms: [propext, Quot.sound]
+'BinaryBalance.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBalance.weightCost' depends on axioms: [propext, Classical.choice, Quot.sound]

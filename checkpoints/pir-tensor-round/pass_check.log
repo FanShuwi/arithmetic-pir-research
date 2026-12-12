@@ -1,0 +1,10 @@
+d=1 t=1 r=3 independent=8/8 AND_feasible=True
+d=2 t=1 r=4 independent=36/36 AND_feasible=True
+h=2 D=3 r=6 chart=40 marked/detecting/retained=[((1, 0, 0), 4), ((1, 1, 0), 4), ((1, 1, 1), 4), ((2, 0, 0), 8), ((2, 1, 0), 16), ((2, 1, 1), 16), ((2, 2, 0), 8), ((2, 2, 1), 16), ((2, 2, 2), 8)]
+  G terms=3301, degree=4, symbolic all 30 bits correct
+  repeated overlapping names=15, real shift verified symbolically
+d=1 t=1 r=3 independent=8/8 AND_feasible=True
+d=2 t=1 r=4 independent=36/36 AND_feasible=True
+h=2 D=4 r=6 chart=144 marked/detecting/retained=[((1, 0, 0), 24), ((1, 1, 0), 24), ((1, 1, 1), 24), ((2, 0, 0), 24), ((2, 1, 0), 48), ((2, 1, 1), 48), ((2, 2, 0), 24), ((2, 2, 1), 48), ((2, 2, 2), 24)]
+  G terms=11931, degree=4, symbolic all 38 bits correct
+  repeated overlapping names=18, real shift verified symbolically

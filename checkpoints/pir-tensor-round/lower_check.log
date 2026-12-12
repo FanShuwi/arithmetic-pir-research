@@ -1,0 +1,3 @@
+sign cube F3, disjoint ranks {0: 1, 1: 140, 2: 588} tests 2916 direct 1400 diagonal edits 896 nonzero correlations 2698
+native F5 cubic coset/probe tests 960
+F2 exact recovery for 8 inputs, joint gradient rank 2, augmented rank 3
