@@ -1,0 +1,48 @@
+# 核验与来源
+
+在该目录用 CPython 3.12 运行，只有标准库。使用 LF 行尾，不要打开 Python 优化。复跑器分别生成标准输出，与所附日志逐字节比较，并打印 SHA-256。
+
+~~~sh
+python3 -B replay.py
+~~~
+
+## 核验内容
+
+* [reciprocal.py](reciprocal.py) 用截断卷积从 $1$ 开始逐项计算倒数，检验求逆与数字抽取，三个参数组合合计 28,352 次抽取。再展开小奇环，按数据库单位列平行计算，真的生成掩码系数和按位置合并的回复。空位保留在计费中。见 [reciprocal.log](reciprocal.log)。
+* $n=2$ 时每台上传全部 12 位。每个目标枚举所有 4,096 个种子，检查两台完整查询的频数、16,384 对查询、65,536 个单位列等式。$n=3$ 时把 8 个可能的完整偏移作为生成元，改传一个 8 位组合向量，右台翻转目标对应位。程序确认此例中生成元独立，且线性展开为相应的完整偏移。这里是单独的有限维版本，逐目标枚举 256 个种子与 16,384 个单位列等式。两例删去 $|J|>1$ 的项后，每对查询至少一个单位列错误。另测 $n=3$ 的完整 256 位版，48 对查询与 384 次单位列检查。这后一项是抽样。
+* [wires.py](wires.py) 实传逻辑上的域字，$\mathbb F_8=\mathbb F_2[g]/(g^3+g+1)$。每个八进制数字是一个字，低位在前依次是 $1,g,g^2$ 的系数，记录序号从零起。每张系数表按 $(k,c_1,\ldots,c_h)$ 字典序列出，在查询内按行相连，每三位装一字，末字空位补零。回复按选择器的整数掩码升序、$k$ 升序、$c$ 字典序填满。客户独立地按 $k$ 的二进制数位展开 Frobenius 乘积，并和逐次卷积法交叉检查。三个实例用了固定的库和种子，分别遍历全部 4、8、32 个目标。详细收发见 [wires.log](wires.log)。脚本内部直接把逻辑字列交给两台独立函数，无外部网络。
+* [translations.py](translations.py) 检查幂零乘积恒等式、全体小二元实例的有限消元、素数 2、3、5 上的核计算、达到二次维数的例子以及六变量二次方向的见证。最后一项在 $2^{15}$ 个掩码上逐一检查全部 64 点的代数正规形，见 [translations.log](translations.log)。这些检查对应 [TRANSLATIONS](TRANSLATIONS.md) 的纯平移定理。
+* 四条记录及更大的数值例只取小奇环，不声称生成了渐近规模的原始设计。通用构造、复杂度和一般下界是数学证明。这些实验没有证明最优性。
+
+## 输入归档
+
+已读取本轮补传的 `APIR-short-extension-full-handoff.md`，含 Work 原始指令、完整回答和五份正文。附件 79,332 字节，SHA-256 为 `acf35b1780a7b64475c75b5bc4f1b94bf3b7abec26861fa63b4ec9c4a8f39413`。下表中的正文也分别从已授权私仓按指定版本读取，逐份核对了去掉首尾空白后的正文与附件内对应文本一致。引用的旧指令作为历史材料。Work 的分段上界是对照，本目录的证明不调用该上界。
+
+| 版本和文件 | Git blob |
+|---|---|
+| [bea3624 · RESULT](https://github.com/FanShuwi/arithmetic-pir-research/blob/bea36240dd1b26d4387ec765d1049897e049bb98/checkpoints/apir-short-extension-round/RESULT.md) | `b37f26b9725602a9ddbe1b71ef6e371582fb63dd` |
+| [bea3624 · TERMINAL](https://github.com/FanShuwi/arithmetic-pir-research/blob/bea36240dd1b26d4387ec765d1049897e049bb98/checkpoints/apir-short-extension-round/native/TERMINAL.md) | `5229555024589fbe8884b6d7e49a2a0e411a2afb` |
+| [bea3624 · LIMITS](https://github.com/FanShuwi/arithmetic-pir-research/blob/bea36240dd1b26d4387ec765d1049897e049bb98/checkpoints/apir-short-extension-round/native/LIMITS.md) | `94bbfba4689fd938d1438f38542c8c80bb7ef0d4` |
+| [be355b1 · RESULT](https://github.com/FanShuwi/arithmetic-pir-research/blob/be355b1f46aaa0c8352c4c5593cec123441347f0/checkpoints/apir-two-front-round/RESULT.md) | `fc91c100cc52f9e8990cd3be61e282c31e8cc252` |
+| [c8aaa6b · RESULT](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/RESULT.md) | `c993bba62a1ee12f9b00df104dba869621946795` |
+
+## 用到的先前有限证书
+
+[BOUND](BOUND.md) 引用了 `c8aaa6bb754167e3cfeb634486389d9e20dc95c4` 的 [local 文件夹](https://github.com/FanShuwi/arithmetic-pir-research/tree/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/local)。在含该对象的私仓中可另外执行以下命令。它无需切换分支和改写已有文件。
+
+~~~sh
+d="$(mktemp -d)"
+for f in p20.txt p21.txt p30.txt verify.py
+do
+  git show "c8aaa6bb754167e3cfeb634486389d9e20dc95c4:checkpoints/pir-shared-stage-round/local/$f" > "$d/$f" || exit 1
+done
+python3 -B "$d/verify.py"
+~~~
+
+本轮直接以该版本四个原文件重跑得到以下输出。只重跑了这三张表的代数正规形证书，没有重跑旧分支的全部搜索、真值表或 Lean。
+
+~~~text
+d=2 b=3 q=0 reps=72 terms=72 by_x_degree=[(1, 35), (2, 36), (3, 1)] row_degree=4 derivatives=[0, 0]
+d=2 b=5 q=1 reps=298 terms=1486 by_x_degree=[(1, 210), (2, 380), (3, 895), (5, 1)] row_degree=6 derivatives=[0, 0]
+d=3 b=4 q=0 reps=13454 terms=119182 by_x_degree=[(1, 8883), (2, 57777), (3, 52521), (4, 1)] row_degree=7 derivatives=[0, 0, 0]
+~~~

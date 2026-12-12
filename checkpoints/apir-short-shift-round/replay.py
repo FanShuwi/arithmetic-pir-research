@@ -1,0 +1,23 @@
+"""Byte-compare every saved local experiment. No packages, downloads, or -O."""
+from pathlib import Path
+from hashlib import sha256
+from subprocess import run
+import sys
+
+
+def replay(stem):
+    here = Path(__file__).resolve().parent
+    expected = (here / (stem + '.log')).read_bytes()
+    process = run([sys.executable, '-B', stem + '.py'], cwd=here,
+                  capture_output=True, check=True)
+    if process.stdout != expected:
+        sys.stderr.buffer.write(process.stdout)
+        raise RuntimeError(stem + ' did not match its log')
+    print(stem, 'PASS', len(expected), sha256(expected).hexdigest(), flush=True)
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Run without -O')
+    for name in ('reciprocal', 'translations', 'wires'):
+        replay(name)

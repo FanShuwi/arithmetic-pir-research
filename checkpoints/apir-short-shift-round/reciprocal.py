@@ -53,6 +53,8 @@ class Series:
     def mul(self, f, g, max_degree=None):
         out = set()
         limit = self.size if max_degree is None else tuple(i+1 for i in max_degree)
+        if max_degree is not None:
+            g = [b for b in g if all(x < n for x, n in zip(b, limit))]
         for a in f:
             for b in g:
                 c = tuple(x+y for x, y in zip(a, b))
