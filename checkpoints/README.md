@@ -4,6 +4,7 @@ The paths below preserve the sibling layout needed by the local replay scripts. 
 
 | Question | Proof and replay |
 |---|---|
+| What does low degree of an optimal two-sided recovery contribution force in strict APIR? | [One-site upload and download tradeoff, sharp examples and limits](apir-strict-lower-round/RESULT.md), [native two-point interpolation](apir-strict-lower-round/NATIVE.md), [exact checks](apir-strict-lower-round/check.py) and [results](apir-strict-lower-round/exact.log) |
 | Does polynomial circuit size constrain the joint use of native replies under negligible error? | [Size and control-depth tradeoff](apir-size-lower-round/RESULT.md), [local directions and simultaneous choices](apir-size-lower-round/LOCAL.md), [cross-prime straight-line programs](apir-size-lower-round/TRACE.md), [exact checks](apir-size-lower-round/check.py) |
 | Does the relaxed AIS bound hold over every finite field, and which low-degree seeds admit a deterministic repair? | [Pinned upper bound](apir-relaxed-ais-round/RESULT.md), [independent review and four widths](apir-relaxed-ais-review/RESULT.md), [non-resampling repair and its limit](apir-relaxed-ais-review/fallback/COVER.md), [exact replay](apir-relaxed-ais-review/replay.py) |
 | Which shared replies give an all-field protocol and which lose a target? | [Work report](apir-common-readout-round/RESULT.md), [independent cross-review and four costs](apir-common-readout-review/RESULT.md), [independent replay](apir-common-readout-review/replay.py) |

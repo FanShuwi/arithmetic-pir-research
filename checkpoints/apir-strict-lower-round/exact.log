@@ -1,0 +1,8 @@
+Two-point interpolation over Q: splits & orientations 110 D=0..9; characteristic-two failure at D=2 confirmed
+Integer top-coefficient weights D = 1 [-1, 1]
+Integer top-coefficient weights D = 2 [2, 1, -2, 1]
+Integer top-coefficient weights D = 4 [20, 10, 4, 1, -20, 10, -4, 1]
+Pinned maps 256 non-origin pair laws exact; mean TV by pin ['3/32', '11/128', '11/128', '11/128']
+F2 cubic, widths (7, 7, 8, 8) targets 35 whole edges 4480 ANF 2; share span dimensions [15] strict growth tests 210
+Cubic signed integer column identities 1296
+Wrapper all decompositions 240 forced mass 7/8, each auxiliary coordinate supported on at most 1/8, D=2 threshold 1/4
