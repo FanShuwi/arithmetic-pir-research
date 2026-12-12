@@ -1,0 +1,6 @@
+p20.txt search: 905 candidates, 890 pivots
+p21.txt search: 2613 columns, 6432 equations, 2487 pivots
+p30.txt search: 107373 columns, 332059 equations, 104857 pivots
+p20.txt identical
+p21.txt identical
+p30.txt identical

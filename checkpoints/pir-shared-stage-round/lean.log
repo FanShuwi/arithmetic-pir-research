@@ -1,0 +1,3 @@
+'PIRSpare.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PIRSpare.sharedPool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PIRSpare.fitLeaf' depends on axioms: [propext, Quot.sound]
