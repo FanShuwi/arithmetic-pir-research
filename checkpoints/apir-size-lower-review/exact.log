@@ -1,0 +1,12 @@
+F2: unchanged and correct 32/32, two nonzero decoder partials, unit derivative 0, both local Jacobians zero 32, query TV 0
+F4: unchanged and correct 128/128, two nonzero decoder partials, unit derivative 64, both local Jacobians zero 48, query TV 0
+F3: unchanged and correct 72/72, two nonzero decoder partials, unit derivative 0, both local Jacobians zero 72, query TV 0
+F9: unchanged and correct 648/648, two nonzero decoder partials, unit derivative 432, both local Jacobians zero 144, query TV 0
+F5: unchanged and correct 200/200, two nonzero decoder partials, unit derivative 0, both local Jacobians zero 200, query TV 0
+F25: unchanged and correct 5000/5000, two nonzero decoder partials, unit derivative 4000, both local Jacobians zero 600, query TV 0
+F7: unchanged and correct 392/392, two nonzero decoder partials, unit derivative 392, both local Jacobians zero 0, query TV 0
+F49: unchanged and correct 19208/19208, two nonzero decoder partials, unit derivative 19208, both local Jacobians zero 0, query TV 0
+F2: formal transition coefficients checked 1050
+F3: formal transition coefficients checked 3900
+F5: formal transition coefficients checked 23250
+Marginally independent H=M xor R and R: 64 decodable masks at fixed R, label capacity 2
