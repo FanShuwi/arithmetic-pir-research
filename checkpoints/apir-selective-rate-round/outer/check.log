@@ -1,0 +1,4 @@
+all local integer changes 144, target coordinates 256
+d=2, complete tapes over all targets 4096 unit coordinates 65536 outside-list zeros 110592
+d=5, signed local-digit checks including short last block 3072
+XOR masks negative control TV, fresh 0, reused 1

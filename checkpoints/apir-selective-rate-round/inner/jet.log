@@ -1,0 +1,4 @@
+carry mass: normalization and 39 moments on 444 weighted cube points
+two signed tables, supports 12 5 modulus bits 106
+first pass identities 128 wrong cut fails 112
+second pass virtual substitutions 40 three-bit children 10 virtual low-bit substitution fails 6 treating all terms as degree 4 fails 6

@@ -1,0 +1,3 @@
+all 256 honest decodings, 32 erasures and all reference miss averages, E probes 59/16
+J={0,1,2}: no simultaneous miss, min availability averaged 7/16
+I(X;A|Z,q) 13/16 weighted entropy 13/16 invalid product 63/64

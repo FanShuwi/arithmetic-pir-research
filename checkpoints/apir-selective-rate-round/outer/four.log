@@ -1,0 +1,4 @@
+d=6, all seed-target-unit triples 262144
+d 6 ring 33 Fourier coordinates 64 list 8 whole database tapes 4
+d 14 ring 33 Fourier coordinates 16384 list 576 whole database tapes 4
+packing B=324, d=70, 17 divides 4l and R, all 71 radial identities

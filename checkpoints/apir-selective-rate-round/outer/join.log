@@ -1,0 +1,4 @@
+four hidden strings, 256 raw tuples each, 33 cell values, checked 33792
+complete physical views per target and site 1048576
+databases 8 outer tapes per target 16 inner triples per tape 16777216
+sentinel incidences 32 uncentered recovery failures 246 out of 512

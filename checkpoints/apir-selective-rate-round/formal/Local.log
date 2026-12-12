@@ -1,0 +1,6 @@
+'PrivateTriangle.recover_pair' depends on axioms: [propext]
+'PrivateTriangle.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateTriangle.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateTriangle.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateTriangle.pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateTriangle.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
