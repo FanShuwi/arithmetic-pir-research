@@ -1,0 +1,4 @@
+H d s, primitive rows, columns, one-short rank/augmented 1 2 5 32 32 16 17
+H d s, primitive rows, columns, one-short rank/augmented 2 1 4 36 81 26 27
+H=2 d=1 integer nonzeros, p=3 pad-center pairs, encoded sign evaluations 15 26244 419904
+suffix pivot, old detector count after high coefficient / next two directions 10 6 16

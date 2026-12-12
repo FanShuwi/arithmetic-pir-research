@@ -1,0 +1,5 @@
+p,Q,E,N,valid ratio 3 3 12 2 1 slot bits 140 negative degrees [12] weighted cases 1096 tail TV <= 2^(-k) with k 19
+d=12 explicit before correction 9 overlap excess without negative term 9
+p,Q,E,N,valid ratio 2 5 24 2 1 slot bits 331 negative degrees [18, 24] weighted cases 2424 tail TV <= 2^(-k) with k 24
+p,Q,E,N,valid ratio 3 5 24 3 72057594037927935/72057594037927936 slot bits 1641 negative degrees [18, 24] weighted cases 12528 tail TV <= 2^(-k) with k 38
+p,Q,E,N,valid ratio 2 32 64 3 72057594037927935/72057594037927936 slot bits 3532 negative degrees [] weighted cases 14640 tail TV <= 2^(-k) with k 44

@@ -1,0 +1,6 @@
+prime 2 complete-query exact counts and all target rows 128
+prime 3 complete-query exact counts and all target rows 1458
+prime 5 complete-query exact counts and all target rows 31250
+cubic and unimodular recombination over Z: 4 coefficient tests
+two cubic blocks at m=9, N=84, ranks without/with target, actual, diagonal, J1, J2: [(34, 34), (18, 19), (63, 64), (84, 84)]
+stable fiber basis over Q(s) above Q(s^2): rank 2 generically, rank 1 at t=0

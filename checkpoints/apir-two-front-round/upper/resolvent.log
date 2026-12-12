@@ -1,0 +1,5 @@
+p M H local values checked 2 1 1 24
+p M H local values checked 2 8 5 192
+p M H local values checked 3 9 4 216
+p M H local values checked 5 8 7 192
+GF(2^11) fixed g, both queries Moore-decoded. edges / names / role marginals 4096 2048 [1024, 1024]

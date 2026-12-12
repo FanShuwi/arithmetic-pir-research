@@ -1,0 +1,3 @@
+q, raw names, bad, reserve, true wraps incl tags, ordinary+explicit named edges per target 2 2048 248 496 [128, 128] 4096
+q, raw names, bad, reserve, true wraps incl tags, ordinary+explicit named edges per target 3 3072 372 744 [192, 192] 6144
+outer fair K0, rejected first slots, total weighted slots per target, name counts 21 2048 34359738368 [18435, 8109]

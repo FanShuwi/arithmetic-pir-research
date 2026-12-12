@@ -1,0 +1,5 @@
+prime-gap p=3,H=4,b=2: words/rank/nonzero words/terms/centers/tested errors 189 25 5 50 81 1377
+digit moments p=3,r=3,b=2: normalization + vanishing tests 162
+Walsh late H=p=3: complete edges / columns / packed addresses / equal marginals 1296 5184 648 [324, 324]
+illustrative short-cap marker failure numerator/denominator 2641590792 11609505792
+binary late H=3: translated evaluations with shared labels 384

@@ -1,0 +1,3 @@
+binary e,N,V,U,blocks,degree slots,exposure,correction 11 5 2 2 3 4096 4092 256
+ordinary tuples checked, exact named marginal support, weighted seeds per target 654720 65475 536870912
+merged dummy marker counts [524288, 523776, 523776]

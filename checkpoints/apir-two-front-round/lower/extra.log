@@ -1,0 +1,8 @@
+selector integer polynomial degree, exact monic divisions 198 30
+p, all edges, zero-slope edges, distinct joint right names 2 384 32 32
+p, all edges, zero-slope edges, distinct joint right names 3 4374 486 243
+p, all edges, zero-slope edges, distinct joint right names 5 93750 6250 3125
+punctured coefficient image p,m,size 2 3 7
+punctured coefficient image p,m,size 3 3 26
+punctured coefficient image p,m,size 5 2 24
+determining degree/rank, translated high-degree rank, sharp separated rank 3 10 4 4

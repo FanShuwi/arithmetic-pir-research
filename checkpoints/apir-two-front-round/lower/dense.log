@@ -1,0 +1,5 @@
+N, ranks U V U+V V+u1 V+u2 at common pair 66 (2, 32, 33, 32, 33)
+fixed generic-rank right point, ranks at s=0, t=-1 (honest), t=1 (missed) [(33, 33), (33, 34)]
+p, slopes hit, nonzero missed, aux coefficient checks, active right names 2 3 1 160 64
+p, slopes hit, nonzero missed, aux coefficient checks, active right names 3 7 2 810 729
+p, slopes hit, nonzero missed, aux coefficient checks, active right names 5 21 4 6250 15625
