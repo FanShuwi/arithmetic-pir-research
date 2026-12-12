@@ -1,0 +1,7 @@
+Z: D=2, d=1, t=4, 9 monomials, all 4 centers and digit weights p=3,5,7
+Z: D=3, d=2, t=7, 117 monomials, all 8 centers and digit weights p=3,5,7
+Z: D=4, d=2, t=8, 205 monomials, all 16 centers and digit weights p=3,5,7
+Z: D=2, d=3, t=8, 284 monomials, all 4 centers and digit weights p=3,5,7
+F3: 419904 true shifted matrices, complete marginals uniform, top retained and four near-top drops
+Counting: d_L=1, d_R=2, R≤2, dimension budget=216 < N=256
+2-layer collision: n=8, k=2, T=254, 256 genuine seeds, terminal projection 0, required joint Walsh sum 256

@@ -1,0 +1,7 @@
+F5, subfield degrees [31, 37, 41, 43, 47], Frobenius ranks [15, 36, 40, 42, 46]
+g=0, target 1: distinct answers required, both physical packets coincide
+F5: z^5-z fails at all base scalars, degree-37 rewrite valid on 160 honest edges
+F27, target 1: repeated root defeats all scalar specialization tests
+F8: 12288 joint corrected edge/data checks; full query marginals identical
+F27: 1944 joint corrected edge/data checks; full query marginals identical
+F25: 1800 joint corrected edge/data checks; full query marginals identical

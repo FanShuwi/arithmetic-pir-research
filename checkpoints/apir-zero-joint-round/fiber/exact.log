@@ -1,0 +1,16 @@
+p=2, m=2, q=2, h=3, D=3, W<=5: 15 forbidden shifts, 8 centers, 63 monomials (26 full support)
+p=2, m=2, q=2, h=3, D=4, W<=6: 15 forbidden shifts, 16 centers, 247 monomials (72 full support)
+p=3, m=2, q=3, h=3, D=5, W<=8: 1050 forbidden shifts, 32 centers, 29553 monomials (3272 full support)
+p=2, m=2, q=4, h=3, D=7, W<=11: 1295 forbidden shifts, 128 centers, 16285 monomials (2088 full support)
+p=2, h=3, blanks<=2, positions=(0, 3), q=2: 60 zero marginals sum with signs to 1 on all 192 words
+p=2, h=4, blanks<=3, positions=(0, 1, 2), q=2: 2079 zero marginals sum with signs to 1 on all 15228 words
+p=3, h=3, blanks<=2, positions=(0, 2), q=3: 224 zero marginals sum with signs to 1 on all 1248 words
+p=3, h=4, blanks<=3, positions=(1, 2), q=3: 728 zero marginals sum with signs to 1 on all 4864 words
+p=7, h=18, blanks<=38, places=8, q=7: all Lucas factors through D0=87, coarse count range 1..12
+p=19, h=40, blanks<=100, places=11, q=19: all Lucas factors through D0=299, coarse count range 1..15
+p=101, h=48, blanks<=48, places=6, q=101: all Lucas factors through D0=649, coarse count range 1..6
+p=2, q=4, split width 7: 24 contraction tests vanish at <4 detectors, desired value 1
+p=3, q=3, split width 5: 16 contraction tests vanish at <3 detectors, desired value 1
+p=3, q=9, split width 17: 1024 contraction tests vanish at <9 detectors, desired value 1
+p=5, q=5, split width 9: 96 contraction tests vanish at <5 detectors, desired value 1
+p=7, q=7, split width 13: 512 contraction tests vanish at <7 detectors, desired value 1
