@@ -1,0 +1,6 @@
+coefficient tests n,t,h,B,M,P 5 3 2 4 21 90112 tests 832
+coefficient tests n,t,h,B,M,P 8 3 3 2 7 4096 tests 23808
+coefficient tests n,t,h,B,M,P 7 2 1 8 9 640 tests 3712
+full n,t,h,D 2 1 1 2 per site U bits, V symbols 12 3 seeds per label 4096 edges 16384 unit checks 65536 TV 0,0 wrong edges if |J|>1 omitted 16384
+span n,t,h,D 3 2 2 4 per site U bits, V symbols 8 120 seeds per label 256 edges 2048 unit checks 16384 TV 0,0 wrong edges if |J|>1 omitted 2048
+sampled full n,t,h,D 3 2 2 4 per site U bits, V symbols 256 120 edges 48 unit checks 384

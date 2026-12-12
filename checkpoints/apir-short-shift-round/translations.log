@@ -1,0 +1,15 @@
+product 2 5 coefficients 32 annihilator 16 tests 41
+product 3 3 coefficients 27 annihilator 10 tests 35
+product 5 2 coefficients 25 annihilator 6 tests 31
+all binary pairs (actual dimension, bound) and counts [((2, 2), 4), ((3, 3), 180), ((4, 4), 840)]
+full kernels p,u,points 2 5 17 trials 35 largest actual 8 largest bound 9
+full kernels p,u,points 3 3 19 trials 35 largest actual 6 largest bound 11
+full kernels p,u,points 5 2 27 trials 35 largest actual 5 largest bound 21
+quadratic equality 3 dimension 7
+quadratic equality 4 dimension 11
+quadratic equality 5 dimension 16
+quadratic equality 6 dimension 22
+six-bit directions (bit masks) [3, 5, 9, 17, 33, 6, 10, 18, 34, 12, 20, 36, 24, 40, 48]
+six-bit ANF (monomial masks) [12291, 2181, 1285, 3077, 9221, 6149, 2121, 777, 2569, 9225, 6153, 10249, 1105, 657, 1553, 5137, 9233, 6161, 390, 2182, 1286, 330, 2122, 8266, 8330, 778, 4362, 8458, 210, 1106, 4178, 658, 4242, 8338, 4370, 8236, 2124, 2188, 1292, 2316, 4148, 1108, 1172, 2196, 1300]
+six-bit pairs checked 2097152 residual degree 3
+PASS
