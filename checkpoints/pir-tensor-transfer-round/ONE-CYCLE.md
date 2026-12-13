@@ -54,7 +54,7 @@ All samplings have fixed-length fair tapes, and the view estimates include the l
 
 ### Near the baseline with a stronger error requirement
 
-Use [UPPER `1, 3–5](../pir-shared-stage-round/UPPER.md) with $c=1/100$. The two lengths are $U,U$ for uploads and $V,V$ for downloads. The source has $Y,Y+(i^S)_S$ as its actual masks and the controls of both answers are the monomials in $i$ through the stated cap $J$, evaluated independently of the seed. Set $d=U$ or omit the constant coordinate. For $N=2^n$ the directions on the nonconstant coordinates have affine dimension exactly $U-1$ by independence of the distinct squarefree monomials. This also follows by inclusion inversion. For other $N$ use the full superset. Write $a=\lceil\log_2(n+2)\rceil$ and $\gamma=1/(2\log_2(10/7))+1/100<0.982$. Take
+Use [UPPER §§1, 3–5](../pir-shared-stage-round/UPPER.md) with $c=1/100$. The two lengths are $U,U$ for uploads and $V,V$ for downloads. The source has $Y,Y+(i^S)_S$ as its actual masks and the controls of both answers are the monomials in $i$ through the stated cap $J$, evaluated independently of the seed. Set $d=U$ or omit the constant coordinate. For $N=2^n$ the directions on the nonconstant coordinates have affine dimension exactly $U-1$ by independence of the distinct squarefree monomials. This also follows by inclusion inversion. For other $N$ use the full superset. Write $a=\lceil\log_2(n+2)\rceil$ and $\gamma=1/(2\log_2(10/7))+1/100<0.982$. Take
 $$
                    h=2^{\lfloor a^2/100\rfloor}.
 $$
