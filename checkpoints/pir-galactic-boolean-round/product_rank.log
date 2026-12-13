@@ -1,0 +1,12 @@
+p 3 N 36 ranks 33 12 branches/pairs/zero pairs [(2, 24, 48), (4, 16, 32)]
+p 5 N 36 ranks 36 16 branches/pairs/zero pairs [(2, 24, 48), (4, 16, 32)]
+p 11 N 36 ranks 36 16 branches/pairs/zero pairs [(2, 24, 48), (4, 16, 32)]
+8-bit equality N=256 ranks 37 37 first and second (branches,good,zero) (8, 256, 1536) (8, 32, 192)
+hit 12600 ['0', '0', '1/20', '11/70', '11/36', '33/70', '19/30', '7/9', '9/10']
+recurrence integer tests 780
+a 64 d 40 illustrative lower log s / a^2 0.15644
+a 128 d 100 illustrative lower log s / a^2 0.27466
+a 256 d 224 illustrative lower log s / a^2 0.36223
+a 1024 d 984 illustrative lower log s / a^2 0.45415
+a 4096 d 4048 illustrative lower log s / a^2 0.48592
+a 65536 d 65472 illustrative lower log s / a^2 0.49881

@@ -112,6 +112,14 @@ $$
 $$
 则 $m\le(d+1)q-1$，允许扩域可以取等。两个修正都可不对称。对任一依赖失配模式的相位，设最小修正次数是 $s$。每位置 $g$ 个符号时，即使改用任意两张矩阵 $I=A+\Lambda\circ B$，其最小秩和也在 $g^s/\binom ms$ 和 $2\binom ms g^s$ 之间。给出 $243$ 位库上 $(11,11,54,54)$ 位的普通双服务器协议。该族的总通信没有改进主界。
 
+## 进展 15　去掉相位对称性
+
+[两个低秩矩阵的消去](PRODUCT.md)。在密度 $\rho$ 的指标上要求 $A-\Lambda\circ B$ 是非零对角阵。$\Lambda(x,y)$ 对每列分别是 $s$ 个非零函数的乘积，每个函数最多看 $O(a^c)$ 个行标签位。若两秩及 $1/\rho$ 不超过 $2^{O(a^2)}$，则
+$$
+                  \log_2 s\ge \tfrac12 a^2-(c+3)a\log_2 a-O(a).
+$$
+证明取逐步增长的位置块，在保留对角元时允许相消项中大量零元。对于一侧有逐列乘相位的测量空间、另一侧完全任意的实际协议，给出有错、非线性联合读出和小泄漏的条件版本。仅在因子数可按实际通信计费时才转成同阶位数下界。一般平移、任意大群中的隐式计算、一般 PIR 不在该结论之内。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -133,6 +141,7 @@ python3 -B posterior.py | diff -u posterior.log -
 python3 -B gap.py | diff -u gap.log -
 python3 -B extract.py | diff -u extract.log -
 python3 -B distance.py | diff -u distance.log -
+python3 -B product_rank.py | diff -u product_rank.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -162,3 +171,5 @@ python3 -B distance.py | diff -u distance.log -
 [extract.py](extract.py) 使用一台六次、一台二次的三元小协议，检查原始错误随库变化、端点信息增量、单次投影的空缺以及 93,312 次线性恢复。见[日志](extract.log)。
 
 [distance.py](distance.py) 检验七组阈值两侧的全系数消元、153 组分层公式、三位置三元相位穷举对偶和 $243$ 位协议。见[日志](distance.log)。
+
+[product_rank.py](product_rank.py) 检验三种素数上的两步消去、八位指标上的低秩实例、12,600 组碰块计数和递推。见[日志](product_rank.log)。
