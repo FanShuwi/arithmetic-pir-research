@@ -126,6 +126,12 @@ $$
 
 对所有统一线性取向 $\sigma(W)+\sigma(W)^\top=W$，特征二下 $\sigma(u v^\top+v u^\top)$ 的最小可能符号秩正是 $N-1$。二元随机 $u,v$ 时任意规则的平均秩至少 $(N-1)/4$。证明在极大秩点用两个扰动的混合项逼出一个不应消失的平方。这个限制只针对统一线性取向，未排除按名字选空间或一般二次协议。
 
+## 进展 17　只留下对角倒数的一次平移
+
+[RECIPROCAL](RECIPROCAL.md) 给出一组不同的线性协议。用群特征 $\psi_j$ 在标签上的倒数作基。若任意不同两列满足 $1=\psi_k A_{jk}+\psi_j B_{jk}$，系数族分别占 $b_L,b_R$ 维，则左台回 $b_L$ 项，右台回 $b_R+1$ 项，客户端可全部消掉非对角项。每边上传完整群名，每项支付域宽。一个右系数必须允许随左名变化。两边共用一个系数函数时，每端上传至少 $2N-O(\log N)$ 位。更一般地，由极大子集乘积互异族给出实际系数的乘积维数界。
+
+在八个迹一标签上，连续四个幂最多生成七个独立列，稀疏幂 $\{0,1,3,13\}$ 能生成八列，四段为 $(4,4,16,20)$，TV 零、错误零。只用于辨别有限点集上的选幂，未改善一般上界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -149,6 +155,7 @@ python3 -B extract.py | diff -u extract.log -
 python3 -B distance.py | diff -u distance.log -
 python3 -B product_rank.py | diff -u product_rank.log -
 python3 -B polar.py | diff -u polar.log -
+python3 -B reciprocal.py | diff -u reciprocal.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -182,3 +189,5 @@ python3 -B polar.py | diff -u polar.log -
 [product_rank.py](product_rank.py) 检验三种素数上的两步消去、八位指标上的低秩实例、12,600 组碰块计数和递推。见[日志](product_rank.log)。
 
 [polar.py](polar.py) 复算二至四维取向最优值、32,768 个偏差恒等式和 122,048 次逐库解码。见[日志](polar.log)。
+
+[reciprocal.py](reciprocal.py) 检查商环中的全部候选团、乘积展开和 30,720 次域上协议解码。见[日志](reciprocal.log)。

@@ -1,0 +1,9 @@
+0x103 period 63 number of powers 2 ranks:counts [(5, 31)]
+0x103 period 63 number of powers 3 ranks:counts [(5, 3), (6, 176), (7, 452)]
+0x117 period 15 number of powers 3 ranks:counts [(4, 1), (5, 30)]
+0x117 period 15 number of powers 4 ranks:counts [(6, 8), (7, 79), (8, 4)]
+0x10117 period 31 number of powers 3 ranks:counts [(4, 145)]
+0x10117 period 31 number of powers 4 ranks:counts [(5, 705), (6, 310)]
+dissociated exponents [1, 3, 5] span after reduction 8
+orders of evaluation in exponent coordinates [3, 6, 7, 9, 11, 12, 13, 14]
+J [0, 1, 3, 5, 6, 10, 13, 14] F [0, 1, 3, 13] decodes 30720 bits (4, 4, 16, 20)
