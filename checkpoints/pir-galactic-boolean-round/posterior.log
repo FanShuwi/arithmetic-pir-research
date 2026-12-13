@@ -1,0 +1,10 @@
+tree: n,steps,nodes,max averaged miss 5 4 1681 29/128
+per-step per-index miss [['15/64', '15/64', '29/32', '29/32', '29/32'], ['0', '0', '0', '0', '0'], ['0', '0', '0', '0', '0'], ['0', '0', '0', '0', '0']]
+postselection: k,blocks,freq on S,outside 3 2 1/6 1/2
+postselection: k,blocks,freq on S,outside 4 4 1/14 1/2
+postselection: k,blocks,freq on S,outside 5 8 1/30 1/2
+postselection: k,blocks,freq on S,outside 6 16 1/62 1/2
+postselection: k,blocks,freq on S,outside 7 32 1/126 1/2
+feedback: k,cases,event,spectrum success on event,pair witness 1 1024 1/2 1/2 0
+feedback: k,cases,event,spectrum success on event,pair witness 2 12288 1/2 1/2 7/32
+feedback: k,cases,event,spectrum success on event,pair witness 3 114688 1/2 1/2 39/128
