@@ -1,0 +1,5 @@
+exact marked triples on databases 6144 pairs 2304 max row/column sum 16
+X 0 two-list squared Frobenius error K=1,2,7,19 ['12165/64', '12255/256', '1815/448', '13785/23104']
+X 5 two-list squared Frobenius error K=1,2,7,19 ['21093/128', '21279/512', '22209/6272', '24441/46208']
+X 11 two-list squared Frobenius error K=1,2,7,19 ['89417/512', '90171/2048', '93941/25088', '102989/184832']
+X 15 two-list squared Frobenius error K=1,2,7,19 ['12165/64', '12255/256', '1815/448', '13785/23104']

@@ -72,7 +72,7 @@ At $W=0$ read the product as zero. The query names for the simulated protocol an
 
 ### The tree at one piece
 
-Use the entropy argument of [POSTERIOR `2–3](../pir-galactic-boolean-round/POSTERIOR.md), recording also the probability of retained tests. Fix $\alpha,a,P,T$. Start with $R$ the equations of $P$. A node has an ambient affine flat $P'$ with equation space $R$ and the candidate set $T'=T\cap P'$. Its potential is $\Phi=\log(|P'|/|T'|)$. At this node, for each target with $\Gamma>0$, normalize (4) by $\Gamma$ to give a test. A retained outcome $j$ carries $z_j$ and uses the equations of $H_j$. Dummy outcomes have no guess. In the distribution of a test on a uniform point of $T'$ let
+Use the entropy argument of [POSTERIOR §§2–3](../pir-galactic-boolean-round/POSTERIOR.md), recording also the probability of retained tests. Fix $\alpha,a,P,T$. Start with $R$ the equations of $P$. A node has an ambient affine flat $P'$ with equation space $R$ and the candidate set $T'=T\cap P'$. Its potential is $\Phi=\log(|P'|/|T'|)$. At this node, for each target with $\Gamma>0$, normalize (4) by $\Gamma$ to give a test. A retained outcome $j$ carries $z_j$ and uses the equations of $H_j$. Dummy outcomes have no guess. In the distribution of a test on a uniform point of $T'$ let
 $$
  m_i'=\Pr[\text{retained and }e_i\notin R+M_j],\quad
  d_i'=\Pr[\text{same and } z_j\ne X_i],\quad

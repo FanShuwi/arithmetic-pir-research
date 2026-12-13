@@ -70,4 +70,8 @@ The check counts each full local transcript **with** its own tape, independently
 
 ## Affine feedback
 
-Run `python3 -B feedback_check.py | diff -u feedback.log -` with standard Python. See [FEEDBACK `5–6](FEEDBACK.md) for the model, actual costs, and the distinction between the active atoms and an expression that only gives their sum. The script verifies the input distributions and all tree normalization equations with rational weights. It does not numerically estimate a relative entropy.
+Run `python3 -B feedback_check.py | diff -u feedback.log -` with standard Python. See [FEEDBACK §§5–6](FEEDBACK.md) for the model, actual costs, and the distinction between the active atoms and an expression that only gives their sum. The script verifies the input distributions and all tree normalization equations with rational weights. It does not numerically estimate a relative entropy.
+
+## Crossing answers from two samples of a single side
+
+Run `python3 -B unsampled_check.py | diff -u unsampled.log -` with standard Python. A four-bit protocol uses unequal nonuniform labels and an asymmetric decoder. All positive triples and databases are checked. For four databases the [script](unsampled_check.py) checks the matrix computed through the two independent B lists against the exact Gram expression through A. It separates the two one-sample and one joint contribution of the two-list covariance, verifies that each is present, and compares the matrix inequalities for four list sizes by rational elimination. It does not infer the lower bound from these examples.
