@@ -121,8 +121,47 @@ def relation():
     print("Newton operator tests", trials)
 
 
+def mixture():
+    p = 5
+    # On two binary positions the target is x0+x0*x1.  The shift
+    # response has degrees 5 and 2.  H is the affine space in x.
+    coeffs = (2, -pow(2,-1,p))
+    assert sum(c*v for c,v in enumerate(coeffs,1)) % p == 1
+    assert sum(c*c*v for c,v in enumerate(coeffs,1)) % p == 0
+    def A(y):
+        return (y[0]**p + y[0]*y[1]) % p
+    def P(y):
+        return sum(v*A([c*t for t in y]) for c,v in enumerate(coeffs,1)) % p
+    def add(y, x):
+        return [(s+t)%p for s,t in zip(y,x)]
+    def f(x):
+        return (x[0]+x[0]*x[1])%p
+    grid = list(product(range(2),repeat=2))
+    done = 0
+    for y in product(range(p),repeat=2):
+        assert P(y) == y[0]
+        for x in grid:
+            assert (A(add(y,x))-A(y)-x[0]*y[1]-x[1]*y[0])%p == f(x)
+            assert (P(add(y,x))-f(x))%p == (y[0]-x[0]*x[1])%p
+        for c in (1,2):
+            vals = {}
+            for X in product(grid,repeat=c):
+                w = [c*z for z in y]
+                for x in X:
+                    w = add(w,x)
+                vals[X] = (A(w)-sum(map(f,X)))%p
+            for i in range(c):
+                for fix in product(grid,repeat=c-1):
+                    terms = [vals[fix[:i]+(x,)+fix[i:]] for x in grid]
+                    assert (terms[0]-terms[1]-terms[2]+terms[3])%p == 0
+                    done += 1
+    print("mixed p=5 degrees 5 and 2, affine lines", done,
+          "separating coefficients", [v%p for v in coeffs])
+
+
 if __name__ == "__main__":
     relation()
     for p in (3,5,7,11):
         example(p)
     nonscaling()
+    mixture()

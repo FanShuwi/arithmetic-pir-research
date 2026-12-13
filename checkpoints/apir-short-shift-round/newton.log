@@ -4,3 +4,4 @@ l=p 5 directions 10 unit checks 3000 separate dense bits 69 whole prime words 29
 l=p 7 directions 14 unit checks 5880 separate dense bits 117 whole prime words 41 width 3
 l=p 11 directions 22 unit checks 14520 separate dense bits 227 whole prime words 65 width 4
 l=2 p=5 outside scaling, exact quadratic checks 100
+mixed p=5 degrees 5 and 2, affine lines 225 separating coefficients [2, 2]

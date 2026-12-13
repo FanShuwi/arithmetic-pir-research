@@ -121,3 +121,54 @@ On any affine binary face of dimension $j$ with $2^{j-1}<p$, the restriction of 
 [Program](newton.py), [output](newton.log). The operator tests use 200 pairs of cyclic translation lists of equal sum at every $1\le l<p$ for $p=3,5,7,11,13,17$. They compare the power-sum recurrences and (7) with actual products in the cyclic group algebra. The program verifies the $2p$-label scheme on every seed at $p=3$ and thirty sampled seeds each at $p=5,7,11$, for every target and unit database. At $p=5$ the two queries have nine prime elements each, the scalar site returns one and the other ten. The four separate messages cost 69 bits by dense coding or 29 three-bit words on a whole-word interface.
 
 Dropping (2) can break the test already at $l=2$, as the last 100 evaluations demonstrate. Take $p=5$, binary $x_1,x_2$, $\delta(x)=x$, $A(Y)=Y_1Y_2$, and subtract $Y_1Y_2+x_1Y_2+x_2Y_1$. The output is $x_1x_2$, although the two pairs of opposite corners agree on every coordinate sum and on the constant. Both sites receive two prime symbols and return respectively one and three. This single-function check costs 20 bits densely or eight three-bit words (each upload costs five bits, the downloads cost three and seven). Here the quadratic rule scales by $c^2$. It is homogeneous, but not of degree congruent to 1. Unrestricted nonhomogeneous rules are likewise outside (2).
+
+## 7. Beyond degree $p$ and a test for mixed scaling
+
+There is a stronger reason to look at genuinely mixed scaling. It is possible to remove the restriction to degree congruent to 1 from the **asymptotic local-feature conclusion for any single homogeneous part of bounded degree relative to $p$**. The relation test of §1 itself still needs (2), as the quadratic example shows.
+
+Write $H=\langle 1,h_1,\ldots,h_V\rangle$ over $K$. For $t\ge1$ use $H^t$ for the span of products of $t$ elements of $H$. Restrict attention to any subset $F$ of labels of size $M_F$, and bound each error there by $\epsilon$.
+
+### A diagonal observation
+
+Suppose first that for each nonzero prime scalar $c$ the function $A_f(cY)$ equals $\lambda(c)A_f(Y)$, with $\lambda$ a multiplicative character, and put $\lambda(0)=0$. For a homogeneous positive degree $d$ this is $\lambda(c)=c^d$. If $\lambda$ is not the identity then $f|_F\in H^2|_F$ whenever
+$$
+                         (2M_F^2+M_F)\epsilon<1.                 \tag{10}
+$$
+Choose nonzero $c,d'$ for which $\lambda(c+d')\ne\lambda(c)+\lambda(d')$. They exist because a unital additive function on the prime field is the identity. For every nonzero $b$ the function $A_f(Y+b\delta(x))-\lambda(b) f(x)$ is in $H$ on any labels passing (1) at $Y/b$. For $b=0$ it is constant in $x$.
+
+Choose a common uniform $Y$ for the array
+$$
+       A_f(Y+c\delta(x)+d'\delta(z))-\lambda(c)f(x)-\lambda(d')f(z)
+                             \qquad (x,z\in F).
+$$
+One test with fixed $z$ and one with fixed $x$ per pair make all columns and rows restrictions of $H$ functions. Impose also the individual tests on the diagonal with scalar $c+d'$ when nonzero. Every tested mask is uniform and (10) suffices. The array lies in the tensor product of the two restricted spaces, by expanding each axis in a basis extending a basis of the restricted space. Restriction to the diagonal is therefore in $H^2$. The diagonal also equals the nonzero scalar difference above times $f$ plus a member of $H$. This proves the observation. In particular, local coefficient supports of size at most $b$ already fail for the indicator on a face of dimension $2b+1$ if (10) holds. Thus (8) holds as stated also for **any one positive homogeneous degree at most $p a^{O(1)}$**, with no congruence requirement. The nonidentity scaling case needs no degree bound at all.
+
+### A finite test using several scalar classes
+
+Allow an arbitrary function on the mask. Suppose there are constants $\alpha_c\in K$, $1\le c\le t<p$, for which
+$$
+       \sum_{c=1}^t c\alpha_c=1,\qquad
+       P(Y)=\sum_{c=1}^t \alpha_c A_f(cY)
+                              \quad\text{satisfies (2)} .          \tag{11}
+$$
+The zero function qualifies as $P$. For a mixture of degrees with residues $r$ modulo $p-1$ a sufficient condition is that the vector $(c)_{c=1}^t$ not be in the span of $(c^r)_{c=1}^t$ for the residues other than the identity. Here residue zero is evaluated on the nonzero scalars. This follows by choosing the separating linear form, and it applies also to sums of arbitrary functions with those scaling laws. For example any residues among $1,2,\ldots,t$ satisfy the test by the Vandermonde determinant. A single other residue $r$ together with the identity permits $t=2$ if $2^r\ne2$ in the field.
+
+Then on $F$, $P(Y+\delta(x))$ agrees with $f(x)$ plus a function in $H^t|_F$, except for a fraction at most
+$$
+                        \epsilon'=\epsilon\sum_{c=1}^t cM_F^c     \tag{12}
+$$
+of uniform base masks. Indeed for each $c$ consider
+$$
+              A_f(cY+\delta(x_1)+\cdots+\delta(x_c))
+                              -\sum_{i=1}^c f(x_i).
+$$
+Every line parallel to an axis is an $H|_F$ function when the tests for that axis pass. There are at most $c M_F^c$ individual tests, each on a uniform mask. As above the whole array then lies in the tensor power. Taking its diagonal puts it in $H^c|_F$. Use (11) to combine the diagonals. The decoder coefficients on exceptional masks can be chosen arbitrarily. This step is a mathematical test with the same query size, not a communicating protocol that sends the larger list for free.
+
+Now apply §1 to $P$ with $\epsilon'$ and the decoder space $H^t|_F$. In the setting of §3 suppose (11) holds with fixed $t$, and retain the bound $\deg A_f\le p a^{O(1)}$ to force $p\ge n/a^{O(1)}$. Take each of the $j$-faces there for $F$. Then $M_F=2^j$ and the inflation in (12) is polynomial in $n$, so (4) still holds. Every $j$-set must lie in a direction support or the union of at most $t$ coefficient supports. With the original $m+V$ local features,
+$$
+      (1+m+V)^t\binom{tb}{j}\ge\binom n j,\qquad
+      \log_2 C_{\rm bit}\ge a^2/t-O_{c,t}(a\log a).               \tag{13}
+$$
+This still rules out a smaller order for fixed $t$. When the scalar spectrum cannot be separated by a short initial segment, (13) gives no such conclusion. In particular a bound that depends on $t$ cannot simply be applied to every nonhomogeneous response with a uniform constant.
+
+The last program test takes $p=5$, $A=Y_1^5+Y_1Y_2$, $f=x_1+x_1x_2$ on the binary square and the two nonzero scalars $1,2$ with coefficients $2,2$. This gives $P(Y)=Y_1$ on prime-symbol masks. The ordinary residual for $A$ is affine in $x$. After combining, the missing quadratic term belongs to $H^2$, illustrating why the larger space is charged. All 225 axis restrictions of the arrays used in the proof are checked. The original messages have the same lengths as the quadratic example in §6.
