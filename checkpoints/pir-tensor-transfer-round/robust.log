@@ -1,0 +1,5 @@
+corrections (8 bits, all nonzero multipliers and projections) 786432
+toy collision roots {0: 3, 1: 6, 2: 4, 3: 2}
+sparse target, PSD checks 16 sum Pi=I dimension 32
+trace power 2 independent 265/324 pairwise 265/324
+trace power 4 independent 11381/209952 pairwise 12011/209952

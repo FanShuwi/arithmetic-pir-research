@@ -1,0 +1,4 @@
+pair correlations [(Fraction(0, 1), 4), (Fraction(1, 4), 16), (Fraction(1, 2), 8)]
+graphs [[0, 4, 8, 12], [1, 5, 9, 13], [0, 5, 10, 15], [1, 4, 11, 14]]
+joint l1 12667/8192 hybrid biases [Fraction(13, 24), Fraction(59, 96), Fraction(49, 64), Fraction(1253, 1536)]
+chosen step 3 fixed-complement bias 1
