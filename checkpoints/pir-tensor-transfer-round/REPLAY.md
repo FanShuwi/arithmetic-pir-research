@@ -6,7 +6,7 @@ From this directory run
 bash replay.sh
 ~~~
 
-The finite tests use Python and NumPy. They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the seven optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+The finite tests use Python and NumPy. They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the eight optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
 
 ~~~bash
 LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
@@ -137,3 +137,9 @@ Run `python3 -B precision_check.py | diff -u precision.log -`. Six exact example
 ### Empirical client selection
 
 Run `python3 -B decoders_check.py | diff -u decoders.log -`. Enumerate all 4,096 triples of four-bit words at each of 36 toy triples of two endpoints and a colour. The empirical best score can be elevated even with nonlinear servers fixed. Check 1,024 falling-factorial moments for four-site permutations. Test all 65,536 assignments of two answer bits on one explicit list of eight words and compare two classes of readouts on the same three-bit assignment. The final line verifies a conservative numerical bound on [DECODERS (3)](DECODERS.md) using $\mathrm e<3$ and $\ln 2<1$, with no sampled graphs on the large parameters.
+
+### From nonflat amplitudes to one local answer
+
+Run `python3 -B weights_check.py | diff -u weights.log -`. The script checks all sign alignments on three shared trials, for two and three roles. Its restricted-word calculation sums the exact conditional law for one candidate tuple with densities $0,1,2^k$ in all combinations of five modes, allowing strong dependence, negative signed terms and high-density failures. The first test keeps all scales that can occur at the first role and uses exactly the corresponding trial multiplicities in [WEIGHTS §5](WEIGHTS.md). The second test keeps the extra intervening dyadic scales and rounds some multiplicities **up to a $k$th power** to keep this additional check rational. Both explicitly charge the change from deleting collisions. The numbers printed in millionths are enclosing rational intervals. The small test parameters are not chosen to meet the asymptotic constants. The integral padding test varies the active weights with the target and enumerates every role's 4,096 marginal slots at each of nine targets. The diagonal example has $2^N$ scalar sites and entries $T_i(a,\ldots,a)=(-1)^{a_i}$ for all $i$. Its signed multilinear norm always equals $N$, but optimizing only signs at the **flat** vector gives normalized value $\mathbb E|\sum_i Y_i|/N\le1/\sqrt N$. This is a check on naive unweighted evaluation, outside the theorem's large-message regime.
+
+[Coherence.lean](Coherence.lean) proves `JointDraw.align` and `JointDraw.select` for arbitrary finite sets of trials and roles. Only assignments in which all roles use the same trial survive, for arbitrary signed integer coefficients. See [the axiom report](coherence-lean.log). This does not formalize the entropy, operator bounds, probabilistic method or resource estimates.

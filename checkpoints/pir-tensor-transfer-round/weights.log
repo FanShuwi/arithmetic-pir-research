@@ -1,0 +1,10 @@
+k 2 sign products checked 72
+k 2 trial groups 2 filtered tuples 9 nonzero alignments 38 with collision change 38 negative terms 22 scaled signed sum 28 after deletion [27973510, 27973511)e-6
+k 2 trial groups 9 filtered tuples 9 nonzero alignments 38 with collision change 38 negative terms 22 scaled signed sum 28 after deletion [27954036, 27954037)e-6
+k 2 slots per label 4096 active range 951 1433 marginal counts [2182, 274, 410, 547, 683]
+k 3 sign products checked 1728
+k 3 trial groups 2 filtered tuples 61 nonzero alignments 126 with collision change 126 negative terms 56 scaled signed sum 79 after deletion [78747846, 78747847)e-6
+k 3 trial groups 10 filtered tuples 61 nonzero alignments 126 with collision change 126 negative terms 56 scaled signed sum 79 after deletion [78461183, 78461184)e-6
+k 3 slots per label 4096 active range 775 921 marginal counts [2182, 274, 410, 547, 683]
+diagonal N 12 operator score 1 uniform flat score 231/1024
+diagonal N 40 operator score 1 uniform flat score 34461632205/274877906944
