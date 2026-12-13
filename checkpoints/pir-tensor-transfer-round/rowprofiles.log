@@ -1,0 +1,9 @@
+nonlinear 3-bit dictionary: all 65536 deletions, worst best = 2
+singleton dictionary: optimum total 3 of 12, all 12 without deletions, 2 after
+whole function subset sums 14 of 16
+row 0 gain 33/1024 shift lower per 10000 11 other shift upper per 10000 39
+row 1 gain 65/512 shift lower per 10000 100 other shift upper per 10000 208
+row 2 gain 105/1024 shift lower per 10000 90 other shift upper per 10000 189
+row 3 gain 5/32 shift lower per 10000 232 other shift upper per 10000 429
+exact operator probes 1848
+squared shift triangle fails in Z/5: 5 > 2 * 2
