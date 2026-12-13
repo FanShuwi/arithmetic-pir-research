@@ -21,5 +21,5 @@ if __name__ == '__main__':
         raise RuntimeError('Run without -O')
     for name in ('reciprocal', 'translations', 'chain', 'carries', 'pairs', 'wires', 'transpose', 'ternary',
                  'find_groups', 'groups', 'walks', 'triples', 'couplings',
-                 'find_matrices', 'matrices', 'coded_pairs', 'packed'):
+                 'find_matrices', 'matrices', 'coded_pairs', 'packed', 'half'):
         replay(name)
