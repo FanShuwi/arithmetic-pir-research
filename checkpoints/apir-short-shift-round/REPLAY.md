@@ -194,3 +194,5 @@ $$
 * [diagonal.py](diagonal.py) 与 [diagonal.log](diagonal.log) 核验十组张量消元、七槽列表和八条记录两端物理查询的 512 项单位库等式。命令为 python3 -B diagonal.py。
 
 * [quadratic.py](quadratic.py) 检查通用二次群的 35 位矩空间商、全体布尔单项式与 131,072 个收发单位库等式。见[日志](quadratic.log)。[affine.py](affine.py) 核对 1,280 个交换算子等式、低位回绕以及五个参数的原生回复，含两个参数的全部种子。见[日志](affine.log)。
+
+* [cosets.py](cosets.py) 对两个标量群模型和三步群的两端坐标变换做穷举，含 2,048 点的低次面检验。见[日志](cosets.log)。

@@ -1,0 +1,10 @@
+scalar 1 2 rect kernel bits 3 whole group 64 associativities 262144
+scalar 2 2 sum kernel bits 1 whole group 32 associativities 32768
+scalar 3 3 sum kernel bits 4 whole group 1024 associativities 262144
+address kernel ranks [(4, 11), (5, 26), (6, 57), (7, 120), (8, 247)]
+class 3 1 all switch identities 8 address bits up/site 2
+class 3 2 all switch identities 128 address bits up/site 5
+class 3 3 all switch identities 4096 address bits up/site 9
+class 3 4 all switch identities 262144 address bits up/site 14
+section m 1 row directions 3 U1 subcubes 4 full rectangular support 16
+section m 2 row directions 10 U1 subcubes 256 full rectangular support 2048
