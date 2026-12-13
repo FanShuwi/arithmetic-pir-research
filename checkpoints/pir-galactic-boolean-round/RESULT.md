@@ -91,6 +91,15 @@ $$
 
 [带回传的构造与检验](COLLISION.md)写出零错、完美隐私的真实两轮例子，仍为平方根总量。若后发的服务器用一个回复排除大量替代值，式 (1) 的禁集检验允许任意交错。通过同一左记录上重抽两次右实验，或从左记录的条件分布提取高偏差奇偶校验，可以重新得到同时线性读出。两个检验都没有排除新的同模型上界。
 
+## 进展 12　缺失频率的精确插值门槛
+
+[方向插值及其协议](HOLE.md)。取奇素数 $p$，允许的位置是从 $-M$ 到 $-l$ 和从 $l$ 到 $M$ 的整数。对 $v(t)=(t^j)_j$，存在齐次 $p$ 次式满足形式等式
+$$
+      P(Y+zv(t))=P(Y)+z\,L_Y(v(t))+z^p
+       \quad\Longleftrightarrow\quad M\ge(2p-3)l+[p\nmid l],
+$$
+其中 $L_Y$ 线性。下界对所有这种齐次式成立，用带符号的正指数条件矩。上界对整数点集按平移赋权，抵消行列式中的全部部分对角项。决定整除修正的是在规则网格上移动一个点时，每次单位移动的增量相同。完整行列式做法在一般频率群里至多把 $r$ 个频率扩成 $r^3$ 个，没给出普通 PIR 变阶。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -109,6 +118,7 @@ python3 -B valued.py | diff -u valued.log -
 python3 -B slope.py | diff -u slope.log -
 python3 -B digit.py | diff -u digit.log -
 python3 -B posterior.py | diff -u posterior.log -
+python3 -B gap.py | diff -u gap.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -132,3 +142,5 @@ python3 -B posterior.py | diff -u posterior.log -
 [digit.py](digit.py) 小参数逐库逐索引逐种子解码，核验正负号的秩差，并枚举四、五位上的所有二次以下函数（含二次）与仿射平面。见[复算日志](digit.log)。
 
 [posterior.py](posterior.py) 穷举五位库上的树和四位库上的真实回传，检查每一步的势降、隐私和两种条件抽样。还检查五组保留率反例。见[日志](posterior.log)。
+
+[gap.py](gap.py) 检验十组最小跨度，从形状权重展开九组行列式，并对其中五组单独跑不限行列式的系数系统。见[复算日志](gap.log)。

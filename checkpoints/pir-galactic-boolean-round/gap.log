@@ -1,0 +1,11 @@
+p,l,M,shapes,terms,all-form test: 3 1 4 5 6 fail/pass
+p,l,M,shapes,terms,all-form test: 3 2 7 10 12 fail/pass
+p,l,M,shapes,terms,all-form test: 3 3 9 8 10 fail/pass
+translated shapes and weights [((0, 3, 6), 1), ((0, 3, 8), 1), ((0, 3, 9), 1), ((0, 4, 8), 1), ((0, 4, 9), 2), ((0, 5, 8), 1), ((0, 5, 9), 2), ((0, 6, 9), 1)]
+p,l,M,shapes,terms,all-form test: 3 6 18 20 22 fail/pass
+p,l,M,shapes,terms,all-form test: 5 1 8 55 336 fail/pass
+p,l,M,shapes,terms,all-form test: 5 2 15 184 1642 skip
+p,l,M,shapes,terms,all-form test: 5 3 22 356 3704 skip
+p,l,M,shapes,terms,all-form test: 5 4 29 577 6486 skip
+p,l,M,shapes,terms,all-form test: 5 5 35 647 7524 skip
+p,l,M,shapes,terms,all-form test: 7 1 12 684 skip skip
