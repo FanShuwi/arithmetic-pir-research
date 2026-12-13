@@ -1,0 +1,5 @@
+per site U,V 363 6 GF(8) words 254 bits 762
+unit column checks 1536 TV L,R 0 0 max error 0
+unit column checks 1536 TV L,R 0 1/16 max error 0
+unit column checks 1536 TV L,R 0 0 max error 1/32
+PASS
