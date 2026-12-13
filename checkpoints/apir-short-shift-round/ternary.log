@@ -1,0 +1,24 @@
+layout 1 padded 8 m 8 decompositions 224 one-factor occurrences 672
+formal identity OK for 8 characters
+all seeds 6561 targets 8 Walsh columns 8 checks 419904
+wire N 8 padded 8 e 1 target 5
+left query [0, 0, 2, 2, 1, 0, 0, 1] response 1
+right query [2, 1, 1, 0, 2, 2, 1, 0] response [1, 0, 2, 1, 0, 1, 2, 2]
+contract 0 decoded 1
+all 8 indices passed, dense bits 41 packed words 25 bits per word 2 padded bits 50
+layout 2 padded 64 m 22 decompositions 1792 one-factor occurrences 5376
+formal identity OK for 64 characters
+wire N 57 padded 64 e 2 target 13
+left query [0, 8, 1, 6, 4, 2, 2, 6, 8, 0, 8] response 8
+right query [5, 1, 8, 1, 6, 4, 6, 5, 0, 5, 1] response [6, 7, 3, 6, 3, 6, 1, 6, 2, 4, 2, 3, 1, 3, 5, 5, 0, 5, 1, 6, 7, 0]
+contract 4 decoded 4
+all 64 indices passed, dense bits 144 packed words 45 bits per word 4 padded bits 180
+layout 3 padded 512 m 50 decompositions 14336 one-factor occurrences 43008
+formal identity OK for 512 characters
+layout 4 padded 4096 m 106 decompositions 114688 one-factor occurrences 344064
+formal identity OK for 4096 characters
+pivot degree 4 to 2 cubic terms 16
+pivot degree 7 to 3 cubic terms 36
+pivot degree 10 to 4 cubic terms 52
+pivot degree 31 to 11 cubic terms 164
+pivot degree 301 to 101 cubic terms 1604
