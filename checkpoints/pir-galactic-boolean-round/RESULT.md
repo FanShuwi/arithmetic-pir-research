@@ -186,6 +186,10 @@ $$
 $$
 这里 $N=2^n$。所需项数对合并前的内部表示施加条件，没有把它转记成网络位。对线性列表的分解事件，可以只约束在整条边实际选出的一个和。两边都可在低秩测量外再给任意少数非线性位时，另给出读出下界。一般非对称行列式不受此结论限制。
 
+## 进展 27　混合补行模板的完整配对
+
+[精确优化及证书](MIX.md)。允许任意多个二元回复空间及立方体重排，逐目标最佳无错非擦除率等于一个居中真值表平衡线性规划，并给出对偶。用 $(n-1)\times 2n$ 非对称矩阵补一行做局部测量。五位索引的 26,042 个非零模板类中，两台同用一个模板至多 $28/32$，可用 34 位实现。按 $1:2:1:2$ 混合四类可达 $32/32$，零错完美隐私共 40 位，仍高于库长。另给出 $4\times4$ 反例，两份主子式表只差一位，各自加入全部单元素扰动仍不能线性分离该位。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -219,6 +223,9 @@ python3 -B certify.py | diff -u certify.log -
 python3 -B lines.py | diff -u lines.log -
 python3 -B walk.py | diff -u walk.log -
 python3 -B spin.py | diff -u spin.log -
+g++ -O3 -std=c++17 completions.cpp -o /tmp/pir_gal_comp
+/tmp/pir_gal_comp | diff -u completions.log -
+python3 -B mixcheck.py | diff -u mixcheck.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -272,3 +279,5 @@ python3 -B spin.py | diff -u spin.log -
 [walk.py](walk.py) 和 [walk.log](walk.log) 验算虚拟查询边缘、全部六维以内的仿射子空间、两端频率析取和联合译码矩阵。只需标准库。
 
 [spin.py](spin.py) 和 [spin.log](spin.log) 涵盖五阶内所有二元对称矩阵、有限空间交维数检验和非对称反例。
+
+[模板穷举](completions.cpp)和[直方图](completions.log)核查前三个尺寸。[有限协议证书](mix5.txt)、[无优化器的核查](mixcheck.py)及[结果](mixcheck.log)核对每个目标和种子下的配对及隐私，并复核扰动反例。

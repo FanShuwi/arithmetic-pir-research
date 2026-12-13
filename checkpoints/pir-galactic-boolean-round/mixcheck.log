@@ -1,0 +1,10 @@
+template 0 copies 1 rank 6 cumulative distinct names 3840
+template 1 copies 2 rank 6 cumulative distinct names 7680
+template 2 copies 1 rank 6 cumulative distinct names 11520
+template 3 copies 2 rank 6 cumulative distinct names 15360
+directions 92 slots 192 unordered pairs 96
+targets 32 seeds per target 23040 verified runs 737280
+uploads 14 14 downloads 6 6 total 40
+same-template winner orbit 1920
+principal table 0x8aa9 rank with perturbations 14 with target 15
+principal table 0xaa9 rank with perturbations 13 with target 14
