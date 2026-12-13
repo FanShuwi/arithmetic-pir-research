@@ -271,6 +271,12 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 对应码对每个非零消息有唯一的重量比例 $p=2^{-d}$ 的代表。任意指定 $t$ 维子空间线性提升的最小公共支撑比例恰为 $1-(1-p)^t$。对所有具有该逐消息上界的码对，最优零比例相对这个例子最多再损失 $O(p)$。所以不能只靠小平均重量省掉多张库同时抽取的损失。任意码对没有两端局部性和逐目标隐私的保证。
 
+## 进展 41　短协议中多次抽取的门槛
+
+[DUST](DUST.md) 对已有上界的每个回复位加上固定的、逐库很少命中的扰动。单次保留线性译码、逐库逐索引至多 $N^{-\alpha}$ 错误、完美隐私和原通信对数，$0<\alpha<1$。从每个原回复真值表同时取 $B=2^{2a^2}$ 个任意线性算子的像，以这些行为新库上的测量。哪怕重配名字、允许对每 $B$ 个原回复位的全部这些测量做自适应非线性解码，在 $m\ge N^\alpha B^{15}$ 个新位上对绝大多数目标仍无常数优势。要求不能把新的访问集中在极少的原始名字上，精确删除结论见正文。低于 $o(N^\alpha)$ 个新位可直接用单位库并合。证明用 Reed–Muller 平坦集检测和大 Fourier 系数的维数，控制在一次函数上互相抵消的算子。
+
+任意指定高次逆多项式错误可并行取多数，通信乘常数，抽取障碍仍在。这是限定抽取方式的反例。直接利用构造删掉扰动就能得到短的线性 PIR。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -322,6 +328,7 @@ python3 -B schedule.py | diff -u schedule.log -
 python3 -B schur.py | diff -u schur.log -
 python3 -B growth.py | diff -u growth.log -
 python3 -B flatnoise.py | diff -u flatnoise.log -
+python3 -B dust.py | diff -u dust.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -403,3 +410,5 @@ python3 -B flatnoise.py | diff -u flatnoise.log -
 [growth.py](growth.py) 和 [growth.log](growth.log) 核对四组最小扩张、不同有限域的最大秩步骤、七元域的 5,040 次置换与齐次化例子的全部超平面。
 
 [flatnoise.py](flatnoise.py) 穷举八组对称双线性切片和六对码的非零陪集及相对重量。见[日志](flatnoise.log)。
+
+[dust.py](dust.py) 枚举三位库二次空间的对偶子空间，核验两个真协议的逐库误差并比较抽取。见[日志](dust.log)。

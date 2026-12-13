@@ -1,0 +1,11 @@
+dual dim 1 subspaces 127 peak on 1,2,4,8 sums 3/4 5/8 17/32 257/512
+dual dim 2 subspaces 2667 peak on 1,2,4,8 sums 9/16 25/64 289/1024 66049/262144
+dual dim 3 subspaces 11811 peak on 1,2,4,8 sums 27/64 125/512 4913/32768 16974593/134217728
+dual dim 4 subspaces 11811 peak on 1,2,4,8 sums 21/64 5/32 1309/16384 4260289/67108864
+dual dim 5 subspaces 2667 peak on 1,2,4,8 sums 63/256 25/256 22253/524288 1094894273/34359738368
+dual dim 6 subspaces 127 peak on 1,2,4,8 sums 51/256 265/4096 23851/1048576 1099220611/68719476736
+dual dim 7 subspaces 1 peak on 1,2,4,8 sums 45/256 395/8192 27047/2097152 1107873287/137438953472
+real XOR, m 3 total 12288 worst failure 1/4
+fixed projection trials 512 m 3 best mean exact 863/1536 conditional optimal uniform-table success 2399/3072
+real XOR, m 5 total 5242880 worst failure 1/4
+fixed projection trials 1 m 5 best mean exact 9257/32768 conditional optimal uniform-table success 42025/65536

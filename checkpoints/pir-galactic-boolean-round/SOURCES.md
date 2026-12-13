@@ -100,3 +100,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 * 核读 [Geil–Martin 1407.6185v4，定义 2.2](https://arxiv.org/pdf/1407.6185v4) 和 [San-José 2503.17764v2，定义 2.7](https://arxiv.org/pdf/2503.17764v2)。[GHWs 仓库 3af90be](https://github.com/RodrigoSanJose/GHWs/tree/3af90be10ed712592f9a75cdb731e29741783266) 的 [1.3.0 核心实现](https://github.com/RodrigoSanJose/GHWs/blob/da8a49f98f1d106ed8495011430f68f61b846c98/GHWs/core.py#L1437) 使用信息集、上下界和子空间搜索，核对了 [40e6dd1](https://github.com/RodrigoSanJose/GHWs/commit/40e6dd1583632d8d8a83b4ccfa134d16a88954a9) 后的相对重量入口。未运行 Sage 包，本文直接逐商基和提升枚举。对照 [Alfarano 等 2606.16669v1 定义 2.1–2.3](https://arxiv.org/pdf/2606.16669v1)，广义覆盖半径的最坏陪集不局限于给定商子空间。
 * [Chen–Ye 2409.04034v4 命题 4.4](https://arxiv.org/pdf/2409.04034v4) 比较固定阶的解析秩与几何秩。[THIN](THIN.md) 利用二元布尔环的对角结构直接计每一层切片的秩，所需阶数可以增长。
+
+### 低拒绝概率的奇偶测试
+
+* 核读 [Bhattacharyya、Kopparty、Schoenebeck、Sudan、Zuckerman，0910.0641v2 定理 1、引理 8–10 与 12](https://arxiv.org/pdf/0910.0641v2)。用的是随机独立方向生成的均匀仿射平坦集上的检验。引理 12 的应用处 $K>72\cdot 2^j$，$j$ 为所测次数，缝合时可取至少 $j+2$ 个独立超平面，故在另一超平面上未覆盖比例至多 $2^{1-\ell}<2^{-j}$。应用处不需要边界 $\ell=j+1$ 的更强覆盖估计。本文稀疏指示的次数 $d$ 和所测次数 $j=N-d-1$ 差得很远。
+* 对照 [Sanders 1011.0107v2 `6](https://arxiv.org/pdf/1011.0107v2) 的 Chang 界。[DUST](DUST.md) 用的是初等二元熵证明和偶数次卷积，不调用四次和集中包含大子空间的强定理。
