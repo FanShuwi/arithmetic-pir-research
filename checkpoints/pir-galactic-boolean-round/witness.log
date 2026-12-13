@@ -1,0 +1,10 @@
+all three-bit choices of binary witnesses, max-star-size histogram [(1, 16), (2, 4016), (3, 64)]
+block witnesses 5 1 largest 3 example (0, 2, 4)
+block witnesses 6 2 largest 2 example (0, 3)
+block witnesses 7 3 largest 2 example (0, 4)
+matrices d,r,s = (2, 2, 2) all X,target ranks 2048 distinct normals per target 2 full-matrix cost (6, 6, 9, 9)
+all one-pair transcripts with multiplicities 1048576 Bayes success 5/8
+matrices d,r,s = (1, 2, 3) all X,target ranks 384 distinct normals per target 4 full-matrix cost (6, 6, 16, 16)
+all one-pair transcripts with multiplicities 393216 Bayes success 9/16
+matrices d,r,s = (2, 2, 3) all X,target ranks 49152 distinct normals per target 4 full-matrix cost (7, 7, 16, 16)
+D8 extracted exact linear code, messages 16 tests 4 all decodes 512

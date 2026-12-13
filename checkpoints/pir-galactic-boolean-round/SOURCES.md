@@ -90,3 +90,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 * [Dvir、Gutfreund、Rothblum、Vadhan，On Approximating the Entropy of Polynomial Mappings](https://people.seas.harvard.edu/~salil/research/poly-entropy-ics.pdf)，核读定理 5.7、引理 5.9–5.11 与推论 5.12。作者 PDF 的 SHA-256 为 `e7769ddb3292a0b1989541a2b7f6d863d327ed2443e9cd63dff0da76386907a9`。二元仿射限制保持特征二的次数。特征零可比较整数约束的两个核，奇特征一般不能比较。[Zhong 2609.06371v1 `3 前的随机仿射立方体](https://arxiv.org/pdf/2609.06371v1) 也在二元域使用两两独立和保次，关注的是采样分布相距多远。
 * [O'Donnell，Analysis of Boolean Functions，2105.10386v1 `9.5 第 264 页](https://arxiv.org/pdf/2105.10386v1)，核读小集合扩张定理及其超收缩形式。[CUBE](CUBE.md) 先条件在两组新变量上，使每个原变量的联合分布独立，再控制代换的命中概率。这里没有假设两点独立。
 * [并行提交 baa98ea 的 DEGREERANK](https://github.com/FanShuwi/arithmetic-pir-research/blob/baa98ea145482dbbc18dfc9a051742159fb32326/checkpoints/pir-tensor-transfer-round/DEGREERANK.md) 使用 Shannon 熵，这一条件下不能直接消去二次次数损失。本文用实际传输 $v$ 位的条件，并继承该文把逐个读数预测接入 PIR 的步骤。
+
+### 按整库选说明与差分的法向量
+
+* [Hanneke–Yang 1410.0996v1，定义 2](https://arxiv.org/pdf/1410.0996v1) 给出星数。这里需要带方向的正见证替换为负标签，还要保持其余位置的**见证**。核读 [Hongmin Li，2608.21793v1，定理 3.1、引理 4.1](https://arxiv.org/pdf/2608.21793v1)，其抽取固定整个检验表，这里只固定除当前坐标外的一个随机子表，不以剩余条件熵仍然线性大为前提。另对照 [Goldberg–Gur–Saraogi 2611.04678v2](https://arxiv.org/pdf/2611.04678v2) 处理的放宽型局部译码半径，不在 PIR 中假设码字受到破坏。
+* [Beierle、Leander、Perrin 2108.13280v3，定义 2](https://arxiv.org/pdf/2108.13280v3) 的二次 APN 映射有唯一差分法向量。[Carlet、Thornburgh 2608.23888v2，第 3 节命题 3.1](https://arxiv.org/pdf/2608.23888v2) 说明强平台函数与差分在仿射像上平衡的等价。这里只取“是否存在某个非零法向量”作测试，不假设这两类特别性质。另查十二月 [2612.15617v1](https://arxiv.org/abs/2612.15617v1) 的二元变量 APN 族，参数放宽没有提供任意位型的打散。
