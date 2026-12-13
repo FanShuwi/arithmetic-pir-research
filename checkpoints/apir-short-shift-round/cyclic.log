@@ -1,0 +1,12 @@
+product s terms min-L 1 1 1
+product s terms min-L 2 1 1
+product s terms min-L 3 3 2
+product s terms min-L 4 13 2
+product s terms min-L 5 75 3
+product s terms min-L 6 525 4
+h L d N t U Vleft Vright bits checks wraps 4 1 2 11 4 4 5 1 14 1936 128
+h L d N t U Vleft Vright bits checks wraps 4 2 4 16 14 24 5 1 54 3584 256
+h L d N t U Vleft Vright bits checks wraps 5 2 4 31 25 40 6 1 87 3844 289
+count-only h L d N U bits 32 2 4 41449 6016 12066
+count-only h L d N U bits 128 3 5 275584033 22043520 44087170
+count-only h L d N U bits 512 5 8 112640002525221697 1805649919426816 3611299838854146
