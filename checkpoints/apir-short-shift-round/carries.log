@@ -1,0 +1,14 @@
+integer budgets checked 2460 d 1..60, q 0..40
+formal d,q,b,terms,max-row-degree 1 0 2 4 2 high terms 1, all derivatives 0
+GF 4 exhaustive masks 8 all points, shifts 64 error degree 1 cap 1
+formal d,q,b,terms,max-row-degree 2 0 4 16 4 high terms 1, all derivatives 0
+GF 16 exhaustive masks 1024 all points, shifts 131072 error degree 3 cap 3
+formal d,q,b,terms,max-row-degree 2 1 6 130 6 high terms 1, all derivatives 0
+GF 64 sampled masks 8 all points, shifts 4096 error degree 4 cap 4
+formal d,q,b,terms,max-row-degree 3 0 5 64 6 high terms 1, all derivatives 0
+formal d,q,b,terms,max-row-degree 3 1 8 796 8 high terms 1, all derivatives 0
+formal d,q,b,terms,max-row-degree 3 2 10 4970 10 high terms 1, all derivatives 0
+formal d,q,b,terms,max-row-degree 4 1 9 4264 10 high terms 1, all derivatives 0
+formal d,q,b,terms,max-row-degree 5 2 13 225976 14 high terms 1, all derivatives 0
+formal d,q,b,terms,max-row-degree 6 1 12 103456 14 high terms 1, all derivatives 0
+PASS

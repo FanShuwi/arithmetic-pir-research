@@ -14,6 +14,10 @@ python3 -B replay.py
 * [translations.py](translations.py) 检查幂零乘积恒等式、全体小二元实例的有限消元、素数 2、3、5 上的核计算、达到二次维数的例子以及六变量二次方向的见证。最后一项在 $2^{15}$ 个掩码上逐一检查全部 64 点的代数正规形，见 [translations.log](translations.log)。这些检查对应 [TRANSLATIONS](TRANSLATIONS.md) 的纯平移定理。
 * 四条记录及更大的数值例只取小奇环，不声称生成了渐近规模的原始设计。通用构造、复杂度和一般下界是数学证明。这些实验没有证明最优性。
 
+## 共享进位
+
+[carries.py](carries.py) 按原递归 (6) 展开整个多项式，独立于证明中的误差递推 (7)。先按多数函数的真值表作变换，再逐行做形式替换，将移位前后相加，检查每个系数。对 9 个参数组，普通点幂的二进制重量与遗漏位次数之和达到高次阈值的项都恰有目标一项，每行移位差均为零。还核对了 2,460 组递归宽度。在 $\mathbb F_4,\mathbb F_{16}$ 上检查所有点和所有行数据，在 $\mathbb F_{64}$ 上检查 8 份行数据的全部点，包含分母为零的特化。见 [carries.log](carries.log)。本轮新上界依赖 [CARRIES](CARRIES.md) 的数学证明。
+
 ## 输入归档
 
 已读取本轮补传的 `APIR-short-extension-full-handoff.md`，含 Work 原始指令、完整回答和五份正文。附件 79,332 字节，SHA-256 为 `acf35b1780a7b64475c75b5bc4f1b94bf3b7abec26861fa63b4ec9c4a8f39413`。下表中的正文也分别从已授权私仓按指定版本读取，逐份核对了去掉首尾空白后的正文与附件内对应文本一致。引用的旧指令作为历史材料。Work 的分段上界是对照，本目录的证明不调用该上界。
@@ -26,9 +30,9 @@ python3 -B replay.py
 | [be355b1 · RESULT](https://github.com/FanShuwi/arithmetic-pir-research/blob/be355b1f46aaa0c8352c4c5593cec123441347f0/checkpoints/apir-two-front-round/RESULT.md) | `fc91c100cc52f9e8990cd3be61e282c31e8cc252` |
 | [c8aaa6b · RESULT](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/RESULT.md) | `c993bba62a1ee12f9b00df104dba869621946795` |
 
-## 用到的先前有限证书
+## 对照输入的先前有限证书
 
-[BOUND](BOUND.md) 引用了 `c8aaa6bb754167e3cfeb634486389d9e20dc95c4` 的 [local 文件夹](https://github.com/FanShuwi/arithmetic-pir-research/tree/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/local)。在含该对象的私仓中可另外执行以下命令。它无需切换分支和改写已有文件。
+先前上界用到了 `c8aaa6bb754167e3cfeb634486389d9e20dc95c4` 的 [local 文件夹](https://github.com/FanShuwi/arithmetic-pir-research/tree/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/local)。在含该对象的私仓中可另外执行以下命令。它无需切换分支和改写已有文件。
 
 ~~~sh
 d="$(mktemp -d)"
