@@ -362,6 +362,12 @@ $$
 $$
 故 $d=n^{o(1)}$ 仍需 $\log_2 C\ge(1/2-o(1))a^2$。证明用最高齐次部分的偏导，逐类合并相近的变量，同时保住至少一个来自指定集合的变量。按单项式里高代价子式的数目改进计数，次数只在字母数上乘一次。若把整棵树收集后当一个高次门，此界可能失效。
 
+## 进展 55　可选前缀共用一个圈，得到精确的受限指数
+
+[TAGS](TAGS.md) 给出一个能同时处理许多支撑的公式。任取 $k$ 个不同位置的乘积，在其中 $k-r$ 个位置排一个圈。按切口选若干段，其余 $r$ 个位置里可自选一部分，依次放到指定段前。这样所有高于 $r$ 次的混合项都消掉。每个圈服务于所有包含它的支撑。
+
+在 [WORDS](WORDS.md) 的前缀更新里，若局部回复的每个单项式至多用一个以同一字母开头的词，发整套 $r$ 次余项系数，最优四段总量为 $N^{0.5521773158\ldots+o(1)}$。只按整支撑的圈切分、逐支撑自由选序时最优指数为 $0.6800993655\ldots$。不限同一起点用量时，仍给出次数与字典长度的必要不等式。两类实现都零错、完美隐私，总量仍高于普通 PIR 已有上界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -428,6 +434,7 @@ python3 -B voting.py | diff -u voting.log -
 python3 -B oddwalks.py | diff -u oddwalks.log -
 python3 -B cancellation.py | diff -u cancellation.log -
 python3 -B gates.py | diff -u gates.log -
+python3 -B tags.py | diff -u tags.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -537,3 +544,5 @@ python3 -B gates.py | diff -u gates.log -
 [cancellation.py](cancellation.py) 从头检查 557,140 个二分图、全部 720,000 次基向量解码以及 5,624 组独立消元，见[日志](cancellation.log)。
 
 [gates.py](gates.py) 与[日志](gates.log)核对取反式、指定变量的来源、三次例和三角数递推。
+
+[tags.py](tags.py) 和[日志](tags.log)核验 91 组完整公式、三个公共覆盖字典和两个指数的数值。
