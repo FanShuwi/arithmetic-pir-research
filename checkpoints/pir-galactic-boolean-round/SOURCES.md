@@ -1,0 +1,25 @@
+# 版本、原证明和比较口径
+
+查阅日为 2026-12-13。下面是用于推导和排除误认的公开材料，非完整优先权检索。$N$ 指数据库位数，$n$ 指索引位数。
+
+## 本仓的起点
+
+[四行五位置](../pir-packet40-round/RESULT.md)达到其局部问题 $b=5$ 的最优值，中段斜率 $13/4$。实际四段总和 $(2+o(1))\binom nJ$，$J=\lceil\log_2((n+1)/(1+\lfloor2a^2/35\rfloor))\rceil$。证明依赖[共享阶段](../pir-shared-stage-round/RESULT.md)的[不变量](../pir-shared-stage-round/PACKETS.md)、[整纤维](../pir-shared-stage-round/FIBER-PASS.md)和[协议与计费](../pir-shared-stage-round/UPPER.md)。相对旧调度是真实的比特节省。不能把一次降阶的行数限制当作一般下界。
+
+[逐库分布式求值](../private-distributed-evaluation-round/RESULT.md)第 5–6 节把一个方向的单比特解码改写为异或预测，再差分与学习。$\log K$ 控制平移方向的向量 ANF 支撑，短向量不保证小 $K$。其验证程序 `python3 ../private-distributed-evaluation-round/verify-pair-pir.py` 在起点复跑通过，包括 2,097,152 对输入/掩码与 5,649 列、秩 5,628 的证书。[前缀检查](../pir-shared-stage-round/PREFIX.md)依赖本地能取得虚拟查询名或一阶矩。本轮 READOUT 的分数检查不需要这项假设，另需关于译码的条件。
+
+## 原文
+
+* [Ball、Podolskii、Prior，arXiv:2612.15483v1](https://arxiv.org/pdf/2612.15483v1)，``3.1–3.7、5.1、5.2、5.5。定理 11 给出前缀置换及低次余项，定理 22 把这两份量直接用作查询，通信 $2(n+Lw)+(1+|\mathcal T|)w=2^{O(a^2)}$ 比特。PSM 还要向不知道输入的裁判隐藏中间信息。只拿一般 PSM 的定义不能直接作这种拆分。
+* [Ragavan，Hexagon 2612.01006v2](https://hexagonmath.org/pdf/2612.01006v2)，``4–7、11、12。二元平移、奇环提升、行多项式和参数调度给出定理 5.23，主系数小于 3.777。定理 7.17 的多项式通信使用 $O(\log n)$ 台。定理 11.9 对有限域仿射恢复且完美正确隐私的单轮协议给出 $\Omega(n^2/\log n)$，证明先取零库与单位库之差，再对代数独立的点用曲线与导数。论文标注的 Lean 版本为 `ef69ab761191ca6a28ec4439e2357c3e62c84927`。从[作者主页](https://sragavan99.github.io/)及论文链接追到 [12 月 11 日代码 0e62746](https://github.com/sragavan99/design-pir-quasipolylog/tree/0e627460f1e86a8e00265892c238e3de821da0ce)，查看了最近提交、README、CORRESPONDENCE 和证明文件。它扩展至定理 1.1 和线性下界等，未覆盖 `4.4、`9。此处没有重建 Lean 依赖。
+* [Bhattacharyya，Hexagon 2612.01538v1](https://hexagonmath.org/pdf/2612.01538v1)，``3–5。引理 9 的多数前缀差、引理 10 的 Frobenius 填充使引理 4 的行次数至多 $D+2h$。引理 2 本身可直接给出一轮 $(L,L,1,b)$ 位的两台协议。命题 3 把第二个点积拆为两次读取，得到三探针、线性、零错的码。探针数的进展不能直接折算成两台总比特的降阶。
+* [Lee，ePrint 2026/1959](https://eprint.iacr.org/2026/1959)，[公开存档](https://opencryptology.org/2026/1959/versions/20260918T235238Z.pdf)与[作者主页副本](https://keewoolee.github.io/assets/pdf/papers/P04.pdf)的 SHA-256 同为 `e2013ede8bb87a0d55c33fe24c42dbb12e7851489da49b557eb513dd3bf0a325`。定理 4、8 的 $(6-o(1))\log_2 N$ 使用其对称固定宽度单轮定义，定理 8 要求固定正确优势大于隐私误差。引理 1–2 的实值读出和对称子空间压缩用于本轮。参照 [Kerenidis–de Wolf](https://arxiv.org/abs/quant-ph/0208062)。
+* [Bogner、Verduyn Lunel，Hexagon 2612.01087v1](https://hexagonmath.org/pdf/2612.01087v1) `3 的环闭合及 [Lean 仓 f65bd82](https://github.com/kevinbogner/polynomial-CDS/tree/f65bd8221368b464374057172aa88dca8561a1ce) 的 `CDS/Approximate.lean` 明列解码所用的两个输入。另见 [May，ePrint 2026/3254](https://opencryptology.org/2026/3254) `5。用到多服务器 PIR 的 CDS 与客户端不知道库的两台经典 PIR 有不同的信息条件。
+* [Wang，Hexagon 2612.01306v1](https://hexagonmath.org/pdf/2612.01306v1) 以原生域元素计费。去掉多项式规模后布尔与全域算术之间的常数因子转换，不能把长字按一比特计。
+* [Dujmovic、Lai、Wichs，ePrint 2026/3179](https://opencryptology.org/2026/3179/versions/20261207T152044Z.pdf) ``2.5、7 的多数构造用接近正交的符号向量和可检测的不确定位置。单服务器客户端预处理需要私有提示，完整协议约平方根的总通信；其中小的在线量不能替代本题的四段长度。
+* [Henzinger、Ragavan，arXiv:2611.11859v1](https://arxiv.org/abs/2611.11859) / [ePrint 2026/2836](https://opencryptology.org/2026/2836) 优化 $N+1$ 位存储下的服务时间。作者主页还链接[前作的有限差分代码](https://github.com/ahenzinger/finite-diffs-pir/tree/4574a4f8c52eeda165e110cbb64f834397d7c049)，含实际参数脚本。研究对象与只计总通信的目标不同。
+* 其他约束与替代构件包括 [Dvir–Gopi](https://arxiv.org/abs/1407.6692)、[Ghasemi–Kopparty](https://arxiv.org/abs/2512.09941)、[Gupte–Ragavan v2](https://arxiv.org/abs/2607.22033v2)、[Beimel–Lasri 2026/1211](https://opencryptology.org/2026/1211)、[Peng–Wu 2612.00564v1](https://hexagonmath.org/2612.00564v1) 与[存档 v1.2.0](https://zenodo.org/records/24895373)。解码多项式的稀疏度、给定模数的份额转换和匹配向量族大小各有限定条件。[Razborov–Yekhanin](https://theoryofcomputing.org/articles/v003a012/v003a012.pdf) 定义 3.8 要求整个群的自然分享。[Dvir，2512.19638v1](https://arxiv.org/abs/2512.19638) 的秩间隔依赖不可约表示。这些限制未被当作任意查询耦合下的障碍。
+
+## 检索范围
+
+Hexagon 同时检查无版本号入口、PIR、private information retrieval、locally decodable、disclosure、cs.CC 及引用。arXiv 检索相关标题、双服务器、私密同时消息、局部解码、自适应、多轮及作者文献。IACR ePrint 年表、检索页和 RSS 直接返回 HTTP 403，另用 [Open Cryptology](https://opencryptology.org/) 从 ePrint OAI-PMH 同步的元数据和可用 PDF。按最新顺序检索 PIR、private information retrieval、locally decodable、distributed point function、private simultaneous messages、matching vector、conditional disclosure、decomposable randomized、作者及组合条件，并在 2026 PDF 全文检索三个主编号、many-server PIR 等。可复核的两个入口为 [时间顺序](https://opencryptology.org/api/search?q=PIR&sort=new)和[全文](https://opencryptology.org/api/fulltext?q=year%3A2026+%22many-server+PIR%22)。镜像抓取时间不等于作者修订时间。不能保证覆盖当日未同步条目或其他未公开稿。

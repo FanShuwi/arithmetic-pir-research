@@ -1,0 +1,9 @@
+dictionaries [2, 3, 4, 5] [2, 3, 4, 5] nonzeros 16 second moments 4
+dictionaries [2, 3, 4, 5] [2, 3, 4, 5] nonzeros 8 second moments 2
+cyclic alphabet 3 max row/column square sum 2
+cyclic alphabet 5 max row/column square sum 2
+cyclic alphabet 17 max row/column square sum 2
+necessary 64 262144 4096 6 first degree 3
+necessary 256 16777216 65536 8 first degree 16
+necessary 1024 1073741824 1048576 10 first degree 63
+necessary 4096 68719476736 16777216 12 first degree 230
