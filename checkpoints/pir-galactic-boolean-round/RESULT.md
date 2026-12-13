@@ -293,6 +293,12 @@ $$
 $$
 $q$ 为列数。取整个行空间时最小 $w$ 对所有参数可达。两端不能在形式参数上同时秩亏，然而有两端都只在二元点上秩亏的 $2\times2$ 例子。这限定了一种检验的适用范围，没有给长矩形构造或一般下界。
 
+## 进展 45　非交换的前缀更新与稀疏有向图
+
+[有向环恒等式与任意两层图的证明](WORDS.md)。掩码按 $Y_{wj}=R_{wj}+R_w x_j$ 更新，单字用 $R_\emptyset=1$，要求 $B(Y)=f(x)+P_R(x)$，$\deg_x P_R\le r$。任一端对本地掩码的计算不限。单个 $k$ 圈的乘积恰需各起点允许长度 $k-r$ 的段。只留单字和二字时，对某个 $f$ 可解，当且仅当每个非零 ANF 项的支撑 $S$ 诱导的最小出度至少 $2(|S|-r)-3$。$n\le 2r+2$ 时所有真值表所需最少查询位数为每台 $n+n\max(0,2(n-r)-3)$。九位例四段为 $(72,72,256,1)$。此两层实现下载仍线性。
+
+[把二字平移压成一个扩域乘积](ONEPRODUCT.md)，允许先各作任意二元线性双射，结果任意可解表的次数至多 $r+2$。给出最高一阶逐项判定。两项均为受限结果，未改进总通信渐近界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -348,6 +354,7 @@ python3 -B dust.py | diff -u dust.log -
 python3 -B necklace.py | diff -u necklace.log -
 python3 -B shifts.py | diff -u shifts.log -
 python3 -B pencils.py | diff -u pencils.log -
+python3 -B wordpaths.py | diff -u wordpaths.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -437,3 +444,5 @@ python3 -B pencils.py | diff -u pencils.log -
 [shifts.py](shifts.py) 与[日志](shifts.log)核验两位置取等协议、57,344 次单点分离以及四种维数下八点模板空间的完整匹配分布。
 
 [pencils.py](pencils.py) 枚举 11,363 组核族，复核 590 个取等构造及两端均只在二元点上降秩的例子，见[输出](pencils.log)。
+
+[wordpaths.py](wordpaths.py) 独立消元核对 200 组有向图和次数上限，检查环展开、按行选槽的插值、一个域乘积的轨道判定，见[日志](wordpaths.log)。
