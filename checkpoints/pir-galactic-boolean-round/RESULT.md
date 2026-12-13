@@ -253,6 +253,12 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 在 $m$ 组中，每次让最轻的部分槽处理一组，失败时只冻结做差的槽。主数组保留任意 $d-L$ 个槽的边缘，残差组数 $O(L\log d)$，每槽最多用 $\lceil m/L\rceil$ 组。再用能处理 $L-1$ 个槽的外部插值表修正。主数组的两项负担之和仍受 $k+Lt\ge m$ 限制。实际协议仍需付原掩码的全部行，结论是中间组件的量级变化。
 
+## 进展 38　不同二元编码的乘积最小秩，多层插值何时仍要付对数平方
+
+[精确秩](SCHUR.md)。$M$ 个点上有 $k$ 个含常数的二元空间，各自的标签可任意不同，每个标签重数至多 $b$。逐层各取一个函数相乘，所有结果的最小张成维数恰为小于 $\lceil M/b\rceil$、位重至多 $k$ 的非负整数个数。若各层分别区分增长的前缀，也求出精确最小值。
+
+[沿一条路径的应用](PATHS.md)。每步对上一层的全部二重乘积做两槽插值，所有旧行用同一张本层查询表改写，允许跨层、跨行线性合并。在 $2^n$ 个标签上合并约 $a=\log n$ 次时，最终读出维数与累计方向秩之积至少 $2^{(1-o(1))a^2}$。对不交子树做平衡二叉合并，任意共同域上至少 $2^{a^2/2-O(a\log a)}$。另给逐行另选表且逐节点重名受控时的界。这检查的是新插值候选的组合条件，允许只做实际出现的少数乘积时不能直接使用。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -301,6 +307,7 @@ python3 -B witness.py | diff -u witness.log -
 python3 -B rays.py | diff -u rays.log -
 python3 -B margins.py | diff -u margins.log -
 python3 -B schedule.py | diff -u schedule.log -
+python3 -B schur.py | diff -u schur.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -376,3 +383,5 @@ python3 -B schedule.py | diff -u schedule.log -
 [margins.py](margins.py) 和[日志](margins.log)核查全部三元非零和、四元域上的函数等式、七槽数组的 15,167 个支撑字与所有删槽边缘。
 
 [schedule.py](schedule.py) 和 [schedule.log](schedule.log) 逐字核验七个小例的弱边缘、负载、扩展后的完整插值条件，并用整数检查七档尺寸。
+
+[schur.py](schur.py) 和 [schur.log](schur.log) 遍历六点内的含常数二元空间，检查混合乘积下界与取等。另计 404 组前缀测试和 128 棵按行选后续表的树。

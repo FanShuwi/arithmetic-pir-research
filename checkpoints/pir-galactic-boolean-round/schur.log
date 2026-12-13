@@ -1,0 +1,27 @@
+interval inequalities 296064
+spaces 4 16 depth 4 tested 1488
+spaces 5 67 depth 3 tested 17018
+spaces 6 374 depth 3 tested 535194
+prefix 2 [1, 0] mixed 4 min,max 4 4
+prefix 3 [1] mixed 32 min,max 6 6
+prefix 2 [0, 0, 1] mixed 2 min,max 4 4
+prefix 1 [1, 1] mixed 2 min,max 4 4
+prefix 3 [0, 1] mixed 32 min,max 6 6
+prefix 5 [0] mixed 36 min,max 5 5
+prefix 3 [0, 0] mixed 1 min,max 3 3
+permuted 3 [2, 2] formula,min,max 30 30 48
+permuted 6 [1, 2] formula,min,max 32 32 48
+permuted 2 [3, 1] formula,min,max 22 22 32
+permuted 8 [1, 0, 1] formula,min,max 31 31 32
+permutation tests (including canonical) 404
+branching 7 3 3 7 7
+branching 16 5 2 16 16
+branching 37 6 3 37 37
+branching 128 8 2 64 64
+tree tests 128
+a 4 ceil log2 global 13 nested crude 6
+a 8 ceil log2 global 54 nested crude 28
+a 16 ceil log2 global 224 nested crude 120
+a 32 ceil log2 global 934 nested crude 496
+a 64 ceil log2 global 3858 nested crude 2016
+a 128 ceil log2 global 15789 nested crude 8128
