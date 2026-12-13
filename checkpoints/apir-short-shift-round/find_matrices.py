@@ -10,10 +10,10 @@ def subsets(x):
         y = (y-1) & x
 
 
-def solve(p,q,degree):
+def solve(p,q,degree,holes=0,symmetry=orbit):
     rows,cols = (1<<p)-1,(1<<q)-1
     group = []
-    for rp,cp in orbit(p,q):
+    for rp,cp in symmetry(p,q):
         row = [sum(1<<rp[k] for k in bits(a)) for a in range(rows+1)]
         col = [sum(1<<cp[k] for k in bits(a)) for a in range(cols+1)]
         image = [[col[z] << (q*rp[k]) for z in range(cols+1)] for k in range(p)]
@@ -54,7 +54,7 @@ def solve(p,q,degree):
     names = []
     for d in range(max(p,q)-1,degree+1):
         used = set()
-        for edges in combinations(range(p*q),d):
+        for edges in combinations([i for i in range(p*q) if not (holes>>i)&1],d):
             e = sum(1<<i for i in edges)
             if e in used:
                 continue
