@@ -180,3 +180,5 @@ $$
 [layers.py](layers.py) 检验五个特征的层矩阵和二项式，另在二、三、五元域把受限或不受限的两份本地函数都直接求秩，与[导数判据](LAYERS.md)核对，见[日志](layers.log)。[one_more.py](one_more.py) 在两组参数逐目标逐种子核验所有单位库，另核实三位字的两份实传答案，见[实例](ONE-MORE.md)与[日志](one_more.log)。
 
 [residues.py](residues.py) 在两个乘法子群上遍历短一字的不同列表，给出两个实际域的最小总字数，并逐种子计算两份查询和下行记录。见[说明](RESIDUES.md)与[日志](residues.log)。
+
+[planes.py](planes.py) 在 125 个地址逐矩阵频率合并 400 组投影，使用四次辅助扩域求出实传所需的素域坐标，三份完整掩码逐目标还原九元库。另在特征 5、7、11 抽取投影组并逐对检验所有补全。见[说明](PLANES.md)与[日志](planes.log)。

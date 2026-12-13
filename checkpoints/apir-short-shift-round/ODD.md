@@ -4,6 +4,8 @@ This addresses the exact one-sided additive model in [TRANSLATIONS](TRANSLATIONS
 
 The key algebraic fact is the existence of modular weights on unordered decompositions of a frequency. We prove it including an explicit, deliberately loose dependence on $p$. All linear systems and all chain and cochain groups in the proof are over $\mathbb F_p$. Logarithms are binary.
 
+**Subsequent improvement.** [PLANES](PLANES.md) gives a different construction on matrix characters that replaces the factor $2^{O_p(\sqrt{\log N})}$ by a constant at fixed $p$. The sparse binary support result and the marginal lemma below are retained.
+
 ## 1. Parameters and required polynomial
 
 Use a positive integer $w$, a finite binary vector space $B=\mathbb F_2^d$ with $d\ge1$, and $A=B^w$. Write $|t|$ for the number of nonzero blocks of $t\in A$. Define
