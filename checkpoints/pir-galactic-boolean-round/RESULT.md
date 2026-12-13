@@ -162,6 +162,16 @@ $$
 $$
 另有含任意平均位错的熵界与带参数界。固定正确优势、足够小的 TV 仍迫使 $(C_A+s+1)(k+1)=\Omega(N)$。B 的强制路径谓词若在摘要切片上有全立方体有界的实近似次数 $d$，固定近似间隔下可取 $k=O(d^2)$。随机划分加同块读取按块发送奇偶值及划分编号，$k^2\log N=o(N)$ 时总通信渐近达到首项。单纯依库重排后查少数原库位不够。对巨型预处理表的一次查找，所需原库位证书仍可能很大。
 
+## 进展 24　随机直线求值与任意支持上的点线不等式
+
+[几何证明](RELATIVE.md)。$P,S\subseteq\mathbb F_q^d$。若每个 $P$ 点有一条线经过它，线上至少 $\tau q$ 个点属于 $S$、至多 $s$ 个点属于 $P$，则
+$$
+ |P|\le d(8d^2+1)(2d)^d\,\tau^{-d-1}(s/q)^{2^{1-d}}|S|.
+$$
+用 Chao 等的插值证明允许多个例外。再用 $S$ 上低次方程、不同维分支的切片和孤立点插值，把环境点数换成 $|S|$。由此得到带颜色限制的最大算子界。
+
+[协议、统计界和有限精确值](LINES.md)。允许 A 按库抽任意计划，客户端向 B 发 $X+tV$，B 返回一个颜色，最后读出只用计划和颜色。$N=q$，参数为整个域，计划和着色都可随整库变化。若维数和颜色数固定、完整视图 TV 为 $o(1/\log q)$，只有一个例外位的表已迫使常数错误。固定颜色数与两项逆多项式损失下，维数至少 $a-\log a-\log\log a-O(1)$。对一位颜色和翻转掩码，覆盖全部真值表的最小维数在 $q=2,3,4,5,7$ 时依次为 $1,2,2,3,3$。均匀乘法掩码即使任意改写着色，也需线性量级的点名。不能外推给一般仿射计划或普通两台协议。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -192,6 +202,7 @@ python3 -B plane.py | diff -u plane.log -
 python3 -B trace_check.py | diff -u trace_check.log -
 python3 -B orbital.py | diff -u orbital.log -
 python3 -B certify.py | diff -u certify.log -
+python3 -B lines.py | diff -u lines.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -239,3 +250,5 @@ python3 -B certify.py | diff -u certify.log -
 [orbital.py](orbital.py) 验证线性群取色、900 组八点候选、小群作用与非线性剪切。见[日志](orbital.log)。另用 [schemes.py](schemes.py) 逐一检查 Lansdown 的 24,678 个方案，[全量日志](schemes.log)及[额外依赖与复现命令](ORBITAL.md#4-testing-all-small-schurian-schemes-in-the-published-census)。
 
 [certify.py](certify.py) 穷举 1,286 组权重、四组分块与 23,040 条交错路径，原对偶分别验分数证书，并区分两种条件分布。见[日志](certify.log)。
+
+[lines.py](lines.py) 检验三元、四元平面的全部二着色，513 组切割不等式和六个素数上的不可约多项式词表。三、五、七元的非恒定真值表逐库逐种子合计 320,388 次读取。见[日志](lines.log)。

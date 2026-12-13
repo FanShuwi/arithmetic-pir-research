@@ -1,0 +1,28 @@
+cores 3 1 [(0, 4)]
+cores 3 2 [(0, 202), (9, 54)]
+witness 1b support 1ff indeg [0, 2, 2, 2, 2, 2, 2, 3, 3]
+cores 4 1 [(0, 8)]
+cores 4 2 [(0, 32708), (16, 60)]
+witness 11ee support ffff indeg [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+cores 5 1 [(0, 16)]
+Hilbert gap integer checks 513
+q,d 3 2 irred 3 nonconstant 3 / 3 singleton ((1, 0), 0)
+q 3 d 2 nonconstant all-tape reads 144
+q,d 5 2 irred 10 nonconstant 10 / 15 singleton None
+q,d 5 3 irred 40 nonconstant 15 / 15 singleton ((1, 1, 0), 1)
+q 5 d 3 nonconstant all-tape reads 18600
+q,d 7 2 irred 21 nonconstant 21 / 63 singleton None
+q,d 7 3 irred 112 nonconstant 63 / 63 singleton ((3, 0, 0), 0)
+q 7 d 3 nonconstant all-tape reads 301644
+q,d 11 2 irred 55 nonconstant 55 / 1023 singleton None
+q,d 11 3 irred 440 nonconstant 385 / 1023 singleton None
+q,d 11 4 irred 3630 nonconstant 1012 / 1023 singleton None
+q,d 11 5 irred 32208 nonconstant 1023 / 1023 singleton ((2, 0, 0, 0, 0), 0)
+q,d 13 2 irred 78 nonconstant 78 / 4095 singleton None
+q,d 13 3 irred 728 nonconstant 728 / 4095 singleton None
+q,d 13 4 irred 7098 nonconstant 3094 / 4095 singleton None
+q,d 13 5 irred 74256 nonconstant 4095 / 4095 singleton ((1, 7, 6, 2, 0), 11)
+q,d 17 2 irred 136 nonconstant 136 / 65535 singleton None
+q,d 17 3 irred 1632 nonconstant 1632 / 65535 singleton None
+q,d 17 4 irred 20808 nonconstant 16864 / 65535 singleton None
+q,d 17 5 irred 283968 nonconstant 63172 / 65535 singleton None
