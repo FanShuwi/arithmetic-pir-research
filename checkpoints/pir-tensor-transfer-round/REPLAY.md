@@ -57,3 +57,7 @@ Run `node fold.mjs | diff -u fold.log -`. [The script](fold.mjs) and [its output
 ## Nilpotent actions and block transports
 
 [The action test](action_check.py) requires NumPy. It verifies all 256 ordered comparisons in a coupled lamp example, implements the scalar affine matrices from the product proof, checks the generator actions exhaustively for the indicated small spaces and tests a top nonzero graded commutator. The depth-two binary example uses all 65,536 letters of the full product and finds the two full fibres. Larger indicated cases in [the log](action.log) use 101 fixed sample points for generator invariance and all Boolean inputs for the marked product. The general degree equivalence, transport lemma and description counts are paper proofs. They do not follow from enumerating those orbits.
+
+## All multiplication depths in the masked decoder
+
+Run `python3 -B hadamard_check.py | diff -u hadamard.log -` with numpy. The [script](hadamard_check.py) evaluates the literal square-zero decoder and checks the exact integer matrix identity (1) of [HADAMARD](HADAMARD.md). The log distinguishes exhaustive coefficient arrays from fixed-seed choices of background. All row and column variables are enumerated in either case. It includes repeated positions, a reversed pair, addition and a fixed operand. It does not search general encoders or certify the communication consequence separately.

@@ -1,0 +1,7 @@
+balanced, reversed: bits=16 weights=[2, 2, 1] K=5 contexts=64 (all) matrix=32x32 decoder evaluations=65536 Gram=exact
+chain, repeated owner: bits=22 weights=[4, 2, 1] K=7 contexts=256 (all) matrix=128x128 decoder evaluations=4194304 Gram=exact
+fixed mixed-parent operand: bits=18 weights=[2, 2] K=4 contexts=19 (sample) matrix=16x16 decoder evaluations=4864 Gram=exact
+sums in both children: bits=20 weights=[2, 2, 1] K=5 contexts=19 (sample) matrix=32x32 decoder evaluations=19456 Gram=exact
+pure subtrees: bits=16 weights=[1] K=1 contexts=19 (sample) matrix=2x2 decoder evaluations=76 Gram=exact
+two products: bits=8 weights=[1, 1] K=2 contexts=16 (all) matrix=4x4 decoder evaluations=256 Gram=exact
+nested fixed: bits=22 weights=[4, 1] K=5 contexts=19 (sample) matrix=32x32 decoder evaluations=19456 Gram=exact
