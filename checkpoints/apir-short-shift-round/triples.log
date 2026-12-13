@@ -1,0 +1,7 @@
+formal 2 7 2 orbits 718 terms 5020 row_degree 8 one leading term and all differences zero
+formal 3 4 0 orbits 818 terms 7132 row_degree 6 one leading term and all differences zero
+formal 3 6 1 orbits 13570 terms 317212 row_degree 8 one leading term and all differences zero
+F64 including zero, 8 point/row tuples, all 4096 v,C projected row shifts 98304
+widths checked 3570
+shared-slot integer sums checked 28420
+PASS

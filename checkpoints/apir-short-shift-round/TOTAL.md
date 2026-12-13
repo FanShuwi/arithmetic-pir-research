@@ -7,7 +7,7 @@ $$
  \begin{split}
   \log C_{\rm bit}
    &=\beta a^2+O(a\log a),\qquad
-        \beta=\frac{1}{2\log_2(22/15)}=0.904910186141\ldots,\\
+        \beta=\frac{1}{2\log_2(31/21)}=0.889871484811\ldots,\\
   V&\le n^{3+o(1)} \quad\text{native words downloaded per server}.
  \end{split}                                                      \tag{1}
 $$
@@ -21,9 +21,9 @@ $$
 $$
 Then $J=a-O(\log a)$ and $2^J=O(n/k)$. For the finite initial segment where $J<64$, use fixed messages and have one site return the whole database. This does not affect any asymptotic claim.
 
-Use the [cycle lift in BOUND §1](BOUND.md), the 26 early unit decrements after level 5 and the middle pass [GROUPS §5, (7)](GROUPS.md) using the interpolation of [PASS](PASS.md) with
+Use the [cycle lift in BOUND §1](BOUND.md), the 26 early unit decrements after level 5 and the middle pass [TRIPLES (1)](TRIPLES.md) using the interpolation of [PASS](PASS.md) with
 $$
-       A_0=22/7+12/J,\qquad M_0=4J^2+20J+80,\qquad
+       A_0=31/10+12/J,\qquad M_0=4J^2+20J+80,\qquad
        T\longmapsto T-\lceil(T-M_0)/A_0\rceil
 $$
 while the point cap $T>J^3$ at each lift. Stop directly after these middle passes at the last level. Thus there is no terminal sweep here. The cap arithmetic is independent of the new choice of $k$. In particular if $T_j$ is the cap after any number of passes at level $j>5$, then with the preceding level completed
@@ -40,11 +40,11 @@ $$
 
 ## 2. Exact order of the filled original upload
 
-Let $\nu_j$ be the number of middle passes at level $j$, let $j_0$ be the first active level, and write $\gamma=1/\log(22/15)$. For large $J$ one has $j_0=O(\log J)$ since before activation the cap is $6\cdot2^{j-5}-1$ after level $j\ge5$. A pass above $J^3$ multiplies the cap by a factor in $15/22+O(1/J)$, with both upper and lower estimates uniform. After any active level the cap is between $0.65J^3$ and $J^3$, so every following level is active. For every interval of $l$ consecutive active levels, taking the logarithm of the cap at the endpoints gives
+Let $\nu_j$ be the number of middle passes at level $j$, let $j_0$ be the first active level, and write $\gamma=1/\log(31/21)$. For large $J$ one has $j_0=O(\log J)$ since before activation the cap is $6\cdot2^{j-5}-1$ after level $j\ge5$. A pass above $J^3$ multiplies the cap by a factor in $21/31+O(1/J)$, with both upper and lower estimates uniform. After any active level the cap is between $0.65J^3$ and $J^3$, so every following level is active. For every interval of $l$ consecutive active levels, taking the logarithm of the cap at the endpoints gives
 $$
                        \sum_{\rm interval}\nu_j=\gamma l+O(1).
 $$
-Indeed the starting and ending caps are within constant factors, including the cap just before the first active lift. The intervening lifts have factor $2+O(J^{-3})$. Each pass has log decrease $\log(22/15)+O(1/J)$ bounded away from zero. Thus the count is first $O(l+1)$, and the accumulated error is $O((l+1)/J)=O(1)$. Summing suffix counts yields
+Indeed the starting and ending caps are within constant factors, including the cap just before the first active lift. The intervening lifts have factor $2+O(J^{-3})$. Each pass has log decrease $\log(31/21)+O(1/J)$ bounded away from zero. Thus the count is first $O(l+1)$, and the accumulated error is $O((l+1)/J)=O(1)$. Summing suffix counts yields
 $$
              \sum_j j\nu_j=\gamma J^2/2+O(J\log J),\qquad
              \sum_j\nu_j=O(J).                                    \tag{3}
@@ -88,4 +88,4 @@ Packing uses public $e$-bit coordinates and the final incomplete upload word is 
 
 Since $L=O(\log a)$, $\log D_L\le\log D_0+O(\log^2 a)\le a+O(\log^2 a)$, and $\log P_i=O(a)$, (5) gives $\log(U/u_0)=O(a\log a)$ and $V\le n^{3+o(1)}$. Equation (4) proves (1) for all $1\le e\le n^{O(1)}$ with the same leading term on padded wires. The ratio of the new bit-record cost to the specific [c8aaa6b total](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/RESULT.md) is $2^{-(1-\beta+o(1))a^2}$. There is no assertion about a practical crossover.
 
-For the enlarged $k$, the generation estimate of [UPPER §5](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/UPPER.md) still has $2^J J\log(a+2)+a^6=o(n)$. The leaf computation is bounded in [PASS](PASS.md) and [GROUPS §4](GROUPS.md) and the pairing circuits in [PAIRS §5](PAIRS.md) take a further $2^{o(n)}$ factor per term. This gives the stated near-linear variant. For either value of $k$, generating dictionaries, binary shifts and the client weights costs $2^{O(a^2)}$ bit operations with polynomially bounded record widths.
+For the enlarged $k$, the generation estimate of [UPPER §5](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/UPPER.md) still has $2^J J\log(a+2)+a^6=o(n)$. The leaf computation is bounded in [PASS](PASS.md) and [TRIPLES §3](TRIPLES.md) and the pairing circuits in [PAIRS §5](PAIRS.md) take a further $2^{o(n)}$ factor per term. This gives the stated near-linear variant. For either value of $k$, generating dictionaries, binary shifts and the client weights costs $2^{O(a^2)}$ bit operations with polynomially bounded record widths.
