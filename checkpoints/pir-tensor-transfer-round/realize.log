@@ -1,0 +1,5 @@
+lift field cases 1048576 right slots per colour 1024
+A nominations per word after symmetry 16384 histogram of optimal good pairs out of 16 [(10, 150), (13, 88), (16, 18)]
+optimal mean 733/1024
+joint optima checked against character expansion 6561
+nonuniform repeated-anchor Gram checks 36
