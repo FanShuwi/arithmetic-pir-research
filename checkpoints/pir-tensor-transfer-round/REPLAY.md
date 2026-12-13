@@ -91,3 +91,5 @@ Run `python3 -B jumps_check.py` and compare [jumps.log](jumps.log). This checks 
 ### Pairwise decoder correlations
 
 Run `python3 autocorrelation_check.py` with the standard library. It enumerates eight-bit databases and two rules picking one of two equal parity bits, using the Walsh basis of the two readings in the prewhitened identity at root zero. It compares the ordinary request law against the request augmented by the reading up to sign. The planted test also checks the bent transform and a small two-transitive group. It does not verify the matrix Rademacher inequality, the general approximation theorem, or the optimal choice of readout on the example.
+
+Run `python3 permutations_check.py` to check the [permutation counterexamples](permutations.log). It uses exact rational projections on all 1,440 plans for each input weight, including the zero eigenvalue on the balanced table. It does not test approximate commutation numerically.
