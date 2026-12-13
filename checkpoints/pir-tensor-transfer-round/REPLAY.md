@@ -79,3 +79,7 @@ Run `python3 -B unsampled_check.py | diff -u unsampled.log -` with standard Pyth
 ## Conditioning the crossing test
 
 Run `python3 -B condition_check.py | diff -u condition.log -`. For the same signals as [the unsampled test](unsampled_check.py) the [conditioning script](condition_check.py) sums out nuisance tags. It computes conditional mutual information of parity probes under independent names and through A. On each of four fixed choices of earlier names it computes the posterior metric, actual squared inner-product mean and product-law comparison. Because only the square of the inverse square root enters the inner product, the comparison needs rational arithmetic alone. The tested posterior second moments need not commute with pointwise moments. This is a check of (8)–(11) of [CONDITION](CONDITION.md), not a numerical proof of the existence of an advice length satisfying (8).
+
+### Reading spaces
+
+Run `python3 -B dictionary_check.py` and compare [dictionary.log](dictionary.log). This enumerates the diagonal-injective sections of the eight-point example, all 512 three-dimensional diagonal sections of symmetric binary matrices with three rows, the specialized ranks of a six-row polynomial difference over three fields, a two-by-two database and a tiny shared real reading space. The two-matrix PIR example tests its algebra and privacy, not random list concentration. The inequalities on growing dimensions in [POWER](POWER.md), [DEGREERANK](DEGREERANK.md) and [DICTIONARY](DICTIONARY.md) are proved on paper.

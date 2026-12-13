@@ -1,0 +1,6 @@
+Projected rank test (k, injective sections, worst lost directions): [(1, 112, 1), (2, 1792, 3), (3, 4096, 6)]
+Rank retention 13/14 versus entropy retention 11/12
+Diagonal sections tested 512 different rank profiles 8
+Derivative rank by field (p, distribution, mean), 6 by 6: [(2, [(0, 4), (3, 4), (4, 4), (5, 4)], Fraction(3, 1)), (3, [(0, 4), (3, 4), (5, 8)], Fraction(13, 4)), (5, [(0, 4), (3, 4), (5, 4), (6, 4)], Fraction(7, 2))]
+Both private query marginals by each shift, correct decoder variants: 21504
+Bounded tests at a shared pair of local spaces: 8
