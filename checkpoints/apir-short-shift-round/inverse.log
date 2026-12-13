@@ -1,0 +1,8 @@
+15 labels, 120 queries at each site, TV=0,0 error=0
+edges per target [368, 368, 368, 368, 368, 368, 368, 368, 368, 368, 368, 368, 368, 368, 368]
+basis labels checked 27000 dense cases 1800
+GF8 database [3, 4, 6, 3, 7, 7, 1, 4, 1, 2, 7, 3, 7, 5, 6]
+example (label, uploads, responses, masks, contractions, value) (9, 42, 25, (7, 6, 1, 6, 4), (0, 0, 0, 2), 27, 9, 3, 2, 1)
+width 1 up=7,7 bits down=5,4 words raw 23 padded 23 23
+width 3 up=7,7 bits down=5,4 words raw 41 padded 15 45
+width 4 up=7,7 bits down=5,4 words raw 50 padded 13 52

@@ -1,0 +1,6 @@
+carry intervals checked 3036 ordered canonical pairs 1042464
+h 1 ceilings n=64,128,256,1024 [849, 719381, 517508614542, 71724963206135078799670607072181580907250670948]
+h 2 ceilings n=64,128,256,1024 [19, 343, 117189, 188597712292652438249]
+h 4 ceilings n=64,128,256,1024 [3, 8, 59, 12010495]
+field checks of nonzero witnesses 224 vanishing character sums 18456
+projective witnesses 150 vanishing character sums 6420
