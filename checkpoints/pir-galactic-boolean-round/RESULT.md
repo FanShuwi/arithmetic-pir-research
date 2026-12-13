@@ -259,6 +259,12 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 [沿一条路径的应用](PATHS.md)。每步对上一层的全部二重乘积做两槽插值，所有旧行用同一张本层查询表改写，允许跨层、跨行线性合并。在 $2^n$ 个标签上合并约 $a=\log n$ 次时，最终读出维数与累计方向秩之积至少 $2^{(1-o(1))a^2}$。对不交子树做平衡二叉合并，任意共同域上至少 $2^{a^2/2-O(a\log a)}$。另给逐行另选表且逐节点重名受控时的界。这检查的是新插值候选的组合条件，允许只做实际出现的少数乘积时不能直接使用。
 
+## 进展 39　任意域上混合乘积的增长
+
+[定理与证明](GROWTH.md)。在 $2^n$ 点上，$k=a+O(1)$ 张含一的表各自都有 $D_i$ 次幂张满，$\log D_i\le a^{O(1)}$。即使每张表完全不同、共同系数域任意大，逐表各取一项的乘积空间维数至少 $2^{a^2-O(a\log a)}$。这把进展 38 中对同一个长索引反复做两槽插值的限制推到了扩域系数。
+
+证明先在最小扩张的子空间 $V$ 上取最大秩的乘法映射。若 $\dim AV/\dim V=\rho$，只需 $O(\rho\log(2\dim V))$ 个乘子就能在 $V$ 上同时生成所有次幂乘积。小支撑删点处理不同的表。齐次多项式例子证明一次选取的乘子数中对数不能去掉。这些是辅助构件的维数结论。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -308,6 +314,7 @@ python3 -B rays.py | diff -u rays.log -
 python3 -B margins.py | diff -u margins.log -
 python3 -B schedule.py | diff -u schedule.log -
 python3 -B schur.py | diff -u schur.log -
+python3 -B growth.py | diff -u growth.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -385,3 +392,5 @@ python3 -B schur.py | diff -u schur.log -
 [schedule.py](schedule.py) 和 [schedule.log](schedule.log) 逐字核验七个小例的弱边缘、负载、扩展后的完整插值条件，并用整数检查七档尺寸。
 
 [schur.py](schur.py) 和 [schur.log](schur.log) 遍历六点内的含常数二元空间，检查混合乘积下界与取等。另计 404 组前缀测试和 128 棵按行选后续表的树。
+
+[growth.py](growth.py) 和 [growth.log](growth.log) 核对四组最小扩张、不同有限域的最大秩步骤、七元域的 5,040 次置换与齐次化例子的全部超平面。

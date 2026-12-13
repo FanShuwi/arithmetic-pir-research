@@ -1,0 +1,12 @@
+p,A,B 5 3 3 searched 63 V,slope 3 2 deficit,gain [(6, 3), (3, 2), (1, 1)] power 5 rank 9
+p,A,B 5 3 4 searched 1119 V,slope 1 1 deficit,gain [(1, 1)] power 5 rank 1
+p,A,B 5 3 4 searched 1119 V,slope 4 2 deficit,gain [(8, 4), (4, 3), (1, 1)] power 5 rank 9
+p,A,B 7 3 4 searched 3651 V,slope 4 3/2 deficit,gain [(6, 4), (2, 2)] power 7 rank 7
+univariate permutation pair ranks {3: 42, 4: 4998}
+binary diagonal pencil 2 generic rank 3
+projective 1 r,t,hyperplanes 2 3 6
+projective 2 r,t,hyperplanes 6 10 31
+polynomial 4 ceil log2 r 7 slope 9/5 needed 5
+polynomial 16 ceil log2 r 30 slope 33/17 needed 17
+polynomial 64 ceil log2 r 125 slope 129/65 needed 65
+polynomial 256 ceil log2 r 508 slope 513/257 needed 257
