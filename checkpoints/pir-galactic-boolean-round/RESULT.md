@@ -328,6 +328,12 @@ $$
 
 证明用两个插值计数。分享一侧只在相同分享上截断整串似然，答案一侧用客户端后验分数控制所有错误多项式。独立的多项式掩码处理依库选择的信道，整批公开随机性再用与库无关的有限表缩短。给出省掉掩码后 TV 为一的反例。尚缺同时满足信息不等式和低总通信的内层，不能由一个弱的系数查询方案直接得到。
 
+## 进展 50　允许部分泄漏，能把加法掩码本身压短吗
+
+[CLOSURE](CLOSURE.md) 对上一个内层给出两种检验。单轮、任意非线性回复，客户端预先从各自回复中选一个字母。把本地查询连同客户端私下选择的读法记为状态。若状态的描述和字母位长为 $D^{o(1)}$，$D=\binom{m+d}d$，选读两字母合计 $o(m\log_2 q)$ 位，$m\to\infty$，得到的标准化求值信息 $\nu=J/\log_2 q>0$ 且 $\log(1/\nu)=o(m\log q)$，则两个状态分别泄露的输入信息之和至少为 $(1-o(1))\nu m\log_2 q$。系数一可取到。若 $d$ 也趋于无穷且总状态泄漏仅 $o(\nu m\log q)$，则状态描述和字母位长的最大值至少 $D^{1-o(1)}$。
+
+固定加法读出、每台只传一个域元素、物理泄漏满足上一个信息不等式时，后一界直接约束真实上传。隐匿读法携带的信息不能当实际通信收费。证明用矩阵闭合游走和 Heijnen–Pellikaan 广义重量公式，并分别用半次数和分出一组坐标后的 $d-1$ 次方程计数。仍然允许长的联合回复及交错协议绕开假设。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -389,6 +395,7 @@ python3 -B states.py | diff -u states.log -
 python3 -B islands.py | diff -u islands.log -
 python3 -B slots.py | diff -u slots.log -
 python3 -B information.py | diff -u information.log -
+python3 -B closure.py | diff -u closure.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -488,3 +495,5 @@ python3 -B information.py | diff -u information.log -
 [islands.py](islands.py) 和[日志](islands.log)枚举邻域及差标签，并核对 Ishai–Kushilevitz 的行列式掩码。[slots.py](slots.py) 和[日志](slots.log)核验小尺寸全种子、整份地址边缘、整除性和逐层外积秩。
 
 [information.py](information.py) 核对两组插值计数、包含种子的 TV、软判决的并列或失败率与 539 比特适应性算例，见[日志](information.log)。
+
+[closure.py](closure.py) 穷举五组小域的点集与五组消去计数，逐库矩阵迹同闭路法均为 $16643/23328$，见[日志](closure.log)。

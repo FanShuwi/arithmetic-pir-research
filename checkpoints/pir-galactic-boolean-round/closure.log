@@ -1,0 +1,15 @@
+span (2, 3, 1) [0, 1, 2, 4, 8]
+span (3, 2, 1) [0, 1, 3, 9]
+span (3, 2, 2) [0, 1, 2, 3, 4, 6, 9]
+span (5, 1, 4) [0, 1, 2, 3, 4, 5]
+span (2, 4, 1) [0, 1, 2, 4, 8, 16]
+closure (3, 3, 2, 2, 1) true 53/19683 half 6 split 256/81
+closure (5, 3, 4, 2, 1) true 249/1953125 half 216/15625 split 16/625
+closure (5, 4, 3, 1, 1) true 1/625 half 2/125 split 729/15625
+closure (7, 3, 5, 2, 1) true 685/40353607 half 384/117649 split 14641/5764801
+closure (11, 2, 7, 2, 1) true 241/1771561 half 6/121 split 625/14641
+block trace 17 of 18 edges, closed 2549 survive 225 mean trace 16643/23328
+leaky (80, 10) log2 D 42.379 log2 log2 H > 24.265 test 0.64468
+leaky (320, 20) log2 D 106.288 log2 log2 H > 91.576 test 0.65550
+leaky (1280, 40) log2 D 254.633 log2 log2 H > 240.086 test 0.66105
+leaky (5120, 80) log2 D 591.836 log2 log2 H > 576.760 test 0.66386
