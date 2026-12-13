@@ -192,3 +192,5 @@ $$
 * [towers.py](towers.py) 与 [towers.log](towers.log) 为嵌套穿孔的两个小码，穷举 21,873,920 项。命令为 python3 -B towers.py。
 
 * [diagonal.py](diagonal.py) 与 [diagonal.log](diagonal.log) 核验十组张量消元、七槽列表和八条记录两端物理查询的 512 项单位库等式。命令为 python3 -B diagonal.py。
+
+* [quadratic.py](quadratic.py) 检查通用二次群的 35 位矩空间商、全体布尔单项式与 131,072 个收发单位库等式。见[日志](quadratic.log)。[affine.py](affine.py) 核对 1,280 个交换算子等式、低位回绕以及五个参数的原生回复，含两个参数的全部种子。见[日志](affine.log)。

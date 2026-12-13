@@ -1,0 +1,10 @@
+difference identities k cases 1 256
+difference identities k cases 2 256
+difference identities k cases 3 256
+difference identities k cases 4 256
+difference identities k cases 5 256
+k L n U left right bits tests wraps 1 1 2 2 3 1 8 64 8
+k L n U left right bits tests wraps 2 2 3 9 4 1 23 32768 3072
+k L n U left right bits tests wraps 3 2 4 24 5 1 54 2816 196
+k L n U left right bits tests wraps 3 3 4 28 5 1 62 2816 206
+k L n U left right bits tests wraps 4 3 5 70 6 1 147 4096 306

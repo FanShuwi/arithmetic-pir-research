@@ -51,3 +51,25 @@ $$
                       \max\{N/q^{V-1},\,N^{1/V}\}\right).
 $$
 Only the second term in the large-field, $V>1$ range needs the new finite inequality in this comparison. This is a lower bound within the stated models. No matching upper bound for general $q,V$ is asserted.
+
+## 3. Keeping the large alphabet and using just one side's support
+
+There is a tighter way to use [Dvir, Claim 3.2 and §3.1](https://arxiv.org/pdf/2512.19638v1#page=9). It improves the finite count, including the leading constant for scalar directions. Write $j$ for the side opposite $i$. With the notation of §1,
+$$
+       \rho N\ \le\ V_L+V_R+P_j+
+                   \frac{P_L+P_R}{2}\log_2(s_i P_i).              \tag{R}
+$$
+In particular $V_L=V_R=1$ gives $\log_2 s_i\ge\rho N-3$ over every field. This counts vertices on a single side, before any conversion of strings to bit lengths. It does not assert a leading constant of one for the expected length with a general constant failure rate.
+
+Keep the normalized vectors and splitting into projective points from steps 1 and 2, before hashing. Let $S$ be the set of surviving normalized vectors on side $i$. We are done if no edge survives. For each copy on side $j$ with normalized vector $b$ choose a vector $c\in S$ having the longest common initial segment with $b$. Replace the vector at this copy by $c$, irrespective of the incident edge. If $c\ne b$, let $k$ be the first differing position. Every neighbor $a\in S$ first differed from $b$ at the edge label $t$, so $t\le k$. Drop all edges here with $t=k$. If $t<k$, the new pair agrees up to $t-1$ and differs at $t$. Later symbols can now differ as well, which is harmless. If $b=c$ just retain all the incident edges. Dropping at most one label per copy on side $j$ costs at most $P_j/N$ in all. The remaining mass $\rho''$ thus satisfies $N\rho''\ge N\rho-V_L-V_R-P_j$.
+
+Take copy weights and their sum $W$ as in step 3. The random vector now belongs to $S$ whichever side was drawn. For a given coordinate $t$ and prefix of length $t-1$, each remaining edge of that label in this prefix contributes a pair of **distinct** symbols. Assign weight equal to $N$ times the edge mass at each of the two copies. The label capacity ensures these assignments fit inside the original copy weights for this coordinate. Conditional on the prefix, the symbol law is therefore a mixture of equal-weight laws on pairs of distinct symbols, plus the leftover mass. Concavity gives at least a bit per unit mixture weight on such pairs. This is exactly the entropy step of Dvir's claim, with fractional weights. Summing over the chain rule gives
+$$
+                   \log_2 |S|\ \ge\ H(\text{vector})
+                           \ \ge\ 2N\rho''/W .
+$$
+Since $W\le P_L+P_R$ and $|S|\le s_iP_i$, (R) follows. For the length version (Q), simply replace the numerator of its fraction by
+$$
+          V_L+V_R+P_j+\tfrac12(P_L+P_R)(\ell+1+\log_2 P_i).
+$$
+This avoids both the binary hashing loss and the factor $N+1$ in the support. Only longest-prefix replacement needs to be added to the normalization and weighted prefix entropy steps. It gives the same three field regimes as §2.

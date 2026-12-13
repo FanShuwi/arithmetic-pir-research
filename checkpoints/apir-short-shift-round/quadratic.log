@@ -1,0 +1,9 @@
+group: 4096 multiplication, inverse and first-difference checks, noncommuting
+identities, left/right terms 243 257 651
+example x L R l r answer 13 797d272a67 756d292c6a 0 [7, 7, 4, 3, 5, 4] 7
+network unit checks 131072
+width raw padded-words padded-bits 1 87 87 87
+width raw padded-words padded-bits 3 101 35 105
+q r first dependent size and zero sums 3 1 4 14
+q r first dependent size and zero sums 4 1 4 140
+q r first dependent size and zero sums 4 2 8 30
