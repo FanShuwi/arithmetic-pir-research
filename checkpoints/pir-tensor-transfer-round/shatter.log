@@ -1,0 +1,8 @@
+linear record () joint/product {Fraction(4, 1): 1024} prediction ratio {Fraction(2, 1): 512, Fraction(4, 1): 512}
+linear record (3,) joint/product {Fraction(2, 1): 1024} prediction ratio {Fraction(2, 1): 512, Fraction(4, 1): 512}
+linear record (3, 12) joint/product {Fraction(1, 1): 1024} prediction ratio {Fraction(2, 1): 512, Fraction(4, 1): 512}
+radius 1 sum sites clusters (16, 16) projected squared errors 429/512 187/256 mean absolute product/real 1925/2048 1
+radius 1/2 sum sites clusters (37, 31) projected squared errors 59/120 1903/3840 mean absolute product/real 159629/230400 44713/57600
+radius 1/4 sum sites clusters (61, 63) projected squared errors 107/512 313/1536 mean absolute product/real 685/2048 235/512
+radius 1/8 sum sites clusters (110, 101) projected squared errors 1/256 11/512 mean absolute product/real 13/512 3/64
+radius 1/16 sum sites clusters (112, 110) projected squared errors 0 1/512 mean absolute product/real 1/512 1/256
