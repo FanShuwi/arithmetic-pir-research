@@ -1,0 +1,12 @@
+J rows=28 columns=28 degree=3; R J=6 I; R constant mod 3
+binary ranks [(0, 1), (1, 49), (2, 294), (3, 168)]
+p 3 targets 512 lengths (80, 80, 2, 80) total 242
+p 5 targets 344 lengths (117, 117, 3, 117) total 354
+p=3: actual replies correct for 2 masks x all 512 addresses
+windows (2, 4, 1) labels 5 unique separated pairs 2
+windows (3, 9, 1) labels 19 unique separated pairs 108
+windows (7, 11, 1) labels 67 unique separated pairs 1584
+windows (2, 19, 2) labels 39 unique separated pairs 266
+windows (3, 20, 2) labels 121 unique separated pairs 2760
+windows (2, 29, 3) labels 117 unique separated pairs 2668
+windows (5, 19, 2) labels 381 unique separated pairs 24320

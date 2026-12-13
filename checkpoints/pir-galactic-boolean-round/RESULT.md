@@ -394,6 +394,12 @@ $$
 
 [本地乘积表](MULTIPLIERS.md)把这个条件从单轮私密求值的净优势中推出，包含只有一端知道辅助标签的情况。若确实保留了整组差分，即使任意重新耦合、改用极大公开表和每名少量候选，$k=\Theta(a)$ 时两端上传**各自**的对数仍至少 $k\log_2(n/k)-o(1)$。允许每层更换单射。完整保留同一标签的 $b$ 层倒数配对会留下 $k=2b$ 次单项式。这排除了一种压缩路径。若只需取回最终解码值或乘积路径不完整，不能据此下结论。
 
+## 进展 61　任意非线性标量的最高项与一个精确频谱
+
+[按频率分组](TOP-FREQUENCY.md)给出逐种子单边标量恒等式的充要方程。最高项删去因子时，若所删标签构成原端字典外的最短分解，而且还留下因子，则必有另一个非零最高项补全它。用每坐标小于 $p$ 的函数基，允许总次数远大于回复特征。对单个连续 $p$ 进制窗口，即使回复次数完全放开，可用频率数仍至多为完整字典大小的固定次幂。
+
+[二元矩阵的精确分类](BINARY-MATRICES.md)应用这个条件。两份完整字典都是二元秩至多一的矩阵时，奇特征 3 恰能恢复秩至多三的字符，所有更大奇特征恰能恢复秩至多二的字符。一个 28 阶整数恒等式兼管两种情形。正向三次和式来自所链接公开分支，限制只针对全群上的指定解码形式。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -467,6 +473,7 @@ python3 -B carries.py | diff -u carries.log -
 python3 -B shortsums.py | diff -u shortsums.log -
 python3 -B lineentropy.py | diff -u lineentropy.log -
 python3 -B moments.py | diff -u moments.log -
+python3 -B topfrequency.py | diff -u topfrequency.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -588,3 +595,5 @@ python3 -B moments.py | diff -u moments.log -
 [lineentropy.py](lineentropy.py) 和 [输出](lineentropy.log) 逐一检查三个数组的抽样前缀、互信息和非周期协议的 501,760 组目标与种子。
 
 [moments.py](moments.py) 和 [输出](moments.log) 核对带向量系数的矩、两层倒数、已知隐藏标签的一侧、偶次迹及大参数的整数代入。
+
+[topfrequency.py](topfrequency.py) 核对 28 阶整数逆式、全部 512 个小矩阵的形式展开、两掩码全址真实收发及循环区间中远隔两项的唯一分解。
