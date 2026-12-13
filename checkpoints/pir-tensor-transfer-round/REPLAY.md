@@ -87,3 +87,7 @@ Run `python3 -B dictionary_check.py` and compare [dictionary.log](dictionary.log
 ### Posterior jumps
 
 Run `python3 -B jumps_check.py` and compare [jumps.log](jumps.log). This checks posterior paths symbol by symbol on a 32-point source and four observation names. It includes decreases, an additional restriction to see strictly dyadic rounding of a non-dyadic-bin event, a four-bit database test of both second-moment halves with a corrupt decoder and marked symbols, and exact exponent arithmetic. It does not check the asymptotic information or concentration estimates by enumeration.
+
+### Pairwise decoder correlations
+
+Run `python3 autocorrelation_check.py` with the standard library. It enumerates eight-bit databases and two rules picking one of two equal parity bits, using the Walsh basis of the two readings in the prewhitened identity at root zero. It compares the ordinary request law against the request augmented by the reading up to sign. The planted test also checks the bent transform and a small two-transitive group. It does not verify the matrix Rademacher inequality, the general approximation theorem, or the optimal choice of readout on the example.
