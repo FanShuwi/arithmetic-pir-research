@@ -1,0 +1,7 @@
+adaptive tickets 144 strict failure without the I term H < cross <= H*MI <= b True True True
+exact powered excess of cross / entropy 57412951873792439475888888867775102058496/549774265289306640625
+rotation, all three are data positions 65536 top-one without X 1/4 with X 43/64
+mask family 1 arms 192 tickets each tuple uniform best list hits per tuple 1/3
+mask family 2 arms 384 tickets each tuple uniform best list hits per tuple 5/4
+mask family 3 arms 384 tickets over budget best list hits per tuple 169/64
+dot example best top-one posterior mass 4/9
