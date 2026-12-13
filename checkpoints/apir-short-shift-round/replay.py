@@ -26,5 +26,6 @@ if __name__ == '__main__':
                  'curves', 'hankel', 'lists', 'pivots', 'odd', 'rows', 'prime_pairs', 'orbit', 'digit', 'cyclic',
                  'row_poly', 'row_min', 'gluing', 'newton', 'forest', 'two_sided', 'grid', 'local', 'blocks',
                  'center', 'four', 'sparse', 'pencil', 'layers', 'one_more', 'residues', 'planes',
-                 'support', 'rays', 'stripes', 'towers', 'diagonal', 'quadratic', 'affine', 'cosets', 'flow', 'truncation', 'defect', 'joint', 'slots', 'wrap'):
+                 'support', 'rays', 'stripes', 'towers', 'diagonal', 'quadratic', 'affine', 'cosets', 'flow', 'truncation', 'defect', 'joint', 'slots', 'wrap',
+                 'anchors'):
         replay(name)

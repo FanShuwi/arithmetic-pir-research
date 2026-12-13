@@ -212,3 +212,11 @@ $$
 ## 循环重量
 
 [wrap.py](wrap.py) 逐列重建 [WRAP](WRAP.md) 的循环重量判据，做八次消元。另取 $\mathbb F_4$ 上三行乘积，逐点对比正确延拓和强行把零点值清零的情况。共 2,048 次求值，错误延拓在 216 个固定位串和矩阵的切片上破坏次数界。见 [wrap.log](wrap.log)。
+
+## 一轮共同寄存器与两份参考库
+
+[anchors.py](anchors.py) 验证 [OPERATORS](OPERATORS.md) 和 [ANCHORS](ANCHORS.md) 中的有限例。含 111,537 组三元域真值表与错误模式、9,020,160 次归一化比值比较、五元域 46,875 次实际协议的完整视图计数、非交换乘法的次序反例、互斥置换零上传反例和矩形矩阵偶矩检查。[日志](anchors.log) 的 SHA-256 为 208bf1a55e2eb6ee1b55aabc79fa4071298000799079cff833d2212d6a3462d5。可单独复验这项。
+
+~~~sh
+python3 -B -c 'from replay import replay; replay("anchors")'
+~~~

@@ -1,0 +1,9 @@
+F3 tables 6561 patterns 17 edges 111537 excluded 26457 kept 85080
+correct same-bit reference pairs: zero denominator 1034928 accepted 1127520 current-value checks 9020160 third value 516672
+F5 PIR targets 3 cases 46875 TV=(0,0) error=0 per side up bits 7 down words 1 width 3 total bits 20 padded words 8
+one-anchor raw differences at equal target 3 4
+S3 left multipliers 1296 failures for reversed test 216
+disjoint permutations N 2 U=(0,0) total bits 4
+disjoint permutations N 3 U=(0,0) total bits 6
+disjoint permutations N 7 U=(0,0) total bits 14
+rectangular 2x5 sigma^2 upper 7 trace sums over 16 sign vectors p=1..5 416 3488 33056 335136 3549856
