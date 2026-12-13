@@ -1,0 +1,8 @@
+all (3, 2, 1) families 6561 width counts [0, 0, 0, 51, 630, 2688, 3192]
+all (2, 3, 1) families 2401 width counts [0, 1848, 553, 0, 0, 0, 0]
+all (2, 3, 2) families 2401 width counts [0, 0, 0, 0, 553, 1848, 0]
+sharp constructions 590
+h=4,d=3: minimum w by q=3,...,48 [12, 12, 12, 12, 12, 12, 12, 12, 11, 11, 11, 11, 10, 10, 9, 8, 8, 8, 8, 8, 8, 8, 8, 7, 7, 7, 7, 6, 6, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 1, 0]
+binary kernels A, B [(1, 1, 2, 3), (1, 2, 1, 3)]
+rank two over F4 (real nibble + t nibble) [32, 153] [16, 102]
+all masks and inputs 256

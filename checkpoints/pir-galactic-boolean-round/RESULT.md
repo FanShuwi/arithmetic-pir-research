@@ -285,6 +285,14 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 [SHIFTS](SHIFTS.md) 给一台 $N^{o(1)}$ 套任意稠密测量模板，每个本地名字可任选一套并在数据库坐标上作任意共同异或平移。另一台任意非线性，客户任意联合读出。有扣除两端请求 TV 后的常数平均优势时，测量维数与另一台位数的最大值至少 $N^{0.22627948-o(1)}$。若另一端也来自线性测量，两端测量维数的最大值至少 $N^{0.31441587-o(1)}$。把次数矩和群卷积合用，两个匹配位置中至少一个被一个小集合覆盖。另有只读一个陪集时的精确二点取等族。未限制一般测量族或一般 PIR。
 
+## 进展 44　仿射代入的精确像维数
+
+[子空间、取等构造与一般秩](PENCILS.md)。用双仿射式代入外积平移时，令 $A_y z=y\otimes z+F(y,z)+Sz,\ B_z y=F(y,z)+Ty$，分别试图隐藏 $d,e$ 个方向。若 $A_y$ 在二元点上平均至少有 $d$ 维核，则任意扩域 $h$ 维行子空间 $H$ 上，写 $w=\dim F(H\otimes V)=mh+u,\ 0\le u<h$，必有
+$$
+                        d2^h\le q+m(2^h-1)+2^u-1 .
+$$
+$q$ 为列数。取整个行空间时最小 $w$ 对所有参数可达。两端不能在形式参数上同时秩亏，然而有两端都只在二元点上秩亏的 $2\times2$ 例子。这限定了一种检验的适用范围，没有给长矩形构造或一般下界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -339,6 +347,7 @@ python3 -B flatnoise.py | diff -u flatnoise.log -
 python3 -B dust.py | diff -u dust.log -
 python3 -B necklace.py | diff -u necklace.log -
 python3 -B shifts.py | diff -u shifts.log -
+python3 -B pencils.py | diff -u pencils.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -426,3 +435,5 @@ python3 -B shifts.py | diff -u shifts.log -
 [necklace.py](necklace.py) 对最短路、98,340 个切分和四种协议独立核验，含实际二元基转换。见[输出](necklace.log)。
 
 [shifts.py](shifts.py) 与[日志](shifts.log)核验两位置取等协议、57,344 次单点分离以及四种维数下八点模板空间的完整匹配分布。
+
+[pencils.py](pencils.py) 枚举 11,363 组核族，复核 590 个取等构造及两端均只在二元点上降秩的例子，见[输出](pencils.log)。
