@@ -49,3 +49,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 * [Kühne、Pendavingh、Yashfe，arXiv:2012.07361v1](https://arxiv.org/abs/2012.07361v1) 第 2.2、3.1–3.2 节与图 1、2 给出用射影关联编码运算的 von Staudt 方法。[三维恢复](PLANE.md) 使用其加法思想，把局部环上的唯一性和双服务器的恢复条件另行证明。[Dewar 等，arXiv:2610.01854v1](https://arxiv.org/abs/2610.01854v1) 中的 liftability 针对截断与实现空间，和此处从特征 $p$ 到 $p^2$ 保持既有关联有区别。
 * 对照了 [Gupte–Ragavan，ePrint 2026/1515 的 2026-11-13 存档](https://opencryptology.org/2026/1515/versions/20261113T033218Z.pdf)和上列 arXiv v2。前者 PDF 的 SHA-256 为 `ca199c6a80dccd22e65493e582826dccd8544d57e6bea3b45701864fc8ede31c`。定理 1.2、推论 1.3 和多服务器应用涉及特殊合数与稀疏解码多项式，不能把服务器总数的改善计成这里的三维回复协议或普通两台总位数降阶。
+
+## 乘法角色与迹的检验
+
+* [Katagiri，arXiv:2611.25978v2](https://arxiv.org/pdf/2611.25978v2#page=10) 第 3.2 节命题 3.3、3.5 和 [Kramer-Miller，arXiv:2404.06968v1](https://arxiv.org/abs/2404.06968v1) 引言。二进整系数和形式乘积是经典 Artin–Hasse 性质。[TRACE](TRACE.md) 直接用 Möbius 乘积和有限精度证明所需版本。稀疏支撑检验另需选择窗口、截断系数、处理循环进位和补集反演。
+* [Marin–Mogilnykh，arXiv:2408.12154v1](https://arxiv.org/abs/2408.12154v1) 式 (1) 引述 Wilson 的固定层秩公式。[De Concini–Procesi，arXiv:2611.32315v1](https://arxiv.org/abs/2611.32315v1) 第 4 节介绍除幂。[TRACE-BALL](TRACE-BALL.md) 对并层包含矩阵直接归纳，在整数外代数中作一次换基后再约化，未使用特征零分解或需要排除特征二的不变式结论。
