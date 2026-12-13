@@ -19,5 +19,6 @@ def replay(stem):
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run without -O')
-    for name in ('reciprocal', 'translations', 'chain', 'carries', 'pairs', 'wires', 'transpose', 'ternary'):
+    for name in ('reciprocal', 'translations', 'chain', 'carries', 'pairs', 'wires', 'transpose', 'ternary',
+                 'find_groups', 'groups'):
         replay(name)

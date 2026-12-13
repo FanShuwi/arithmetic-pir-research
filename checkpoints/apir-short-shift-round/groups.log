@@ -1,0 +1,16 @@
+formal slots 2 3 0 terms 52 max row 4 leading 1 differences 0 0
+formal slots 2 5 1 terms 546 max row 6 leading 1 differences 0 0
+budgets 3570 checked
+composition 1 0 width 2 terms 4 max row 2 all high terms 1 all differences zero
+composition 2 0 width 3 terms 52 max row 4 all high terms 1 all differences zero
+GF 8 including X=0, projected full shift checks 65536
+composition 2 1 width 5 terms 546 max row 6 all high terms 1 all differences zero
+GF 32 including X=0, projected full shift checks 4194304
+composition 2 2 width 8 terms 536 max row 8 all high terms 1 all differences zero
+composition 3 0 width 5 terms 208 max row 6 all high terms 1 all differences zero
+composition 3 1 width 7 terms 3084 max row 8 all high terms 1 all differences zero
+composition 4 0 width 6 terms 2704 max row 8 all high terms 1 all differences zero
+composition 4 1 width 8 terms 58220 max row 10 all high terms 1 all differences zero
+composition 5 0 width 7 terms 10816 max row 10 all high terms 1 all differences zero
+composition 6 0 width 8 terms 140608 max row 12 all high terms 1 all differences zero
+PASS
