@@ -200,3 +200,5 @@ $$
 * [flow.py](flow.py) 分别消去所有允许边界和它们的一级投影，核对七组余维与临界换元的系数。见[日志](flow.log)。
 
 * [truncation.py](truncation.py) 检查按行截断、共 606,208 个取等实例基测试和 Hermite 矩形的六次项。见[日志](truncation.log)。
+
+* [defect.py](defect.py) 穷举四组域值的 148,544 次逐行平移。另直接展开十组不变量，含一次从线性方程出发的逆向转移，并逐项核到 $J=16\,384$ 的七个调度参数。见[日志](defect.log)和[证明](DEFECT.md)。

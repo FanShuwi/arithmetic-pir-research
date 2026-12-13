@@ -1,0 +1,25 @@
+local terms [2, 10, 26, 186, 490, 2410, 5578]
+formal d q paths b terms row 1 0 1 2 4 2
+field ('exhaustive', 8, 64, 1)
+formal d q paths b terms row 1 1 2 4 16 4
+field ('exhaustive', 32, 1024, 2)
+formal d q paths b terms row 1 2 3 6 36 4
+field ('exhaustive', 128, 16384, 3)
+formal d q paths b terms row 2 0 1 4 16 4
+field ('exhaustive', 1024, 131072, 3)
+m D h unknowns rank B 4 2 2 1216 868 4
+K points terms-before terms-after degree entry-degree 16 256 60 39 22 4
+formal d q paths b terms row 2 1 3 7 314 6
+formal d q paths b terms row 2 2 6 8 620 8
+formal d q paths b terms row 3 1 4 9 1588 8
+formal d q paths b terms row 4 1 5 11 7400 10
+formal d q paths b terms row 3 2 10 11 13072 10
+formal d q paths b terms row 5 0 1 8 1024 10
+J M passes cap sum(j*nu)/J^2 64 121608 131 232776 1.364501953
+J M passes cap sum(j*nu)/J^2 128 328712 212 2085690 0.983581543
+J M passes cap sum(j*nu)/J^2 256 879624 420 13551274 0.907333374
+J M passes cap sum(j*nu)/J^2 512 2371592 847 94348411 0.876205444
+J M passes cap sum(j*nu)/J^2 1024 6565896 1713 965038376 0.863337517
+J M passes cap sum(j*nu)/J^2 4096 58507272 6951 47830077990 0.856662810
+J M passes cap sum(j*nu)/J^2 16384 669712392 27945 4222261702923 0.855150275
+beta 0.854755645676

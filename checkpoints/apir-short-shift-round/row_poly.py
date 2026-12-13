@@ -199,6 +199,7 @@ def transfer(m,D,h,mod):
     print('K points terms-before terms-after degree entry-degree',
           q,len(coords),len(poly),len(binary),max(map(sum,binary)),
           max(sum(i.bit_count() for i in a) for a in binary))
+    return set(binary)
 
 
 if __name__ == '__main__':

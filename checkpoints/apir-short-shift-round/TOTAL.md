@@ -1,13 +1,13 @@
 # Two physical servers with a polynomial reply
 
-All logarithms are binary. This is the combined bound using the new row invariant and repeated pair compression. The single-transfer calculation in [BOUND](BOUND.md) is retained as an intermediate comparison. We give the schedule without its terminal cleanup.
+All logarithms are binary. This is the combined bound using the [recursive invariant](DEFECT.md) and repeated pair compression. The single-transfer calculation in [BOUND](BOUND.md) is retained as an intermediate comparison. We give the schedule without its terminal cleanup.
 
 Let $n=\lceil\log N\rceil$, $a=\lceil\log(n+2)\rceil$. Fix a public representation of $\mathbb F_{2^e}$ for the records, for example $e=1$ or $e=\lceil\sqrt n\rceil$. Bit operations are allowed. Both servers hold all $N$ records. We obtain one simultaneous round with zero error for every seed, zero statistical distance of the complete view of either server for each fixed database, and
 $$
  \begin{split}
   \log C_{\rm bit}
    &=\beta a^2+O(a\log a),\qquad
-        \beta=\frac{1}{2\log_2(31/21)}=0.889871484811\ldots,\\
+        \beta=\frac{1}{2\log_2(3/2)}=0.854755645676\ldots,\\
   V&\le n^{3+o(1)} \quad\text{native words downloaded per server}.
  \end{split}                                                      \tag{1}
 $$
@@ -21,17 +21,17 @@ $$
 $$
 Then $J=a-O(\log a)$ and $2^J=O(n/k)$. For the finite initial segment where $J<64$, use fixed messages and have one site return the whole database. This does not affect any asymptotic claim.
 
-Use the [cycle lift in BOUND §1](BOUND.md), the 26 early unit decrements after level 5 and the middle pass [TRIPLES (1)](TRIPLES.md) using the interpolation of [PASS](PASS.md) with
+Use the [cycle lift in BOUND §1](BOUND.md), the 26 early unit decrements after level 5 and the middle pass [DEFECT (1)](DEFECT.md) using the interpolation of [PASS](PASS.md) with
 $$
-       A_0=31/10+12/J,\qquad M_0=4J^2+20J+80,\qquad
+       A_0=3+12/J,\quad M_0=2(J+1)^2+4J(1+(3\lceil\log J\rceil+3)^2)+6,\qquad
        T\longmapsto T-\lceil(T-M_0)/A_0\rceil
 $$
 while the point cap $T>J^3$ at each lift. Stop directly after these middle passes at the last level. Thus there is no terminal sweep here. The cap arithmetic is independent of the new choice of $k$. In particular if $T_j$ is the cap after any number of passes at level $j>5$, then with the preceding level completed
 $$
-       D_j\le 2D_{j-1}+2(2T_{j-1}+1-T_j),\quad
-       D_j/2^j\le 1+2(6/32-(T_j+1)/2^j)<2 .
+       D_j\le 2D_{j-1}+4(2T_{j-1}+1-T_j),\quad
+       D_j/2^j\le 1+4(6/32-(T_j+1)/2^j)<2 .
 $$
-This follows by telescoping from $D_5=32,T_5=5$. The additive slack in $M_0$ is larger than $\log_{1+1/J}D_j+4J+20+A_0$, since $1/\log_2(1+1/J)\le J+1$. For a term with point degree $r$ above the new cap $T'$, $h=r-T'$ satisfies $A_0h\le r-M_0+A_0$, proving the required cutoff. The power of two in the cyclic width refers to growth of the number of positions. It does not pay for any additional servers.
+This follows by telescoping from $D_5=32,T_5=5$. The additive slack in $M_0$ is larger than $\log_{1+1/J}D_j+W(h)+A_0$, since $1/\log_2(1+1/J)\le J+1$ and $h\le2J^3+1$. Also $M_0=O(J^2)$ and $M_0<J^3$ for $J\ge64$ (use $3\lceil\log J\rceil+3\le3\log J+6$ and divide by $J^3$, giving decreasing upper bounds). For a term with point degree $r$ above the new cap $T'$, $h=r-T'$ satisfies $A_0h\le r-M_0+A_0$, proving the required cutoff. The power of two in the cyclic width refers to growth of the number of positions. It does not pay for any additional servers.
 
 Use the dictionary of old table names in [BOUND §§2–3](BOUND.md). For precision, at a lift we retain every allowed copy of every child name, and in every middle pass retain every extension by an arbitrary one of the current positions, as well as the old name. Include all rotations. At the end intersect the keys with $[n]$ and take their downward closure, including $\varnothing$. Let $u_0$ be the cardinality of this union. This uses the initial ideas of [UPPER, c8aaa6b](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/UPPER.md), with new pass parameters. All single-step lookup shifts come from the same actual target. Namely for each column label $z$ use $\lambda=1+z+x$ on the first $n$ positions and 1 on padded positions. Expand $\lambda^u$ into the actual directions $x^S$ and use the same binary linear combination of the raw mask coordinates for that lookup. Its shift is $\lambda^u$. The design difference is then $[x=z]$ and weighting columns by their records gives [PAIRS (1)](PAIRS.md). The caps at this point may be taken to be
 $$
@@ -40,11 +40,11 @@ $$
 
 ## 2. Exact order of the filled original upload
 
-Let $\nu_j$ be the number of middle passes at level $j$, let $j_0$ be the first active level, and write $\gamma=1/\log(31/21)$. For large $J$ one has $j_0=O(\log J)$ since before activation the cap is $6\cdot2^{j-5}-1$ after level $j\ge5$. A pass above $J^3$ multiplies the cap by a factor in $21/31+O(1/J)$, with both upper and lower estimates uniform. After any active level the cap is between $0.65J^3$ and $J^3$, so every following level is active. For every interval of $l$ consecutive active levels, taking the logarithm of the cap at the endpoints gives
+Let $\nu_j$ be the number of middle passes at level $j$, let $j_0$ be the first active level, and write $\gamma=1/\log(3/2)$. For large $J$ one has $j_0=O(\log J)$ since before activation the cap is $6\cdot2^{j-5}-1$ after level $j\ge5$. A pass above $J^3$ multiplies the cap by a factor in $2/3+O(1/J)$, with both upper and lower estimates uniform. After any active level the cap is between $0.65J^3$ and $J^3$, so every following level is active. For every interval of $l$ consecutive active levels, taking the logarithm of the cap at the endpoints gives
 $$
                        \sum_{\rm interval}\nu_j=\gamma l+O(1).
 $$
-Indeed the starting and ending caps are within constant factors, including the cap just before the first active lift. The intervening lifts have factor $2+O(J^{-3})$. Each pass has log decrease $\log(31/21)+O(1/J)$ bounded away from zero. Thus the count is first $O(l+1)$, and the accumulated error is $O((l+1)/J)=O(1)$. Summing suffix counts yields
+Indeed the starting and ending caps are within constant factors, including the cap just before the first active lift. The intervening lifts have factor $2+O(J^{-3})$. Each pass has log decrease $\log(3/2)+O(1/J)$ bounded away from zero. Thus the count is first $O(l+1)$, and the accumulated error is $O((l+1)/J)=O(1)$. Summing suffix counts yields
 $$
              \sum_j j\nu_j=\gamma J^2/2+O(J\log J),\qquad
              \sum_j\nu_j=O(J).                                    \tag{3}
@@ -88,4 +88,4 @@ Packing uses public $e$-bit coordinates and the final incomplete upload word is 
 
 Since $L=O(\log a)$, $\log D_L\le\log D_0+O(\log^2 a)\le a+O(\log^2 a)$, and $\log P_i=O(a)$, (5) gives $\log(U/u_0)=O(a\log a)$ and $V\le n^{3+o(1)}$. Equation (4) proves (1) for all $1\le e\le n^{O(1)}$ with the same leading term on padded wires. The ratio of the new bit-record cost to the specific [c8aaa6b total](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/RESULT.md) is $2^{-(1-\beta+o(1))a^2}$. There is no assertion about a practical crossover.
 
-For the enlarged $k$, the generation estimate of [UPPER §5](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/UPPER.md) still has $2^J J\log(a+2)+a^6=o(n)$. The leaf computation is bounded in [PASS](PASS.md) and [TRIPLES §3](TRIPLES.md) and the pairing circuits in [PAIRS §5](PAIRS.md) take a further $2^{o(n)}$ factor per term. This gives the stated near-linear variant. For either value of $k$, generating dictionaries, binary shifts and the client weights costs $2^{O(a^2)}$ bit operations with polynomially bounded record widths.
+For the enlarged $k$, the generation estimate of [UPPER §5](https://github.com/FanShuwi/arithmetic-pir-research/blob/c8aaa6bb754167e3cfeb634486389d9e20dc95c4/checkpoints/pir-shared-stage-round/UPPER.md) still has $2^J J\log(a+2)+a^6=o(n)$. The leaf computation is bounded in [PASS](PASS.md) and [DEFECT §4](DEFECT.md) and the pairing circuits in [PAIRS §5](PAIRS.md) take a further $2^{o(n)}$ factor per term. This gives the stated near-linear variant. For either value of $k$, generating dictionaries, binary shifts and the client weights costs $2^{O(a^2)}$ bit operations with polynomially bounded record widths.

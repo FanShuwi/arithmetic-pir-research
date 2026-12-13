@@ -68,4 +68,4 @@ $$
           (2+12/J)\ell+11\ell/10+31(h-\ell)/10
  \le 4+J+\log_{1+1/J}D+(31/10+12/J)h .
 $$
-This is sufficient under (1), including the temporary donor bound in PASS since $31/10>2$. No marked-row correction is needed at $d=0$. The schedule in [TOTAL](TOTAL.md) now uses shrinkage $21/31+O(1/J)$ and has coefficient $1/(2\log_2(31/21))=0.889871484811\ldots$.
+This is sufficient under (1), including the temporary donor bound in PASS since $31/10>2$. No marked-row correction is needed at $d=0$. The schedule of [TOTAL](TOTAL.md), when run with this older pass and its corresponding cutoff, uses shrinkage $21/31+O(1/J)$ and has coefficient $1/(2\log_2(31/21))=0.889871484811\ldots$.
