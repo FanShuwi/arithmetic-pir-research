@@ -1,0 +1,7 @@
+n,k,M,V,seeds 5 2 30 23 32 mono I 1.922851 cross I 3.149345 E[log2(2m_c)] 3.303400
+n,k,M,V,seeds 7 2 126 79 128 mono I 2.572447 cross I 4.135431 E[log2(2m_c)] 4.669146
+n,k,M,V,seeds 8 2 254 151 256 mono I 2.857836 cross I 4.629526 E[log2(2m_c)] 5.381366
+n,k,M,V,seeds 5 3 28 27 1024 mono I 1.569570 cross I 2.823059 E[log2(2m_c)] 3.923608
+n,k,M,V,seeds 6 3 60 53 4096 mono I 1.930397 cross I 3.318840 E[log2(2m_c)] 4.651597
+n,k,M,V,seeds 4 4 8 9 4096 mono I 0.487001 cross I 1.763078 E[log2(2m_c)] 3.374197
+unordered binary rank-one pair sums 32385

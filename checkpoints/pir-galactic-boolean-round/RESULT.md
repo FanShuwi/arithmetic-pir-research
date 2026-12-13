@@ -45,6 +45,14 @@ $$
 
 [列幂和](COLUMNS.md) 给出以公开次数换取上传的具体构造。固定每项表因子上限 $d\ge2$，列标签为 $q$ 元域，允许公开次数 $d-1\le L<q$ 时，适用于全部选择器的共同列基维数为 $\Theta_d(q/L)$。上界用余式，下界仅检查迹选择器就够。并未由此改进普通 PIR 总通信的基线。
 
+## 进展 6　用一批查询名能覆盖多少不同目标
+
+[投影与熵证明](COVER.md)。任意两个二元对称矩阵集合，总大小 $V$，其和集里不同的非零秩一矩阵个数 $M$ 满足 $M=O(V\log(2M))$。更一般地，若表差可线性读出所有非空、次数至多固定 $k\ge2$ 的目标单项式，则
+$$
+       M=O_k\!\left(V(\log(2M))^{-\log_2(1-2^{1-k})}\right).
+$$
+因此在这类平移上，直接选一批查询名，按能恢复多少个不同库位来下界每个名字的回答长度，即使用到整条边、任意非线性译码，也有方法上的上限。此结论没有给出短标记协议。第 6 节说明已有小图类标记定理为何不能直接套用。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -57,6 +65,7 @@ python3 -B grid-search.py | diff -u grid-search.log -
 python3 -B area.py | diff -u area.log -
 python3 -B packing.py | diff -u packing.log -
 python3 -B long_check.py | diff -u long_check.log -
+python3 -B cover.py | diff -u cover.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -68,3 +77,5 @@ python3 -B long_check.py | diff -u long_check.log -
 [packing.py](packing.py) 枚举三个域的指定位置，核验 512 对真实查询上的分列、点恢复及 32 个左查询上的实际乘积维数。它未穷举全部查询。见[复算日志](packing.log)。
 
 [long_check.py](long_check.py) 枚举所有四位函数并核对含非零合法方向的消元，另测二元扩域、单项式替换、迹插值及重复列余式。见[复算日志](long_check.log)。
+
+[cover.py](cover.py) 构造不同次数的有环测试图，穷举随机投影及条件分布，并检查八位方向的不同无序对之和。见[复算日志](cover.log)。
