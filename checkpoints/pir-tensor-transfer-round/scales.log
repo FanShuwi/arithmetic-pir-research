@@ -1,0 +1,13 @@
+roles 2 integer moments [10, 8, 4] real projection 17
+roles 2 tested unions 25 unequal with overlap 18 net exponent -4
+roles 3 integer moments [14, 12, 8, 4] real projection 82
+roles 3 tested unions 125 unequal with overlap 96 net exponent -6
+roles 4 integer moments [18, 16, 12, 8, 4] real projection 410
+roles 4 tested unions 625 unequal with overlap 426 net exponent -8
+roles 5 integer moments [22, 20, 16, 12, 8, 4] real projection 2490
+roles 5 tested unions 3125 unequal with overlap 1800 net exponent -10
+roles 6 integer moments [26, 24, 20, 16, 12, 8, 4] real projection 16270
+roles 7 integer moments [30, 28, 24, 20, 16, 12, 8, 4] real projection 81140
+roles 8 integer moments [34, 32, 28, 24, 20, 16, 12, 8, 4] real projection -575260
+roles 9 integer moments [38, 36, 32, 28, 24, 20, 16, 12, 8, 4] real projection -36740500
+relative threshold cutoffs 18 full integral in (0.3995,0.3996)
