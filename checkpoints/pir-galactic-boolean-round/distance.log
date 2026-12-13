@@ -1,0 +1,10 @@
+size d q 4 1 2 m 3 4 least degree and rank [(1, 8), (2, 16)]
+size d q 4 2 2 m 5 6 least degree and rank [(1, 12), (2, 39)]
+size d q 4 3 2 m 7 8 least degree and rank [(1, 16), (2, 68)]
+size d q 4 1 4 m 7 8 least degree and rank [(3, 128), (4, 256)]
+size d q 3 1 3 m 5 6 least degree and rank [(2, 32), (3, 64)]
+size d q 3 2 3 m 8 9 least degree and rank [(2, 74), (3, 253)]
+size d q 5 1 5 m 9 10 least degree and rank [(4, 512), (5, 1024)]
+layer/step/attainment checks 153
+dual all F3 phases m=3 [(0, 2), (1, 126), (2, 126), (3, 2)]
+m=5,g=3,N 243 wire bits (11, 11, 54, 54) entries 59049 seeds 2048 dense wire tests 243

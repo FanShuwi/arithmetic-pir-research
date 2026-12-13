@@ -104,6 +104,14 @@ $$
 
 [单轮转换](ONEQUAD.md)。一台任意编码，另一台的回复由 $t$ 个奇素域二次测量决定，允许少量剩余条件熵。联合恢复任意非线性。能在均匀比特库上预测目标的合格三元组，可以全部换成原查询上对**每一张库**都正确的线性读出。也给出只保留每索引一半合格质量的版本，额外下载与上传宽度无关。明确计入在每个本地名字上真正发送投影的费用。若 $t,p,C$ 及正确优势的倒数均为 $2^{o(a^2)}$，剩余熵为零，泄漏充分小，同样量级可得两边线性、完美私密、每库每索引逆多项式擦除。未处理任意二元二次测量及两端同时任意编码。
 
+## 进展 14　失配数相位和实际回复秩
+
+[精确门槛](DISTANCE.md)。设 $m$ 个位置，$z_j$ 表示两标签第 $j$ 位是否失配。在特征 $p$ 上，$q$ 为 $p$ 的幂。相位 $\lambda_{|z|}$ 为单位根的整数值 $d$ 次多项式幂时，若
+$$
+     [z=0]=P(z)+\lambda_{|z|}Q(z),\qquad \deg P,\deg Q<q,
+$$
+则 $m\le(d+1)q-1$，允许扩域可以取等。两个修正都可不对称。对任一依赖失配模式的相位，设最小修正次数是 $s$。每位置 $g$ 个符号时，即使改用任意两张矩阵 $I=A+\Lambda\circ B$，其最小秩和也在 $g^s/\binom ms$ 和 $2\binom ms g^s$ 之间。给出 $243$ 位库上 $(11,11,54,54)$ 位的普通双服务器协议。该族的总通信没有改进主界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -124,6 +132,7 @@ python3 -B digit.py | diff -u digit.log -
 python3 -B posterior.py | diff -u posterior.log -
 python3 -B gap.py | diff -u gap.log -
 python3 -B extract.py | diff -u extract.log -
+python3 -B distance.py | diff -u distance.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -151,3 +160,5 @@ python3 -B extract.py | diff -u extract.log -
 [gap.py](gap.py) 检验十组最小跨度，从形状权重展开九组行列式，并对其中五组单独跑不限行列式的系数系统。见[复算日志](gap.log)。
 
 [extract.py](extract.py) 使用一台六次、一台二次的三元小协议，检查原始错误随库变化、端点信息增量、单次投影的空缺以及 93,312 次线性恢复。见[日志](extract.log)。
+
+[distance.py](distance.py) 检验七组阈值两侧的全系数消元、153 组分层公式、三位置三元相位穷举对偶和 $243$ 位协议。见[日志](distance.log)。
