@@ -1,0 +1,9 @@
+XOR increments 0.0 0.5 0.25
+axes 2 t 5 inequalities 124 summary_entropy 3.25 mean_residual 0.0625
+axes 3 t 5 inequalities 496 summary_entropy 3.25 mean_residual 0.1875
+axes 4 t 5 inequalities 1488 summary_entropy 3.25 mean_residual 0.3125
+k 4 N 10 pairs 10240 ranks 3 10 10 names 16 73 queries 4 7 answers 1 8
+k 5 N 15 pairs 491520 ranks 4 15 15 names 32 192 queries 5 8 answers 1 10
+substitution n 256 b 256 eps=n^-2 r 14 p 0.737256 name entropy bounds 2614 2356
+substitution n 1024 b 1024 eps=n^-2 r 49 p 0.796468 name entropy bounds 39796 38688
+substitution n 8192 b 8192 eps=n^-2 r 311 p 0.846598 name entropy bounds 2155081 2146016

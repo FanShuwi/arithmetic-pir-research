@@ -384,6 +384,10 @@ $$
 
 不要求位移稀疏，若 $\log(2+b)=o(n)$，两边**各自上传**至少 $(1-o(1))n^2/\log_2(8n(b+1))$ 位。若位移有 $K$ 个向量 ANF 非零项，则 $\max(\log_2(K+1),\log_2(b+1))\ge a^2-3a\log_2 a-O(a)$。把[原有单比特结果](../private-distributed-evaluation-round/RESULT.md)的主系数从 $1/4$ 提到 $1$ 用了更小的错误与 TV。仅在 $K$ 真正由实际位数控制时得到相应通信限制。
 
+## 进展 59　只收压缩后的名字，实际两边还要多长
+
+[线上的条件熵](LINES-ENTROPY.md)给出任意多维数组的一份共同摘要。若每个方向每条线各有 $b$ 位信息，取至多 $t^{r-1}$ 份同方向信息，就能把格子的平均剩余条件熵压到各轴原剩余熵**之和**再加 $(r-1)b/t$。[实际名字](NAMES.md)据此同时控制两台服务器重名。客户端有任意大的隐状态，$N$ 个保持分布的交换变换 $T_i$，只发任意有损像 $\alpha(T_iY),\beta(Y)$。一边回一位，另一边回 $b=N^{o(1)}$ 位，允许非线性、随库变化的失败集和任意译码。平均错率 $o(1/n)$ 时两个实发名字各自熵至少 $(1-o(1))n^2/\log_2(n(b+1))$。无需在实发请求上存在可见群作用。文末给出两名均无非零周期、也不保留隐藏串中任何一位非零线性函数的零错例子。它仍花 $O(\sqrt N)$。没有对一般耦合或两个长回复作同样推断。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -455,6 +459,7 @@ python3 -B cartesian.py | diff -u cartesian.log -
 python3 -B menus.py | diff -u menus.log -
 python3 -B carries.py | diff -u carries.log -
 python3 -B shortsums.py | diff -u shortsums.log -
+python3 -B lineentropy.py | diff -u lineentropy.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -572,3 +577,5 @@ python3 -B shortsums.py | diff -u shortsums.log -
 [carries.py](carries.py) 与 [输出](carries.log) 检查循环窗口、正进位、布尔星投影和九位证书，另给出有限参数的代入值。
 
 [shortsums.py](shortsums.py) 与 [输出](shortsums.log) 核对非线性逐库变化的完整熵计算、任意相关名单的抽样、两种群上的短和秩、缺项计数和大参数界。
+
+[lineentropy.py](lineentropy.py) 和 [输出](lineentropy.log) 逐一检查三个数组的抽样前缀、互信息和非周期协议的 501,760 组目标与种子。
