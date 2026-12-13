@@ -1,0 +1,18 @@
+symmetric n 1 tables 2 rank checks 2
+symmetric n 2 tables 8 rank checks 16
+symmetric n 3 tables 64 rank checks 256
+symmetric n 4 tables 1024 rank checks 6144
+symmetric n 5 tables 32768 rank checks 98304
+oriented 3-cycle profile 129 rank 6 symmetric bound 4
+intersection n,k,l (2, 1, 0) ambient 4 subspaces 67 column
+intersection n,k,l (2, 1, 0) ambient 4 subspaces 67 row
+intersection n,k,l (3, 1, 0) ambient 8 subspaces 417199 column
+intersection n,k,l (3, 1, 0) ambient 6 subspaces 2825 row
+intersection n,k,l (3, 0, 1) ambient 8 subspaces 417199 column
+intersection n,k,l (3, 0, 1) ambient 4 subspaces 67 row
+z0, k/n, l/n, exponent [0.1100278644, 0.195843467, 0.012106131, 0.2397307508]
+n,k,l (20, 3, 0) log2 necessary common b*r 2.80735
+n,k,l (50, 9, 0) log2 necessary common b*r 8.66534
+n,k,l (100, 19, 1) log2 necessary common b*r 20.97445
+n,k,l (500, 97, 6) log2 necessary common b*r 115.63018
+n,k,l (2000, 391, 24) log2 necessary common b*r 474.13402
