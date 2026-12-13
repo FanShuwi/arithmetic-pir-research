@@ -75,3 +75,7 @@ Run `python3 -B feedback_check.py | diff -u feedback.log -` with standard Python
 ## Crossing answers from two samples of a single side
 
 Run `python3 -B unsampled_check.py | diff -u unsampled.log -` with standard Python. A four-bit protocol uses unequal nonuniform labels and an asymmetric decoder. All positive triples and databases are checked. For four databases the [script](unsampled_check.py) checks the matrix computed through the two independent B lists against the exact Gram expression through A. It separates the two one-sample and one joint contribution of the two-list covariance, verifies that each is present, and compares the matrix inequalities for four list sizes by rational elimination. It does not infer the lower bound from these examples.
+
+## Conditioning the crossing test
+
+Run `python3 -B condition_check.py | diff -u condition.log -`. For the same signals as [the unsampled test](unsampled_check.py) the [conditioning script](condition_check.py) sums out nuisance tags. It computes conditional mutual information of parity probes under independent names and through A. On each of four fixed choices of earlier names it computes the posterior metric, actual squared inner-product mean and product-law comparison. Because only the square of the inverse square root enters the inner product, the comparison needs rational arithmetic alone. The tested posterior second moments need not commute with pointwise moments. This is a check of (8)–(11) of [CONDITION](CONDITION.md), not a numerical proof of the existence of an advice length satisfying (8).

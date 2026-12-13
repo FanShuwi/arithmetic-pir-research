@@ -1,0 +1,8 @@
+advice () MI independent 15/256 through A 15/64
+E_W 15741560115029/4289520500000 product 27012140927497/8579041000000 largest pair difference 59520/10201 noncommuting 194 unequal local columns 15
+advice (3,) MI independent 7/64 through A 21/64
+E_W 62263744892153/17158082000000 product 26917858225801/8579041000000 largest pair difference 59520/10201 noncommuting 184 unequal local columns 32
+advice (3, 7) MI independent 3/16 through A 9/32
+E_W 979833564767/274529312000 product 10718983389463/3431616400000 largest pair difference 59520/10201 noncommuting 200 unequal local columns 63
+advice (3, 7, 15) MI independent 1/4 through A 1/4
+E_W 58232444039711/17158082000000 product 52878244891913/17158082000000 largest pair difference 59520/10201 noncommuting 216 unequal local columns 116
