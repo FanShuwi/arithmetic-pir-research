@@ -1,0 +1,6 @@
+n r p singletons 6 2 7 1 orbits 1159 deleted orbits 915
+primal orbits 163 monomials 51135 derivative words 62375 sha256 0e013bde40429d852a627b2101eb311659a1e63d65cc31b3247fd148a4c37663
+N 64 prime 7 target 51 dots 1 3 record 2 symbols per message 22 dense bits 248 padded bits 264
+n r p singletons 8 2 11 0 orbits 17243 deleted orbits 17806
+infeasible by dual, all 17243 equations, sha256 3ab5af99fd49295ed8d88684358e64abc889c4e4da9c7300a2173555dd22765b
+PASS
