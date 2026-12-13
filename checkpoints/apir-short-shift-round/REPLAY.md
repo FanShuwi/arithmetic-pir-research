@@ -202,3 +202,5 @@ $$
 * [truncation.py](truncation.py) 检查按行截断、共 606,208 个取等实例基测试和 Hermite 矩形的六次项。见[日志](truncation.log)。
 
 * [defect.py](defect.py) 穷举四组域值的 148,544 次逐行平移。另直接展开十组不变量，含一次从线性方程出发的逆向转移，并逐项核到 $J=16\,384$ 的七个调度参数。见[日志](defect.log)和[证明](DEFECT.md)。
+
+* [joint.py](joint.py) 对两行独立平移做三个维数的判定。七位解核 2,097,152 个单行平移、65,536 个单位数据库等式和八份密集数据库查询。见[日志](joint.log)和[证明](JOINT.md)。

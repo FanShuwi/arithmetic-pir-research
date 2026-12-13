@@ -1,0 +1,26 @@
+impossible m l rank rank_aug 3 1 8 9
+impossible m l rank rank_aug 5 1 209 210
+solved m l summands monomials degree 7 0 223 628 6
+solved m l summands monomials degree 7 1 229 834 6
+solved m l summands monomials degree 7 3 95 110 5
+solved m l summands monomials degree 7 5 31 42 3
+solved m l summands monomials degree 7 7 93 132 5
+solved m l summands monomials degree 7 9 15 22 2
+solved m l summands monomials degree 7 11 32 52 3
+solved m l summands monomials degree 7 13 32 52 3
+solved m l summands monomials degree 7 15 111 156 5
+solved m l summands monomials degree 7 19 14 22 2
+solved m l summands monomials degree 7 21 13 20 2
+solved m l summands monomials degree 7 23 25 40 3
+solved m l summands monomials degree 7 27 25 40 3
+solved m l summands monomials degree 7 29 25 40 3
+solved m l summands monomials degree 7 31 93 156 5
+solved m l summands monomials degree 7 43 15 22 2
+solved m l summands monomials degree 7 47 29 60 3
+solved m l summands monomials degree 7 55 29 60 3
+solved m l summands monomials degree 7 63 81 158 5
+independent shifts 2097152 ANF digest 174301420f4739a734f473c8c5cda90df83a154cf26b64de42adc9b9dd25d909
+dense address L R value 238 4 7 3
+unit tests 65536 dense tests 8
+width U V raw padded-words 1 27 74 202 202
+width U V raw padded-words 3 27 74 498 166
