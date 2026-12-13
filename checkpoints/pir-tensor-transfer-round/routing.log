@@ -1,0 +1,4 @@
+all 16 databases, all joint seeds and addresses 524288
+traffic U_A,U_B,V_A,V_B = (0, 15, 28, 1)
+TV_A = TV_B = error = 0
+omitting masked input at X=0010, trials 32768 TV_B = 1

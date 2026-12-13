@@ -47,3 +47,9 @@ Run `node fold.mjs | diff -u fold.log -`. [The script](fold.mjs) and [its output
 ## Cyclic translations
 
 [cycle_check.py](cycle_check.py), included in the Python harness, checks every seed and all eight databases for the three variants of [ONE-CYCLE](ONE-CYCLE.md) at radices 4, 8 and 32. It computes full query TV exactly and the shortest odd-syndrome cycle by breadth-first search on vertex, role and label parity. At radix 512 two distinct local projections saturate the fibre bound for the selected coefficient box. See [cycle.log](cycle.log). This is a finite check, not the proof of the rank-nullity bound, its bit consequences or the approximation theorem.
+
+## Adaptive selection
+
+* [routing_check.py](routing_check.py) checks the [two-contact construction](ROUTING.md) on all four-bit databases and all 8,192 tapes per target. See [routing.log](routing.log) for the traffic and a failed final-only pad.
+* [neighbours_check.py](neighbours_check.py) checks a genuine two-phase, four-interaction scheme with two private server coins. One dummy first request is deliberately statistically biased. The public thinning rule recovers the exact overlap of the two first-view laws. The [log](neighbours.log) also distinguishes common replay from two separate endpoint matches.
+* The entropy, description-length and group-theoretic bounds in [NEIGHBOURS](NEIGHBOURS.md) and [TRANSVERSALS](TRANSVERSALS.md) are mathematical proofs, not inferences from these finite instances. They have not been machine formalized.

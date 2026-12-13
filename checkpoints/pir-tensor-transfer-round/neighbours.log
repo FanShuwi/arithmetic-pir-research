@@ -1,0 +1,3 @@
+true anchors 16384 matched continuations 131072
+worst first TV = thinning loss 1/2 second TV = error = 0
+two separate endpoint matches exist, a common exact match does not
