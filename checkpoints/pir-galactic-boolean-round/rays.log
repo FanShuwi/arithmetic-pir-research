@@ -1,0 +1,13 @@
+tight 1 False 1252
+tight 1 True 626
+tight 2 False 36112
+tight 2 True 18056
+balanced 2 6 2 0 0
+balanced 3 630 24 12 12
+map (0, 1, 2, 0, 1, 3, 3, 2) fixed [[], [], [], [2], [2]] decodes 1280
+prefix optimum 1 1 states 2
+prefix optimum 2 3/2 states 8
+prefix optimum 3 2 states 120
+prefix optimum 4 5/2 states 13584
+Fano faces through a point 28 ratio 7544629/8388608
+binary conditional counts 24496
