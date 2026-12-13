@@ -1,0 +1,13 @@
+bias identities 32768 biased outside polar image 1560 exact decodes 122048
+dimension 2 symmetric additions 8 rank-two inputs 1
+ bound 0 admissible prefixes visited [1, 0]
+ bound 1 admissible prefixes visited [1, 1]
+ optimum 1 witness ranks [(1, 1)]
+dimension 3 symmetric additions 64 rank-two inputs 7
+ bound 1 admissible prefixes visited [1, 6, 8, 0]
+ bound 2 admissible prefixes visited [1, 1, 1, 1]
+ optimum 2 witness ranks [(1, 5), (2, 2)]
+dimension 4 symmetric additions 1024 rank-two inputs 35
+ bound 2 admissible prefixes visited [1, 116, 3136, 15968, 101056, 101952, 0]
+ bound 3 admissible prefixes visited [1, 1, 1, 1, 1, 1, 1]
+ optimum 3 witness ranks [(1, 17), (2, 14), (3, 4)]

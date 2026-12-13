@@ -120,6 +120,12 @@ $$
 $$
 证明取逐步增长的位置块，在保留对角元时允许相消项中大量零元。对于一侧有逐列乘相位的测量空间、另一侧完全任意的实际协议，给出有错、非线性联合读出和小泄漏的条件版本。仅在因子数可按实际通信计费时才转成同阶位数下界。一般平移、任意大群中的隐式计算、一般 PIR 不在该结论之内。
 
+## 进展 16　二元二次回复与秩二取向
+
+[POLAR](POLAR.md) 给出一台完全任意、另一台给定二元二次测量后剩余熵很小时的等价代数目标。两个名字的行空间之和可产生若干对 $P_j,Q_j$，交错和 $\sum P_j\wedge Q_j$ 可由两个名字的短矩阵空间生成，而 $e_i+\sum P_j\odot Q_j$ 仍在行空间之和中。转换后合格边可识别且逐库精确，放大和实际位数见第 1 节。若交错和有本地可拆的低秩取向，还能化为线性协议。
+
+对所有统一线性取向 $\sigma(W)+\sigma(W)^\top=W$，特征二下 $\sigma(u v^\top+v u^\top)$ 的最小可能符号秩正是 $N-1$。二元随机 $u,v$ 时任意规则的平均秩至少 $(N-1)/4$。证明在极大秩点用两个扰动的混合项逼出一个不应消失的平方。这个限制只针对统一线性取向，未排除按名字选空间或一般二次协议。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -142,6 +148,7 @@ python3 -B gap.py | diff -u gap.log -
 python3 -B extract.py | diff -u extract.log -
 python3 -B distance.py | diff -u distance.log -
 python3 -B product_rank.py | diff -u product_rank.log -
+python3 -B polar.py | diff -u polar.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -173,3 +180,5 @@ python3 -B product_rank.py | diff -u product_rank.log -
 [distance.py](distance.py) 检验七组阈值两侧的全系数消元、153 组分层公式、三位置三元相位穷举对偶和 $243$ 位协议。见[日志](distance.log)。
 
 [product_rank.py](product_rank.py) 检验三种素数上的两步消去、八位指标上的低秩实例、12,600 组碰块计数和递推。见[日志](product_rank.log)。
+
+[polar.py](polar.py) 复算二至四维取向最优值、32,768 个偏差恒等式和 122,048 次逐库解码。见[日志](polar.log)。
