@@ -1,0 +1,10 @@
+orbit representatives 133 seed terms 1995
+rectangle 5 4 F,G ANF terms 5715 2805 matrix degrees 5 5
+orbit representatives 85 seed terms 2079
+rectangle 6 3 F,G ANF terms 5697 2079 matrix degrees 6 6
+rectangle 7 2 F,G ANF terms 1143 301 matrix degrees 6 6
+N 512 U,V 81 10 bit total 182
+record 331 left,right queries hex 0acfe83e78ca8dc33caba 0ad1c82046f5addc1cbf1
+GF(8) replies 2564134762 2520443137 decoded 3 words 74 bits 222
+all targets 512 sampled edges 512 unit columns 262144 wrong if constants only 512
+PASS

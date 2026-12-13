@@ -20,5 +20,6 @@ if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run without -O')
     for name in ('reciprocal', 'translations', 'chain', 'carries', 'pairs', 'wires', 'transpose', 'ternary',
-                 'find_groups', 'groups', 'walks', 'triples', 'couplings'):
+                 'find_groups', 'groups', 'walks', 'triples', 'couplings',
+                 'find_matrices', 'matrices'):
         replay(name)
