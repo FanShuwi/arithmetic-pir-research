@@ -1,0 +1,21 @@
+weak 2 2 4 k,t 0 2 dropped,kept 4 1 words 1
+full external axes 1 terms added 4 words 5
+weak 3 2 5 k,t 1 3 dropped,kept 10 6 words 7
+full external axes 1 terms added 36 words 25
+weak 4 2 6 k,t 2 3 dropped,kept 20 22 words 37
+full external axes 1 terms added 208 words 117
+weak 5 2 6 k,t 3 3 dropped,kept 15 42 words 87
+full external axes 1 terms added 336 words 255
+weak 6 2 5 k,t 3 3 dropped,kept 155 12222 words 2057
+full external axes 1 terms added 22624 words 4805
+weak 6 3 6 k,t 3 2 dropped,kept 15 42 words 59
+full external axes 2 terms added 1152 words 661
+weak 7 4 5 k,t 3 2 dropped,kept 5 26 words 15
+full external axes 2 terms added 1520 words 1087
+d,k 2 1 ceil logs(b,u,g) 153 102 254 floor log2(bu/(bu-g)) 15
+d,k 5 3 ceil logs(b,u,g) 457 305 761 floor log2(bu/(bu-g)) 43
+d,k 13 6 ceil logs(b,u,g) 913 609 1522 floor log2(bu/(bu-g)) 83
+d,k 64 11 ceil logs(b,u,g) 1674 1116 2790 floor log2(bu/(bu-g)) 150
+d,k 1024 21 ceil logs(b,u,g) 3196 2131 5326 floor log2(bu/(bu-g)) 284
+d,k 1000000 45 ceil logs(b,u,g) 6848 4565 11412 floor log2(bu/(bu-g)) 606
+d,k 1208925819614629174706176 190 ceil logs(b,u,g) 28910 19274 48183 floor log2(bu/(bu-g)) 2544

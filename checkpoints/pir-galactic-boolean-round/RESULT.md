@@ -247,6 +247,12 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 [证明](SPARSE-AXES.md)用奇阶加法群上取二元权的数组，把控制低阶边缘的和纤维逐次拼接。答复表含至多 $k$ 个活跃组时，选定的稀疏查询表能对 $d\le2^{k+1}-1$ 用尽整个逐项积空间，从 $2^{k+1}$ 点起只剩答复表本身。旧掩码有 $r$ 行时直接改写需 $(ru,ru,b,b)$ 位。这个族在 $d$ 与 $\log N$ 同阶时已付出二次对数尺度，不能据此宣布普通 PIR 降阶。
 
+## 进展 37　两个维数同时降到多项式，完整点集的选择器全可用
+
+[负载分配与证明](SCHEDULE.md)。给定 $d$ 个槽，取 $M$ 个主标签和 $P$ 个外部标签。二元查询表维数 $u=(1+o(1))P$，二元读出表维数 $b=(1+o(1))M$，**每个** $MP$ 位函数都能同时插值，两维都只需 $d^{O(1)}$。对指定乘积缺口 $\eta$ 可取 $(d/\eta)^{O(1)}$。另一参数族使两维都为 $(MP)^{1/2+o(1)}$。
+
+在 $m$ 组中，每次让最轻的部分槽处理一组，失败时只冻结做差的槽。主数组保留任意 $d-L$ 个槽的边缘，残差组数 $O(L\log d)$，每槽最多用 $\lceil m/L\rceil$ 组。再用能处理 $L-1$ 个槽的外部插值表修正。主数组的两项负担之和仍受 $k+Lt\ge m$ 限制。实际协议仍需付原掩码的全部行，结论是中间组件的量级变化。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -294,6 +300,7 @@ python3 -B cube.py | diff -u cube.log -
 python3 -B witness.py | diff -u witness.log -
 python3 -B rays.py | diff -u rays.log -
 python3 -B margins.py | diff -u margins.log -
+python3 -B schedule.py | diff -u schedule.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -367,3 +374,5 @@ python3 -B margins.py | diff -u margins.log -
 [rays.py](rays.py) 及[日志](rays.log)枚举 630 张归一平衡表，核查完整的五位恢复、四维内最优前缀、七点几何和 24,496 组条件计数。
 
 [margins.py](margins.py) 和[日志](margins.log)核查全部三元非零和、四元域上的函数等式、七槽数组的 15,167 个支撑字与所有删槽边缘。
+
+[schedule.py](schedule.py) 和 [schedule.log](schedule.log) 逐字核验七个小例的弱边缘、负载、扩展后的完整插值条件，并用整数检查七档尺寸。
