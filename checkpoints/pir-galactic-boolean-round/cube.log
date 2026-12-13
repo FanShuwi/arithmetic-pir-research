@@ -1,0 +1,14 @@
+D=3 m=1 restrictions=8 subsets=255 max E[T^2]/mu^2=4
+D=3 m=2 restrictions=64 subsets=255 max E[T^2]/mu^2=5/2
+D=3 m=3 restrictions=216 subsets=255 max E[T^2]/mu^2=2
+D=3 m=4 restrictions=512 subsets=255 max E[T^2]/mu^2=7/4
+D=3 m=8 restrictions=4096 subsets=255 max E[T^2]/mu^2=11/8
+mod-3 grouping, d=1 {2: 1, 3: 2, 5: 1, 65537: 1}
+all partitions of 8 points, (d,dim3-dim2): [((1, -2), 5), ((1, -1), 425), ((1, 0), 3650), ((1, 1), 60), ((2, -1), 248), ((2, 0), 3868), ((2, 1), 24)]
+p=2 D=3 d=2 min support=2/8
+p=3 D=3 d=2 min support=2/8
+p=5 D=3 d=2 min support=2/8
+v d m log2R(0/2) log2R(any field) rounded up for illustration
+1024 32 34981 204 416
+4096 256 74053 1400 2821
+65536 4096 1183813 22468 45068

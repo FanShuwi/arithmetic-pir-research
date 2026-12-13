@@ -218,6 +218,12 @@ $$
 
 [定向降次](CHAIN.md)把 $R$ 次单侧递归放进两端低次恒等式。$y,z$ 长度 $m,d$，$g(y,z)$ 关于 $y$ 次数至多 $h$。当 $\sum_{i=1}^k\binom hi\ge R(d)=O(\log d)$，可用 $V=W+(y^S)_{1\le |S|\le k}(z^T)_{0\le |T|\le2}^{\top}$ 使 $g=P(y,V)+Q(y,z,W)$，其中 $Q$ 的 $y$ 次数至多 $h-1$。四次方向在极端分割 $m=h$ 只需 $h=O(\sqrt{\log d})$，对照秩一的 $d<2^h$。另证用形式独立余项作分叉和合并时的限制，以及实际函数越过该限制的例子。直接反复调用的私有变量宽度至少按平方增长，未得普通 PIR 改阶。
 
+## 进展 33　任意域上低次读数的有效范围
+
+[CUBE](CUBE.md)。给定同一 $v$ 位描述能逐一预测的多项式列表，均匀布尔输入，次数 $d$，在任意域上可把模常数维数的对数限制为 $O(d\log(2+v/d))$，需要单项误差足够小，见 (4)。特征零与二另有 $\sum_{j\le d}\binom{v+d+1}j$ 的界。奇特征用不升次的随机变量识别和小集合扩张。与 [DEGREERANK](../pir-tensor-transfer-round/DEGREERANK.md) 的 Shannon 熵结论有别，直接以 Shannon 熵代入会失败。
+
+同一单轮模型，保留常数质量的恒等加法分解，允许本地任意非线性编码，逐项预测错误 $N^{-\Omega(1)}$。令 $D_*=d\log_2(2+v/d)=o(n)$，则两段上传各至少 $\Omega(n^2/(\log n+D_*))$。特别地 $v=O(n)$ 时覆盖全部 $d=o(n)$，不是一般联合非线性解码下界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -261,6 +267,7 @@ g++ -std=c++17 -O3 six.cpp -o /tmp/pir_gal_six
 python3 -B singer.py | diff -u singer.log -
 python3 -B plans.py | diff -u plans.log -
 python3 -B chain.py | diff -u chain.log -
+python3 -B cube.py | diff -u cube.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -326,3 +333,5 @@ python3 -B chain.py | diff -u chain.log -
 [平衡计划与三位检验](plans.py)及[日志](plans.log)覆盖 8,256 对函数的整数最优性检验、两种完整协议及有限耦合。
 
 [单侧递归选择](chain.py)及[日志](chain.log)逐项验算 66 掩码位的完整恒等式、三角秩和多数反例。
+
+[cube.py](cube.py) 在三位域上遍历每个非空子集、所列宽度的全部带补位代换和 4,140 个分割。前段为精确检验，末尾只作参数数量级展示。
