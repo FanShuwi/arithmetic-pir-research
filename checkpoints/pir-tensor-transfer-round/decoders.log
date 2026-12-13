@@ -1,0 +1,5 @@
+triples 36 word samples each 4096 mean gain 923/3072 maximum gain 25/32
+falling factorial checks 1024
+parity menus: exact label counts for all indexed endpoint tuples [(2, 4), (4, 1524), (8, 64008)]
+unrestricted versus affine lookup with same 3 answer bits 256 16
+parameters d=2^20, N=2^64: integer check, log2 tail <= 3 - 7 NM

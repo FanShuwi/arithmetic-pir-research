@@ -133,3 +133,7 @@ Run `python3 -B lifts_check.py | diff -u lifts.log -`. The [eight-bit calculatio
 ### Real and circular measurements
 
 Run `python3 -B precision_check.py | diff -u precision.log -`. Six exact examples use thousands of bits or less for the input integers, several choices of metric and both zero and positive maximum separation. All 86,784 comparisons of intervals and points agree with the error bounds, with 2,036 actual changes. This tests approximation, not exact computation of the original predicate. The covering proof on arbitrary inputs with uniform law and the application to adaptive paths are in [PRECISION](PRECISION.md).
+
+### Empirical client selection
+
+Run `python3 -B decoders_check.py | diff -u decoders.log -`. Enumerate all 4,096 triples of four-bit words at each of 36 toy triples of two endpoints and a colour. The empirical best score can be elevated even with nonlinear servers fixed. Check 1,024 falling-factorial moments for four-site permutations. Test all 65,536 assignments of two answer bits on one explicit list of eight words and compare two classes of readouts on the same three-bit assignment. The final line verifies a conservative numerical bound on [DECODERS (3)](DECODERS.md) using $\mathrm e<3$ and $\ln 2<1$, with no sampled graphs on the large parameters.
