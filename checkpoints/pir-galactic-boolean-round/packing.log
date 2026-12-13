@@ -1,0 +1,10 @@
+Moore (4, 3) assignment checks 1344
+Moore (8, 3) assignment checks 66048
+Moore (16, 2) assignment checks 41472
+old bits 5 selectors 10 query bits 155
+checked actual pairs 512 left seeds with nonbinary rows 30
+observed H(0..4) counts [((1, 1, 1, 1, 1), 2), ((1, 4, 8, 12, 15), 1), ((1, 5, 11, 15, 16), 29)]
+alpha 256 b 4096 h 16 log2 coefficient bits <= 4684
+alpha 65536 b 16777216 h 256 log2 coefficient bits <= 16794648
+alpha 16777216 b 68719476736 h 4096 log2 coefficient bits <= 68719886372
+alpha 4294967296 b 281474976710656 h 65536 log2 coefficient bits <= 281474985361456

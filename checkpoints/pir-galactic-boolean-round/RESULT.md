@@ -31,6 +31,14 @@ $$
 
 [逐库失败的有限比特构造和适用范围](NOISY.md)给出一个没有通用正确种子的布尔多数表示，和一个可识别擦除版本。后者两台均为完美隐私，$k$ 为奇数块长、$g=\lceil N/k\rceil$，四段为 $(g+k,g+k,1024k,1024k)$。最坏擦除率至多 $ke^{-3\sqrt k}$，成功必对。$k\asymp\sqrt N$ 时仍是平方根通信。瓶颈是固定目标块以后联合查询不随块内位置变化。另给出上述几何定理在两个实标量及联合高斯观测中的限制。这些都不构成一般 PIR 下界。
 
+## 进展 4　对可组合掩码求出紧的比特量级
+
+[模型与下界](HILBERT.md)、[构造与计费](PACKING.md)。要求在 $S=2^m$ 个标签上分别生成全部单位方向。每端每个查询可用任意本地行集，两端所选行之和等于所需方向。要求每个查询支持次数至多 $D$ 的任意本地多项式，以实际限制函数维数 $p_D$ 计。每端查询 $u$ 位，$\log m=o(\log D)$ 且 $\log D=o(m)$ 时，
+$$
+      \min \max(\log(u+1),\log p_D)=(1+o(1))\sqrt{m\log D}.
+$$
+计入域元素位数和两边之和仍有相同等价式。只用二元行则为 $\Theta(m)$。构造用迹坐标把跨不同块的少数位搬到一个域元素中，按变化列插值。下界用曲线、代数独立性和单项式整除下闭性，允许小统计泄漏下保留的好边。$m\sim a^2,\ \log D\sim a$ 给出 $a^{3/2}$ 的中间问题。要生成长索引上全部低次单项式，只有相同的秩并不够。这里的下界也要求支持所有低阶乘积，不是一般 PIR 下界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -41,6 +49,7 @@ python3 readout.py | diff -u readout.log -
 python3 grid.py | diff -u grid.log -
 python3 -B grid-search.py | diff -u grid-search.log -
 python3 -B area.py | diff -u area.log -
+python3 -B packing.py | diff -u packing.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -48,3 +57,5 @@ python3 -B area.py | diff -u area.log -
 [grid.py](grid.py) 直接核验两个有限证书、一般公式的小参数和局部求值。[grid-search.py](grid-search.py) 自行重建两个证书并比较。输出分别见 [核验日志](grid.log)和[搜索日志](grid-search.log)。
 
 [area.py](area.py) 枚举几何等号、正交分解、弱正确性、分离概率和真实擦除。见[复算日志](area.log)。
+
+[packing.py](packing.py) 枚举三个域的指定位置，核验 512 对真实查询上的分列、点恢复及 32 个左查询上的实际乘积维数。它未穷举全部查询。见[复算日志](packing.log)。
