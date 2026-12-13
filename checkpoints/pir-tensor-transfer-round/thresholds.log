@@ -1,0 +1,8 @@
+p = 2 product classes 16 ordered triples 2048 mode error 195/1024 collision disagreement 195/1024
+p = 3 product classes 81 ordered triples 1536 mode error 83/1024 collision disagreement 83/1024
+p = 3, 4 by 2 multipliers, rank failure 107/2187
+p = 3 one-equation cells 4
+p = 5 one-equation cells 16
+p = 7 one-equation cells 64
+majority on 9 bits, two parity rows, max mean squared bias 1225/8192
+adaptive threshold path length 23 would predict 23/256 but a fair singleton resample flips parity with probability 1/2
