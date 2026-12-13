@@ -1,0 +1,13 @@
+B 4 cyclic right TV 0 max err 1/4
+B 4 box right TV 3/4 max err 0
+B 4 digits right TV 0 max err 0
+B 4 shortest nonzero syndrome length 10 syndrome 6
+B 8 cyclic right TV 0 max err 1/8
+B 8 box right TV 7/16 max err 0
+B 8 digits right TV 0 max err 0
+B 8 shortest nonzero syndrome length 18 syndrome 6
+B 32 cyclic right TV 0 max err 1/32
+B 32 box right TV 31/256 max err 0
+B 32 digits right TV 0 max err 0
+B 32 shortest nonzero syndrome length 66 syndrome 6
+two projections B 512 error 1/512 l 6 max fibre 32 allowed 32 bits 19 required 13
