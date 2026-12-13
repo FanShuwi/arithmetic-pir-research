@@ -1,0 +1,8 @@
+F4 b=3 Hasse monomial/slope pairs 4096 nonzero wrapped 324 boundary contribution 387
+F8 seven-channel subblocks, mixed coefficients 128 power evaluations 8512
+F8 explicit full views, basis edge tests 262144 left and right names 4096
+F8 additive residual ranks {"0":176,"4":200,"5":264,"6":1408,"7":2048} best linear after optional skips {"0":176,"4":200,"5":264,"6":1408,"7":2048}
+F256 leading counts by order 1,5,4 K rank 8 squared rank 8 trace rank 64
+F8 orbit-consistent bit rows 4096 non-lookups 3192 summed binary / moment ranks 24367 15312
+F8 leading-zero count 2048 physical grid matrices 8 independent stacked columns 395
+F8 diagonal rank loss, singular points 8 sum of actual ranks 32
