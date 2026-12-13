@@ -374,6 +374,10 @@ $$
 
 [CARTESIAN](CARTESIAN.md) 独立给出笛卡尔积上平方自由、总次数**至多** $h$ 的码在全部秩、任意各坐标取值数下的广义汉明重量。按字母表从大到小编号，大字母表放在二进制低位。$L$ 维空间最多覆盖多少评价向量，由整数前缀中位重至多 $h$ 的数目和加权前缀和两步精确给出。同大小且含零时，恰好 $h$ 次也有全序列，含对应射影码。恰好 $h$ 次且大小不等时直接沿用同一顺序有反例。对照 2026 年 9 月 [Carvalho、López、San-José 期刊版](https://doi.org/10.1007/s40590-026-00963-5) 的定理 3.1、3.2 和推论 4.4、4.5，未作首创性认定。
 
+## 进展 57　完整二次平移的掩码次数至少接近两倍位数
+
+[循环窗口与布尔投影](CARRIES.md)。$w$ 个匹配位，二次或更低的任意平移，$L(x,Y)+R(x,Y+\delta(x))=x^{[w]}$ 对全部掩码成立。若两个端点的 $x$ 次数均为 $o(\sqrt w)$，则**每端**的掩码次数至少为 $(2-o(1))w$。一系列 Lucas 检验在同一项的不同位置强制大进位。另在原始单项式掩码基下，每端支撑至少有 $2^{w-r_L-r_R-1}-1$ 项，指数基有对应估计。只看覆盖投影可用线性深度决策树通过一个不能提升的检验。没有把内部次数或支撑数计入通信。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -443,6 +447,7 @@ python3 -B gates.py | diff -u gates.log -
 python3 -B tags.py | diff -u tags.log -
 python3 -B cartesian.py | diff -u cartesian.log -
 python3 -B menus.py | diff -u menus.log -
+python3 -B carries.py | diff -u carries.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -556,3 +561,5 @@ python3 -B menus.py | diff -u menus.log -
 [tags.py](tags.py) 和[日志](tags.log)核验 91 组完整公式、三个公共覆盖字典和两个指数的数值。
 
 [cartesian.py](cartesian.py) 与[日志](cartesian.log)核验有权计数及六个评价矩阵的全部闭包。[menus.py](menus.py) 与[日志](menus.log)检查乘积证书、四元域还原、按实际多轮历史划分的条件分布与插值基的有限存在参数。两者仅需 Python 3.10 以上的标准库。
+
+[carries.py](carries.py) 与 [输出](carries.log) 检查循环窗口、正进位、布尔星投影和九位证书，另给出有限参数的代入值。
