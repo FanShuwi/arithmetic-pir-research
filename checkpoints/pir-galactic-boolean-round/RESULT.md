@@ -19,7 +19,17 @@ $$
  P(y,z,W+yz^\top)+Q(y,z,W)=y^{[m]}z^{[l]},
  \quad \deg_z P\le t,\quad\deg_y Q\le r
 $$
-下，$m=r+1$ 时的精确条件是 $l<(t+1)2^m$。当 $r=t=1$ 时，所有 $m+l\le9$ 的分割均可解，十位置有不可解分割。两个[有限](grid-36.txt)[证书](grid-45.txt)与任意参数的多数分割递归给出九块普通 PIR。每块 $q$ 个取值，四段位数为 $(U,U,B,B)$，$U=9(q-1)+72(q-1)^2,\ B=1+9(q-1)$。零错、完美隐私。总通信 $\Theta(N^{2/9})$ 高于起点。在这个有向查询和仿射系数回复下九个独立目标位达到极限。对不限次数的完整低次表，分组代入阻止把通信对数降到次二次。
+下，$m=r+1$ 时的精确条件是 $l<(t+1)2^m$。当 $r=t=1$ 时，所有 $m+l\le9$ 的分割均可解，十位置有不可解分割。[$3\times6$ 证书](grid-36.txt)、[$4\times5$ 证书](grid-45.txt)与任意参数的多数分割递归给出九块普通 PIR。每块 $q$ 个取值，四段位数为 $(U,U,B,B)$，$U=9(q-1)+72(q-1)^2,\ B=1+9(q-1)$。零错、完美隐私。总通信 $\Theta(N^{2/9})$ 高于起点。在这个有向查询和仿射系数回复下九个独立目标位达到极限。对不限次数的完整低次表，分组代入阻止把通信对数降到次二次。
+
+## 进展 3　近似二探针码的熵界与逐库擦除
+
+[实数几何定理及证明](AREA.md)按 Briët、Dvir、Hu、Saraf 的定义 1.2，给出 $M$ 个点、维数 $d$、密度 $\delta$、投影长度至少 $\alpha$ 时
+$$
+        \log_2(2M)\ge 2\delta\alpha^2d .
+$$
+这达到其定理 1.3 后所提的猜想量级。符号半立方体取等。用高斯信道的条件方差积分，逐方向告知匹配边，即可控制所有长度尺度。没有优先权认定。该界还允许非均匀的查询耦合。
+
+[逐库失败的有限比特构造和适用范围](NOISY.md)给出一个没有通用正确种子的布尔多数表示，和一个可识别擦除版本。后者两台均为完美隐私，$k$ 为奇数块长、$g=\lceil N/k\rceil$，四段为 $(g+k,g+k,1024k,1024k)$。最坏擦除率至多 $ke^{-3\sqrt k}$，成功必对。$k\asymp\sqrt N$ 时仍是平方根通信。瓶颈是固定目标块以后联合查询不随块内位置变化。另给出上述几何定理在两个实标量及联合高斯观测中的限制。这些都不构成一般 PIR 下界。
 
 ## 复现
 
@@ -29,9 +39,12 @@ $$
 python3 readout.py
 python3 readout.py | diff -u readout.log -
 python3 grid.py | diff -u grid.log -
-python3 grid-search.py | diff -u grid-search.log -
+python3 -B grid-search.py | diff -u grid-search.log -
+python3 -B area.py | diff -u area.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
 
 [grid.py](grid.py) 直接核验两个有限证书、一般公式的小参数和局部求值。[grid-search.py](grid-search.py) 自行重建两个证书并比较。输出分别见 [核验日志](grid.log)和[搜索日志](grid-search.log)。
+
+[area.py](area.py) 枚举几何等号、正交分解、弱正确性、分离概率和真实擦除。见[复算日志](area.log)。

@@ -1,0 +1,16 @@
+d=2 half=2 span=2 full=4 diff=2
+d=3 half=4 span=3 full=8 diff=3
+d=4 half=8 span=4 full=16 diff=4
+d=5 half=16 span=5 full=32 diff=5
+d=6 half=32 span=6 full=64 diff=6
+d=7 half=64 span=7 full=128 diff=7
+d=8 half=128 span=8 full=256 diff=8
+checked orthogonal sign decomposition for 25 ordered pairs
+two angles: K=881/128
+k=3 weak signed bias=1/2 universal good seeds per target=0
+k=5 weak signed bias=3/8 universal good seeds per target=0
+k=7 weak signed bias=5/16 universal good seeds per target=0
+k=9 weak signed bias=35/128 universal good seeds per target=0
+checked 2600 separation counts, odd k through 101
+k=5 rows=7 singleton=28 erased=[10, 13, 18, 21]
+full two-block experiments=262144 false certificates=0 erased=32768 TV=0,0

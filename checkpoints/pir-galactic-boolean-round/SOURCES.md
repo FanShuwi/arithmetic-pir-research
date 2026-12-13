@@ -23,3 +23,9 @@
 ## 检索范围
 
 Hexagon 同时检查无版本号入口、PIR、private information retrieval、locally decodable、disclosure、cs.CC 及引用。arXiv 检索相关标题、双服务器、私密同时消息、局部解码、自适应、多轮及作者文献。IACR ePrint 年表、检索页和 RSS 直接返回 HTTP 403，另用 [Open Cryptology](https://opencryptology.org/) 从 ePrint OAI-PMH 同步的元数据和可用 PDF。按最新顺序检索 PIR、private information retrieval、locally decodable、distributed point function、private simultaneous messages、matching vector、conditional disclosure、decomposable randomized、作者及组合条件，并在 2026 PDF 全文检索三个主编号、many-server PIR 等。可复核的两个入口为 [时间顺序](https://opencryptology.org/api/search?q=PIR&sort=new)和[全文](https://opencryptology.org/api/fulltext?q=year%3A2026+%22many-server+PIR%22)。镜像抓取时间不等于作者修订时间。不能保证覆盖当日未同步条目或其他未公开稿。
+
+## 实数近似与几何编码
+
+* [Briët、Dvir、Hu、Saraf，arXiv:1402.6952v1](https://arxiv.org/abs/1402.6952v1)，[ICALP 2014](https://doi.org/10.1007/978-3-662-43948-7_22)。核对了定义 1.2、定理 1.3 后的猜想、1.4、1.7 和第 2–3 节的化简与切割。[Dvir 主页稿](https://www.cs.princeton.edu/~zdvir/papers/BDHS14.pdf)与 [Saraf 主页稿](https://www.math.toronto.edu/ssaraf/approxLDCs.pdf) 的 SHA-256 均为 `45b8a23179a3189cce220e7a800238a02242d2d8e732ad2d4fac71102a399ac2`。[Briët 主页稿](https://homepages.cwi.nl/~jop/ApproxLDCs.pdf) 的相同段落也列出该猜想。
+* [Guo、Shamai、Verdú，arXiv:cs/0412108v1](https://arxiv.org/abs/cs/0412108v1)，第 II.B 节定理 2、(22) 及 (47) 的面积形式。AREA 在有限支撑情形重证了所用公式。另核对 [Arunachalam、Doriguello，2109.02600v3](https://arxiv.org/abs/2109.02600v3) 的大字母 LDC 与 [2411.14361](https://arxiv.org/abs/2411.14361) 的奇数探针约束，定义有别。
+* 在 arXiv、Hexagon、ePrint 镜像、上述作者主页、Crossref 以及可访问的引用入口继续检索 approximate LDC、approximate locally decodable codes、real、Gaussian、I-MMSE、geometric、entropy、作者组合和相邻引文。未据此确认是否已有等价证明。部分引用接口限流，搜索无结果不是首创性证据。
