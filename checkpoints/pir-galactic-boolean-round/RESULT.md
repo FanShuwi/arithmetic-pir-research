@@ -354,6 +354,14 @@ $$
 
 一般地，若每组查询频率只有正的二次幂，回复字典按每组位重向下封闭且含各单位型，则用任意非线性掩码函数、允许两侧系数不同，可以恢复的非零频率恰由置位的所有二分判定。总数至多 $(u+1)(b+1)^2$，次数三可达。即使回复字典完全不对称，随机切分形式变量仍得 $N\le b\sum_{j\le\log_2(2b)}\binom uj$。这些界针对完整群上的给定表示，并不排除一般 PIR。
 
+## 进展 54　门内任意消项的次数限制
+
+[GATES](GATES.md) 允许上面的七项三次式，以及每个门内任意特征二取反恒等式。单门总次数至多 $d$，不限制元数、树高。代入子式后仍按每个幸存单项式的完整和集收费。若对应 $N$ 个目标、总通信 $C$，则
+$$
+ a\le \sqrt{2\log_2 C}+O(\log_2(2d)+\log_2\log_2(4C)).
+$$
+故 $d=n^{o(1)}$ 仍需 $\log_2 C\ge(1/2-o(1))a^2$。证明用最高齐次部分的偏导，逐类合并相近的变量，同时保住至少一个来自指定集合的变量。按单项式里高代价子式的数目改进计数，次数只在字母数上乘一次。若把整棵树收集后当一个高次门，此界可能失效。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -419,6 +427,7 @@ python3 -B closure.py | diff -u closure.log -
 python3 -B voting.py | diff -u voting.log -
 python3 -B oddwalks.py | diff -u oddwalks.log -
 python3 -B cancellation.py | diff -u cancellation.log -
+python3 -B gates.py | diff -u gates.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -526,3 +535,5 @@ python3 -B cancellation.py | diff -u cancellation.log -
 [oddwalks.py](oddwalks.py) 检查区间构造、81,154 对小集合及长环分离。单层最短环用奇偶双覆盖精确计算，见[日志](oddwalks.log)。
 
 [cancellation.py](cancellation.py) 从头检查 557,140 个二分图、全部 720,000 次基向量解码以及 5,624 组独立消元，见[日志](cancellation.log)。
+
+[gates.py](gates.py) 与[日志](gates.log)核对取反式、指定变量的来源、三次例和三角数递推。

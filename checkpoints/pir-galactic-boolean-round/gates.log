@@ -1,0 +1,6 @@
+arity 3 identities 8 pruned marked cases 4 degree paths [((2, 1), 4)]
+arity 4 identities 128 pruned marked cases 64 degree paths [((2, 1), 32), ((3, 1), 32)]
+arity 5 identities 32768 pruned marked cases 11904 degree paths [((2, 1), 392), ((3, 1), 5560), ((4, 1), 5952)]
+cubic (3, 1) markings 8
+equal-weight marked tests 12
+triangular budget checks 7730
