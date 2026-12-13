@@ -1,0 +1,6 @@
+training labels [[4], [1], [], [7]] [[], [2, 3, 5, 6, 7], [2], [4]] posterior mean 3813/4096
+pointwise weights reassembled 8192 matches averaged optimum 3813/4096
+conditional bijection swap comparisons 1071
+unchecked adaptation scores 1, independent score 1/6
+single-name private, paired names identify 1220 two-arm labels
+binary training rows 62 of 160 new solution differs at 64 sites
