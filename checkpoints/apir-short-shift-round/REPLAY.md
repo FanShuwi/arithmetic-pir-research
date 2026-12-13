@@ -198,3 +198,5 @@ $$
 * [cosets.py](cosets.py) 对两个标量群模型和三步群的两端坐标变换做穷举，含 2,048 点的低次面检验。见[日志](cosets.log)。
 
 * [flow.py](flow.py) 分别消去所有允许边界和它们的一级投影，核对七组余维与临界换元的系数。见[日志](flow.log)。
+
+* [truncation.py](truncation.py) 检查按行截断、共 606,208 个取等实例基测试和 Hermite 矩形的六次项。见[日志](truncation.log)。

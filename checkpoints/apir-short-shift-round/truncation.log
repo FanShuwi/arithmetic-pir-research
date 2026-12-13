@@ -1,0 +1,5 @@
+F5, four rows, term/projection checks 141440
+n,r,b 3 0 1 seeds 512 basis checks 32768 U,VL,VR 9 1 4 bits e1,e3 23 33 GF8 full words 11
+n,r,b 5 1 1 seeds 48 basis checks 49152 U,VL,VR 25 6 6 bits e1,e3 62 86 GF8 full words 30
+n,r,b 8 2 2 seeds 8 basis checks 524288 U,VL,VR 64 37 37 bits e1,e3 202 350 GF8 full words 118
+7 x 2 Hermite; pullback of first decoder coordinate at t=01 support [126] degree 6
