@@ -1,7 +1,7 @@
 # 最高次单项式怎样限制可恢复频率
 
 考察**单侧标量、另一侧固定函数表**。非线性在两台的本地运算内完全自由。结论只约束下述逐种子恒等式。[二元矩阵](BINARY-MATRICES.md)给出一个精确应用。动机来自本目录的 [VOTING](VOTING.md)、[CANCELLATION](CANCELLATION.md)，以及公开分支
-[PLANES](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/PLANES.md) 的投影分解。这里不预设选基公式、齐次次数或导数回复。
+[PLANES](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/PLANES.md) 的投影分解。这里不预设选基公式、齐次次数或导数回复。关于按频率抽出最高项和矩阵补全，另见同一分支的 [SUPPORT §2](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/SUPPORT.md)。
 
 ## 1. 任意本地函数的标准形
 

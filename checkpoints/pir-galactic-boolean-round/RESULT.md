@@ -400,6 +400,12 @@ $$
 
 [二元矩阵的精确分类](BINARY-MATRICES.md)应用这个条件。两份完整字典都是二元秩至多一的矩阵时，奇特征 3 恰能恢复秩至多三的字符，所有更大奇特征恰能恢复秩至多二的字符。一个 28 阶整数恒等式兼管两种情形。正向三次和式来自所链接公开分支，限制只针对全群上的指定解码形式。
 
+## 进展 62　稀疏投影方向的精确计数
+
+[指定基族的收缩](BASE-FAMILY.md)把 Nelson–Norin 的独立平坦集计数推广到只有部分基允许换的情形。每次任选 $h+1$ 条线都能在原空间内另换一组，$m$ 维时写 $m=ah+b,\ 0\le b<h$，方向数至少为 $(h-b)(2^a-1)+b(2^{a+1}-1)$，二元域精确。给出一个含三元独立平坦集却满足三线换基的例子，说明不能直接在全部方向上用原定理。
+
+这加强公开分支 [SUPPORT](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/SUPPORT.md) 中秩一平移、秩至多 $h$ 的原端权重的方向数界。若在整个矩阵群上取任意库，每台上传完整的所选掩码，原端按完整低秩表实际回复，允许 $h$、标签域和回复特征一起变，仍有 $\log_2 C\ge\sqrt{\log_2 N}$。最后这个位数推论不可直接移给双侧稀疏表。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -474,6 +480,7 @@ python3 -B shortsums.py | diff -u shortsums.log -
 python3 -B lineentropy.py | diff -u lineentropy.log -
 python3 -B moments.py | diff -u moments.log -
 python3 -B topfrequency.py | diff -u topfrequency.log -
+python3 -B basefamily.py | diff -u basefamily.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -597,3 +604,5 @@ python3 -B topfrequency.py | diff -u topfrequency.log -
 [moments.py](moments.py) 和 [输出](moments.log) 核对带向量系数的矩、两层倒数、已知隐藏标签的一侧、偶次迹及大参数的整数代入。
 
 [topfrequency.py](topfrequency.py) 核对 28 阶整数逆式、全部 512 个小矩阵的形式展开、两掩码全址真实收发及循环区间中远隔两项的唯一分解。
+
+[basefamily.py](basefamily.py) 验证递推式，以删除不能换基的候选基作小规模穷举，并检查独立平坦集反例。

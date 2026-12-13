@@ -1,0 +1,8 @@
+recurrences checked for h<=13, h<m<=100
+m,d (3, 2) minimum 7 sets visited 16 pruning tests 2 witness extra (3, 5, 6, 7) core 28
+m,d (4, 2) minimum 15 sets visited 2048 pruning tests 32 witness extra (3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15) core 840
+m,d (4, 3) minimum 6 sets visited 19 pruning tests 1 witness extra (3, 12) core 9
+m,d (5, 3) minimum 10 sets visited 17917 pruning tests 11 witness extra (3, 5, 6, 7, 24) core 84
+m,d (5, 4) minimum 7 sets visited 34 pruning tests 1 witness extra (3, 12) core 9
+m,d (6, 4) minimum 9 sets visited 2003 pruning tests 1 witness extra (3, 12, 48) core 27
+allowed bases 17 directions 8 independent flat [1, 10, 12]
