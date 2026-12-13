@@ -1,0 +1,5 @@
+R, marked first hits, final 2R hits, jumps, actual posterior decreases: 2 31732 32688 10091 640
+R, marked first hits, final 2R hits, jumps, actual posterior decreases: 8 32710 32768 10091 640
+Event mass and dyadic bound: [((Fraction(1, 16), Fraction(1, 16)), 4), ((Fraction(3, 16), Fraction(1, 4)), 28)]
+Marked square PIR, checked target tests: 64
+Rare-term square (M,s,t,N) exponents (6, 7, 3, -21) total coefficient 41/7

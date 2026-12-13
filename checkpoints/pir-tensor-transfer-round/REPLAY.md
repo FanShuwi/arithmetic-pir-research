@@ -83,3 +83,7 @@ Run `python3 -B condition_check.py | diff -u condition.log -`. For the same sign
 ### Reading spaces
 
 Run `python3 -B dictionary_check.py` and compare [dictionary.log](dictionary.log). This enumerates the diagonal-injective sections of the eight-point example, all 512 three-dimensional diagonal sections of symmetric binary matrices with three rows, the specialized ranks of a six-row polynomial difference over three fields, a two-by-two database and a tiny shared real reading space. The two-matrix PIR example tests its algebra and privacy, not random list concentration. The inequalities on growing dimensions in [POWER](POWER.md), [DEGREERANK](DEGREERANK.md) and [DICTIONARY](DICTIONARY.md) are proved on paper.
+
+### Posterior jumps
+
+Run `python3 -B jumps_check.py` and compare [jumps.log](jumps.log). This checks posterior paths symbol by symbol on a 32-point source and four observation names. It includes decreases, an additional restriction to see strictly dyadic rounding of a non-dyadic-bin event, a four-bit database test of both second-moment halves with a corrupt decoder and marked symbols, and exact exponent arithmetic. It does not check the asymptotic information or concentration estimates by enumeration.
