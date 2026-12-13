@@ -1,0 +1,16 @@
+code (85, 102, 120) [s,c,d] (7, 3, 4) b,t,D (3, 1, 5) marker deg 4
+bounds total,row (8, 3) observed (8, 3) monomials 25985
+distinct terminal marker counts [(0, 44), (1, 156)] basis checks 9779200
+code (31,) [s,c,d] (5, 1, 5) b,t,D (4, 2, 4) marker deg 4
+bounds total,row (10, 4) observed (10, 4) monomials 5768
+distinct terminal marker counts [(0, 5), (1, 10), (2, 10)] basis checks 595456
+code (127,) [s,c,d] (7, 1, 7) b,t,D (3, 3, 3) marker deg 4
+bounds total,row (18, 4) observed (12, 3) monomials 46656
+distinct terminal marker counts [(0, 4), (1, 6), (2, 4), (3, 1)] basis checks 837376
+code (252, 207) [s,c,d] (8, 2, 4) b,t,D (2, 1, 3) marker deg 6
+bounds total,row (8, 2) observed (8, 2) monomials 2004
+distinct terminal marker counts [(0, 9), (1, 17)] basis checks 6000
+code (63,) [s,c,d] (6, 1, 6) b,t,D (3, 0, 3) marker deg 0
+bounds total,row (3, 1) observed (3, 1) monomials 8
+distinct terminal marker counts [(0, 4)] basis checks 64
+total checks 11218096

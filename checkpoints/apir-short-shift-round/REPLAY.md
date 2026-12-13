@@ -186,3 +186,5 @@ $$
 [support.py](support.py) 在七组参数直接求所有投影多重集的边际方程秩，特征三、五、七、十一另对每个非空支撑实际替换两条线并核独立性。见[门槛](ORDER.md)、[方向数下界](SUPPORT.md)及[日志](support.log)。
 
 [rays.py](rays.py) 按原文核九组基和 54 个不同平面，检查两份比特查询与实际下行的共轭打包，并枚举 59,049 个二层选择的前三阶重数。见[说明](RAYS.md)与[日志](rays.log)。
+
+* [stripes.py](stripes.py) 与 [stripes.log](stripes.log) 为五个二元码上的多列译码多项式，穷举 11,218,096 项。命令为 python3 -B stripes.py。
