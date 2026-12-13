@@ -1,0 +1,11 @@
+p q 3 2 patterns equations rank 10 10 9 nonzero total True
+p q 3 5 patterns equations rank 65 37 36 nonzero total True
+p q 5 2 patterns equations rank 40 78 40 nonzero total False
+p q 5 3 patterns equations rank 105 181 105 nonzero total False
+p q 5 7 patterns equations rank 1246 1593 1203 nonzero total True
+p q 7 3 patterns equations rank 301 711 301 nonzero total False
+p q 7 5 patterns equations rank 1673 3629 1673 nonzero total False
+p q 3 5 all supports 7 pair changes 5 2caa8ba6b9fdf3fed79b1ef0a23fcfd6e2fed203cc01d34a0471dc3b02ce5c4e
+p q 5 7 all supports 31 pair changes 49 fe784d1906cccfddd08612f44e8a07981413db961aa08d3fc3ef915a6e428fad
+p q 7 17 all supports 127 pair changes 321 437dae9b32b2f7c04bbddd1aeee900a1761d23b4be0c0c9965c74f09e41ef62b
+p q 11 19 all supports 2047 pair changes 9217 878f793d551d7c38f7b08606657651a4e1b8a92d043d93e217ec2ab93021fc8e
