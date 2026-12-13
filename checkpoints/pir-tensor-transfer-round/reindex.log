@@ -1,0 +1,6 @@
+coins False sites raw paths 3072 law of Z [('4', '1/6'), ('8', '5/6')] mean reciprocal 7/48
+coins False sites aligned paths 3072 law of Z [('1', '2/3'), ('2', '1/3')] mean reciprocal 5/6
+coins False sites split paths 3072 law of Z [('2', '2/3'), ('4', '1/3')] mean reciprocal 5/12
+coins True sites raw paths 12288 law of Z [('8', '1')] mean reciprocal 1/8
+coins True sites aligned paths 12288 law of Z [('1', '2/3'), ('2', '1/3')] mean reciprocal 5/6
+coins True sites split paths 12288 law of Z [('2', '2/3'), ('4', '1/3')] mean reciprocal 5/12
