@@ -1,0 +1,4 @@
+F4 binary splits 2048 zero overlaps 56 coefficients 16384
+split identity at overlap and disjoint contractions 13824 328
+F3 splits 324 eligible sides 432 direction tuples 5520 passed 2128
+AGL(2,2) right support sizes 24,24,24,24 and 6,6,6,6
