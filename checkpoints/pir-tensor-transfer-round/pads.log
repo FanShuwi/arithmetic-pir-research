@@ -1,0 +1,7 @@
+full second-difference rank is w-1 for primes 3 5 11 29 257
+bounded no-wrap tests 40168 integer coefficient reconstructions through d=12
+prime 3 bit positions [0] projected names 48 full depth-three words 8 elementary involutions 4608
+prime 5 bit positions [0, 1] projected names 120 full depth-three words 6 elementary involutions 27816
+prime 131 bit positions [2] projected names 48 full depth-three words 8 elementary involutions 1648
+prime 521 bit positions [3, 4] projected names 120 full depth-three words 2 elementary involutions 10112
+forked pruning cases 2000 fallback counts [40, 40, 40, 40] left TV after fallback 4/25 right TV 0 unflagged TVs 0

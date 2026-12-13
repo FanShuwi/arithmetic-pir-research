@@ -1,0 +1,5 @@
+first root size 6 seed count 576 all seed operations bijective per u, all left TVs 0
+exact counts {'nodes': 27648, 'negative': 4608, 'only_stage': 18432, 'reverse': 9216}
+spine nodes 10, subcubes 1 per spine node, direct seeds per spine node [4, 4, 4, 4, 2, 2, 2, 2, 2, 2]
+spine test {'nodes': 6912, 'negative': 1152, 'reverse': 2816, 'only_stage': 4096}
+nonseparable product, root vs first-pad changes 0 1

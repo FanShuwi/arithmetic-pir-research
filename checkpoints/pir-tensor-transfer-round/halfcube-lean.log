@@ -1,0 +1,8 @@
+HalfCube.half_sums.{u_1, u_2} {I : Type u_1} [DecidableEq I] [Fintype (I → Bool)] {G : Type u_2} [AddCommGroup G]
+  (i : I) (even : (I → Bool) → Bool) (f : (I → Bool) → G) (h : ∀ (x : I → Bool), even (flipAt i x) = !even x)
+  (fixed : ∀ (x : I → Bool), f (flipAt i x) = f x) :
+  (∑ x, if even x = true then f x else 0) = ∑ x, if even x = true then 0 else f x
+HalfCube.row_seed.{u_2} {Γ : Type u_2} [Group Γ] (a b r : Γ) : b * (b⁻¹ * a * b * r) = a * b * r
+HalfCube.col_seed.{u_2} {Γ : Type u_2} [Group Γ] (a b r : Γ) : a * (b * r) = a * b * r
+'HalfCube.half_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfCube.merge' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+Pairing.mass_square.{u_1, u_2} {G : Type u_1} {I : Type u_2} [AddCommGroup G] [Fintype G] [Fintype I] (v : I → G)
+  (A : G → I → ℕ) : (∑ x, ∑ r, A r x) ^ 2 ≤ Fintype.card G * ∑ x, ∑ y, ∑ r, A (r + v y) x * A (r + v x) y
+Pairing.diagonal.{u_2} {I : Type u_2} [Fintype I] [AddCommGroup I] (F : I → I → ℕ) :
+  ∑ x, ∑ d, F x (x + d) = ∑ x, ∑ y, F x y
+'Pairing.mass_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pairing.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

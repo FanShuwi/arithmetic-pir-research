@@ -1,0 +1,10 @@
+q 4 same mixed binary rank 9
+q 8 same mixed binary rank 49
+q 16 same mixed binary rank 225
+usable conjugates [(0, 32, 5), (1, 64, 10)] when both even [(0, 32, 4), (1, 64, 8), (11, 8, 1), (12, 16, 2)]
+degree 5 binary constants True top [5, 5, 5, 5, 5, 5, 5, 5, 5, 5] ranks [0, 10, 10]
+degree 5 binary constants False top [5, 5, 5, 5, 5, 5, 5, 5, 5, 5] ranks [0, 10, 10]
+squarefree sum alone is wrong 760 vs 7115
+degree 9 binary constants True top [9, 8, 8, 8, 9, 7, 9, 7, 7, 9] ranks [0, 10, 10]
+squarefree sum alone is wrong 3242 vs 2811
+degree 9 binary constants False top [9, 8, 8, 8, 9, 7, 9, 7, 7, 9] ranks [0, 10, 10]

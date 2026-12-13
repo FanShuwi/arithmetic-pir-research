@@ -1,0 +1,20 @@
+p d s rows accessible_by_gap 3 2 4 5 5
+p d s rows accessible_by_gap 3 2 4 6 4
+p d s rows accessible_by_gap 5 2 6 7 6
+p d s rows accessible_by_gap 5 3 7 8 8
+all target-seed-database checks 12960 local bank ranks [(0, 1), (1, 16), (2, 64)]
+symmetric gaps p=3,5,7,11,101 at d in {2,p-1}
+square-zero p d D dim rank raised 3 2 3 1 1 0
+square-zero p d D dim rank raised 3 2 4 4 3 1
+square-zero p d D dim rank raised 5 2 7 21 21 0
+square-zero p d D dim rank raised 5 2 8 56 55 1
+square-zero p d D dim rank raised 5 3 6 6 6 0
+square-zero p d D dim rank raised 5 3 7 21 20 1
+square-zero p d D dim rank raised 7 5 8 8 8 0
+square-zero p d D dim rank raised 7 5 9 36 35 1
+F9 eight distinct nonzero powers [1, 4, 6, 7, 2, 8, 3, 5]
+sign dictionary p d n k width accessible 3 2 3 1 4 4
+sign dictionary p d n k width accessible 3 2 4 2 11 16
+sign dictionary p d n k width accessible 3 2 5 2 16 31
+sign dictionary p d n k width accessible 5 2 4 2 11 11
+sign dictionary p d n k width accessible 5 2 4 3 15 16

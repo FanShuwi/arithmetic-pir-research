@@ -1,0 +1,13 @@
+linear part ranks at seeds / stacked [0, 2, 2, 2] 3
+nonlinear correction image sizes [2, 4, 4, 4]
+one-bit arbitrary decoder, edges ignoring bit 32 of 256
+edge domains with exact density identity 65536
+sampled row predictor tests 14336 max error above 3 row + 2 column 64/2187
+p k h and reachable point-mass outputs by depth 2 2 2 [1, 4, 5, 2]
+p k h and reachable point-mass outputs by depth 2 3 2 [1, 8, 15, 9, 2]
+p k h and reachable point-mass outputs by depth 3 1 2 [1, 6, 12, 9, 3]
+p k h and reachable point-mass outputs by depth 3 2 1 [1, 45, 314, 27, 3]
+p k h and reachable point-mass outputs by depth 5 1 1 [1, 70, 125, 25, 5]
+mod 6 full composed last shifts tested 46656
+distinct leaf pairs by first separation [(0, 108), (1, 36), (2, 9)]
+diagonal-only counterexample ranks 1 8; 36 rounding checks OK

@@ -1,0 +1,5 @@
+2 x 2 masks, 65536 complete arrays, all 15 subsets per array
+m, product equalities, sum equalities 1 [(16, 16)]
+m, product equalities, sum equalities 2 [(128, 96)]
+m, product equalities, sum equalities 3 [(336, 0)]
+m, product equalities, sum equalities 4 [(640, 0)]

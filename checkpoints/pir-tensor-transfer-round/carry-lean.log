@@ -1,0 +1,7 @@
+CarryTest.step_counts (a c d : Bool) :
+  step a c d = charge a c d false false + charge a c d false true + charge a c d true false + charge a c d true true
+CarryTest.pair_loss (a b c : Bool) :
+  step a c false * (step b false false + step b false true) + step a c true * (step b true false + step b true true) ≤
+    805
+CarryTest.cyclic_bound (w : List Bool) : walk w false false + walk w true true ≤ 2 * cap w
+'CarryTest.cyclic_bound' depends on axioms: [propext, Quot.sound]

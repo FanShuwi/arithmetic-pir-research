@@ -1,0 +1,16 @@
+F2 inclusion checks/min before products 4096 8
+star square necessary: ranks 3 4
+unit differences k L terms 2 2 1
+unit differences k L terms 3 2 0
+unit differences k L terms 4 2 0
+unit differences k L terms 3 4 3
+unit differences k L terms 4 4 1
+unit differences k L terms 5 4 0
+unit differences k L terms 4 8 13
+unprojected derivative products t=1..5 checked
+projected commutators n/d/dimension/transcript checks 3 8 32 192
+support-rank test all unit diagonals to d=4
+single graph and free-fiber comparison labels/entropies 2 2 2
+single graph and free-fiber comparison labels/entropies 4 4 3
+single graph and free-fiber comparison labels/entropies 8 8 4
+exact supermodular comparisons 256 and collision powers

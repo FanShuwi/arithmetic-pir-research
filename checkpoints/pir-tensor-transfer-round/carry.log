@@ -1,0 +1,5 @@
+step matrices [((25, 4), (0, 20)), ((20, 0), (25, 4))] ordered pair norms [805, 616, 805, 616]
+all cyclic residues checked, n=2..10 2035
+affine-chart equality of ranks and binary restriction 112
+AGL(3,2) permutations 10752 bad near-solution support 168 of 1344
+triangular private directions 5 distinct right strings forced 32

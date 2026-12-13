@@ -1,0 +1,21 @@
+ForestCheck.orient.{u_1, u_2} {A : Type u_1} {G : Type u_2} [AddCommGroup A] [AddCommGroup G] (f : G → A) (b delta : G)
+  (neg : Bool) :
+  let base := if neg = true then b + delta else b;
+  let step := if neg = true then -delta else delta;
+  f (base + step) - f base = if neg = true then -(f (b + delta) - f b) else f (b + delta) - f b
+ForestCheck.advance.{u_2, u_3} {G : Type u_2} {S : Type u_3} (front : S ≃ S) (cell : S → G ≃ G) : S × G ≃ S × G
+ForestCheck.meet.{u_1, u_3} {A : Type u_1} {S : Type u_3} [AddCommGroup A] (values : S → A) (first last : S)
+  (l r : ℕ → S) (t u : ℕ) (hl : l 0 = first) (hr : r 0 = last) (join : l t = r u) :
+  values last - values first =
+    ∑ i ∈ Finset.range t, (values (l (i + 1)) - values (l i)) -
+      ∑ i ∈ Finset.range u, (values (r (i + 1)) - values (r i))
+ForestCheck.second_difference.{u_1, u_2} {A : Type u_1} {G : Type u_2} [AddCommGroup A] [AddCommGroup G] (f : G → A)
+  (b d : G) :
+  let c := b + d;
+  let e := c + d;
+  f b - f c - (f c - f e) + (f e - f c) - (f c - f b) = 2 • (f b - 2 • f c + f e)
+'ForestCheck.orient' depends on axioms: [propext]
+'ForestCheck.advance' depends on axioms: [propext, Quot.sound]
+'ForestCheck.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForestCheck.second_difference' depends on axioms: [propext, Quot.sound]
+'ForestCheck.siblings' depends on axioms: [propext]

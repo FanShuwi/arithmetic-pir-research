@@ -1,0 +1,46 @@
+w=3 k=1 r=0 m=3 red=1 ordinary=0
+through degree 6 rank 1 / 1 feasible False
+naive (3, 1, 0) False
+w=3 k=1 r=1 m=3 red=1 ordinary=3
+through degree 6 rank 4 / 4 feasible True
+R [(1, 2), (1, 4), (2, 4)]
+L [(1, 2), (1, 4), (2, 4)]
+naive (3, 1, 1) True
+w=3 k=2 r=0 m=6 red=9 ordinary=0
+through degree 6 rank 9 / 9 feasible False
+naive (3, 2, 0) False
+w=3 k=2 r=1 m=6 red=9 ordinary=27
+through degree 6 rank 26 / 36 feasible True
+R [(3,)]
+L [(3,)]
+naive (3, 2, 1) True
+w=4 k=1 r=1 m=4 red=1 ordinary=4
+through degree 6 rank 5 / 5 feasible False
+naive (4, 1, 1) False
+w=4 k=1 r=2 m=4 red=1 ordinary=10
+through degree 6 rank 5 / 11 feasible True
+R [(1, 2), (1, 4), (2, 4)]
+L [(1, 2), (1, 4), (2, 4)]
+naive (4, 1, 2) True
+w=5 k=2 r=1 m=15 red=1057 ordinary=5285
+through degree 2 rank 10 / 15 feasible True
+R [(5, 10), (10, 17), (12, 17), (5, 18), (12, 18)]
+L [(5, 10), (10, 17), (12, 17), (5, 18), (12, 18)]
+physical masks times inputs 1048576 all correct
+w=6 k=2 r=1 m=21 red=33305 ordinary=199680
+degree 7 top rank 13173 / 13173
+degree 8 top rank 22665 / 22665
+degree 9 top rank 32449 / 32449
+degree 10 top rank 39297 / 39297
+degree 11 top rank 39165 / 39165
+degree 12 top rank 32503 / 32503
+degree 13 top rank 22917 / 22917
+degree 14 top rank 12837 / 12837
+degree 15 top rank 5824 / 5824
+degree 16 top rank 2358 / 2358
+degree 17 top rank 747 / 747
+degree 18 top rank 99 / 99
+degree 19 top rank 12 / 12
+degree 20 top rank 6 / 6
+degree 21 top rank 1 / 1
+through degree 6 rank 8843 / 8932 feasible False

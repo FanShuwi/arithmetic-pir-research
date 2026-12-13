@@ -1,0 +1,6 @@
+binomial coefficients with last-slot sign 1451
+p=3 t=1 Q for signs [0, 0, 0, 1]
+p=7 t=2 Q for signs [0, 1, 0, 4, 0, 3, 0, 0]
+p=3 t=1 s=7 N=8 all seed/label/physical columns 139968
+actual correction ranks [(0, 1), (1, 86), (2, 2100)]
+all eight left marginal distributions uniform

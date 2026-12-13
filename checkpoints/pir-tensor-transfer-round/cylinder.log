@@ -1,0 +1,7 @@
+all cylinder indicators 2 3 points 64 exact rank 15 crude 16
+all cylinder indicators 4 2 points 256 exact rank 175 crude 256
+all cylinder indicators 8 1 points 256 exact rank 255 crude 1024
+integer bit layers 3 signed corner tests 6144
+acyclic subsets, exact entropy checks 2748
+on-block ranks char 2 [64, 64, 63, 63] theory requires at least 48
+on-block ranks char 5 [64, 64, 64, 64] theory requires at least 48

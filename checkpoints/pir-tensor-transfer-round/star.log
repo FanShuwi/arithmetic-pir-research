@@ -1,0 +1,11 @@
+star 2 3 power 2 monomials 1 degree 3
+star 2 7 power 4 monomials 1 degree 7
+star 3 2 power 4 monomials 7 degree 3
+star 3 4 power 2 monomials 15 degree 5
+star 4 3 power 2 monomials 71 degree 7
+star 5 3 power 2 monomials 1847 degree 10
+star 6 2 power 2 monomials 7275 degree 11
+star 7 1 power 2 monomials 8675 degree 11
+GF4 tests, including repeated labels and empty lists 62496
+repeated edge power, s=2 h=3 g=1: left high coefficient 0, right 1
+one-letter s=3, all targets * full seeds * monomial basis 262144

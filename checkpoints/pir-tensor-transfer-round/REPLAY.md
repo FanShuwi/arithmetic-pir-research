@@ -1,0 +1,27 @@
+# Replay and verification boundaries
+
+From this directory run
+
+~~~bash
+bash replay.sh
+~~~
+
+No network, prior checkpoints or optional packages are required for the finite tests. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the four optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+
+~~~bash
+LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
+~~~
+
+`LAKE` names a Lake executable accessible from the Mathlib project directory. Elaborator output (including universe names and line wrapping) may vary if the version is changed. To check a theorem independently, run `lake env lean /absolute/path/to/Align.lean` from that checkout, and similarly for the other files. No library or compiled object is vendored here.
+
+## What the checks do
+
+| Arguments | Executable evidence |
+|---|---|
+| [Simultaneous alignment](BOTH.md), [private probes](DENSE.md) and [sharp image bound](ALIGN-LIMIT.md) | [banks](banks_check.py) with [output](banks.log), [all arrays of the two-by-two mask](alignment_check.py) with [output](alignment.log) |
+| [Rectangular series](RECTANGLE.md) and [mixed shift span](MIXED-PADS.md) | [rectangles](rectangle_check.py) with [output](rectangle.log), [mixed pads](mixed_pads_check.py) with [output](mixed-pads.log) |
+| [Prefix trees](FOREST.md) and [frontier](PAD-FRONTIER.md) | [forest](forest_check.py), [prefix](prefix_check.py), [pads](pad_check.py) and [cylinders](cylinder_check.py) with [forest](forest.log), [prefix](prefix.log), [pad](pads.log) and [cylinder](cylinder.log) logs |
+| [One-bit translations](BALANCED.md), [several moduli](MIXED.md), [noncommuting products](MOVES.md) | [alignment count](pairing_check.py), [half-cubes](halfcube_check.py), [units](unit_check.py) with [first](pairing.log), [second](halfcube.log) and [third](units.log) logs |
+| [Boolean designs](COVERS.md), [crossing](CROSSING.md), [minors](MINORS.md), [charts](CHARTS.md), [stars](STARS.md), [orbits](ORBIT.md) and [multiplicity](FLAT.md) | [design](design_check.py), [minors](minors_check.py), [carry](carry.py), [star](star_check.py), [orbit](orbit_check.py), [flat](flat_check.py) with [design](design.log), [minors](minors.log), [carry](carry.log), [star](star.log), [orbit](orbit.log), [flat](flat.log) logs |
+
+[Align](Align.lean) verifies the finite reindexing and sum-of-squares inequality, [HalfCube](HalfCube.lean) the cube parity cancellation and group equalities, [Carry](Carry.lean) the local carry counts and cyclic product bound, and [Forest](Forest.lean) orientation, permutations, telescoping, second differences and cancellation. See the logs for [Align](align-lean.log), [HalfCube](halfcube-lean.log), [Carry](carry-lean.log) and [Forest](forest-lean.log). These statements do not formalize the entropy arguments, the asymptotics, full recursive constructions or external theorems. The general results are mathematical proofs in the linked notes. A finite check tests indexing, coefficients or the scope of a putative argument. It does not certify an asymptotic claim.

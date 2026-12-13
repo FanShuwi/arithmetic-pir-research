@@ -1,0 +1,7 @@
+disjoint-flip integer histogram identities 7700
+overlapping directions, independent but unequal sums [0, 2] [1, 3] 0 2
+two-sign left-domain tests 16384 incorrect common-right counts 9520
+scaled F5, genuine paired parities including both signs 14336
+noncommuting row and column seeds checked 512
+failure with only two flips and reversed move order ((1, 1, 0), (1, 1, 1))
+class 2, four flips, passed 31104 transpose failures 0
