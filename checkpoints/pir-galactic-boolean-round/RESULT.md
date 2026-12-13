@@ -277,6 +277,10 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 任意指定高次逆多项式错误可并行取多数，通信乘常数，抽取障碍仍在。这是限定抽取方式的反例。直接利用构造删掉扰动就能得到短的线性 PIR。
 
+## 进展 42　正负幂掩码的可恢复空间
+
+[NECKLACE](NECKLACE.md) 在 $2^n\pm1$ 阶乘法群的整张表上用 $x,x^{-1}$ 和它们的平方共轭作方向。两侧恢复系数分别允许这些字符的 $a,b$ 次乘积，掩码计算完全自由。精确可达空间由带符号位重至多 $a+b+1$ 的字符张成。用环形相邻异位对分开两组方向，反接奇环中还需把正负号分开。完整发送两侧基坐标时最优总位数为 $N^{0.93872\ldots+o(1)}$。127 位库可用 58 位，模 255 时同样一次恢复系数只得 225 维。这个失败点限于指定的全群表达式。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -329,6 +333,7 @@ python3 -B schur.py | diff -u schur.log -
 python3 -B growth.py | diff -u growth.log -
 python3 -B flatnoise.py | diff -u flatnoise.log -
 python3 -B dust.py | diff -u dust.log -
+python3 -B necklace.py | diff -u necklace.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -412,3 +417,5 @@ python3 -B dust.py | diff -u dust.log -
 [flatnoise.py](flatnoise.py) 穷举八组对称双线性切片和六对码的非零陪集及相对重量。见[日志](flatnoise.log)。
 
 [dust.py](dust.py) 枚举三位库二次空间的对偶子空间，核验两个真协议的逐库误差并比较抽取。见[日志](dust.log)。
+
+[necklace.py](necklace.py) 对最短路、98,340 个切分和四种协议独立核验，含实际二元基转换。见[输出](necklace.log)。

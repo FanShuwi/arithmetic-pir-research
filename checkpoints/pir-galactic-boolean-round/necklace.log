@@ -1,0 +1,27 @@
+m=    7  layers=1,6                               cuts=     0  twist= 0
+m=    9  layers=1,6,2                             cuts=     2  twist= 2
+m=   15  layers=1,8,6                             cuts=     6  twist= 0
+m=   17  layers=1,8,8                             cuts=     8  twist= 0
+m=   31  layers=1,10,20                           cuts=    20  twist= 0
+m=   33  layers=1,10,20,2                         cuts=    24  twist= 4
+m=   63  layers=1,12,36,14                        cuts=    64  twist= 0
+m=   65  layers=1,12,36,16                        cuts=    68  twist= 0
+m=  127  layers=1,14,56,56                        cuts=   168  twist= 0
+m=  129  layers=1,14,56,56,2                      cuts=   174  twist= 6
+m=  255  layers=1,16,80,128,30                    cuts=   426  twist= 0
+m=  257  layers=1,16,80,128,32                    cuts=   432  twist= 0
+m=  511  layers=1,18,108,240,144                  cuts=  1020  twist= 0
+m=  513  layers=1,18,108,240,144,2                cuts=  1028  twist= 8
+m= 1023  layers=1,20,140,400,400,62               cuts=  2388  twist= 0
+m= 1025  layers=1,20,140,400,400,64               cuts=  2396  twist= 0
+m= 2047  layers=1,22,176,616,880,352              cuts=  5456  twist= 0
+m= 2049  layers=1,22,176,616,880,352,2            cuts=  5466  twist=10
+m= 4095  layers=1,24,216,896,1680,1152,126        cuts= 12286  twist= 0
+m= 4097  layers=1,24,216,896,1680,1152,128        cuts= 12296  twist= 0
+m= 8191  layers=1,26,260,1248,2912,2912,832       cuts= 27300  twist= 0
+m= 8193  layers=1,26,260,1248,2912,2912,832,2     cuts= 27312  twist=12
+total cuts 98340
+PIR 7 (6, 6, 1, 1) 14 checks 3136
+PIR 9 (6, 6, 1, 7) 20 checks 5184
+PIR 127 (14, 14, 15, 15) 58 checks 1270
+PIR 129 (14, 14, 15, 71) 114 checks 1290
