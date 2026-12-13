@@ -1,0 +1,5 @@
+adaptive N=3, erroneous (word,index,tape) 12 checked with hash seed 1572864 flags 15792
+old, flagged TV ['1/256', '0'] ['1/256', '47/2048']
+words that expose the wrong double-hit rule, by role [8, 8]
+one-way N=12, original label/slot pairs with some failing input 49152 ordinary decodes verified in parallel 201326592
+retained per word 4084 tickets 131072 envelope mass 132703/131072 TV before repair 11/2048

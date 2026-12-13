@@ -6,7 +6,7 @@ From this directory run
 bash replay.sh
 ~~~
 
-No network, prior checkpoints or optional packages are required for the finite tests. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the five optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+No network, prior checkpoints or optional packages are required for the finite tests. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the six optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
 
 ~~~bash
 LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
@@ -109,3 +109,9 @@ Run `python3 -B torus_check.py | diff -u torus.log -` with standard Python. Inte
 ### Orders on actual paths
 
 Run `python3 -B grouporders_check.py | diff -u grouporders.log -`. It checks valuation normalization including poles, the one-sided case on cyclic pairs of unequal orders and weighted prime budgets. A 1,024-bit test uses exact binomial counts, not Monte Carlo. This checks the local algebra and the square-root obstruction to counting nonzero phases. It does not certify the asymptotic curve bound by enumeration.
+
+### Exact interactive repair
+
+Run `python3 -B repair_check.py | diff -u repair.log -`. All probabilities use integer counts. In the three-bit example the old tape is eight bits, the left view contains a rare leak and the second request uses the first answer. The script exacts one extra bit on a flag. It enumerates the hash seed and ordinary tape and checks the incoming law at both servers conditional on every local guess. Its small example verifies (2) directly, without relying on the deliberately conservative asymptotic constants. It tests the wrong double-hit rule as a negative control. In the twelve-bit example, packed integers represent all $2^{12}$ possible words. The retained ticket laws on other words are translates of the tested ones. No full truth table of advice packets is needed.
+
+`Repair.lean` proves the mass of the common law, the mass of the corrective laws and the equality of the conditional incoming counts at an arbitrary fixed label, for finite nonnegative tables with a common count denominator. See `repair-lean.log`. The choice and existence of the public sampling tables, the hashing step and the reduction to these counts are paper arguments.
