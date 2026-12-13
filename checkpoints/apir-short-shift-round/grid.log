@@ -1,0 +1,20 @@
+rect 4 3 1 1 reps 9 c,d 27 51 degree 4 axes 0 3 0
+rect 5 4 1 1 reps 123 c,d 615 605 degree 5 axes 90 55 10
+rect 6 3 1 1 reps 15 c,d 135 609 degree 6 axes 9 54 9
+rect 6 6 2 2 reps 397 c,d 3573 5031 degree 5 axes 0 0 0
+rect 7 2 1 1 reps 1 c,d 7 63 degree 6 axes 0 7 0
+rect 7 5 2 2 reps 167 c,d 5815 10505 degree 7 axes 5 35 0
+rect 7 6 2 2 reps 2983 c,d 62643 98343 degree 8 axes 840 1071 0
+rect 8 4 2 2 reps 257 c,d 257 1931 degree 6 axes 0 40 0
+rect 8 5 2 2 reps 2831 c,d 14155 57175 degree 8 axes 0 1070 0
+rect 9 3 2 2 reps 1 c,d 27 765 degree 7 axes 0 27 0
+rect 9 4 2 2 reps 303 c,d 2727 27975 degree 8 axes 0 612 0
+rect 10 3 2 2 reps 463 c,d 6945 99465 degree 8 axes 0 1635 0
+strict 4 3 1 1, all masks, columns 1092 rank 1057 augmented 1058
+direct F4096, all 4 x 3 masks, affine tests on both sides, triples 524288
+n,k,e 9 1 1 each up bits 81 each down words 10 bits 182 whole words 182
+n,k,e 9 1 3 each up bits 81 each down words 10 bits 222 whole words 74
+n,k,e 12 2 1 each up bits 144 each down words 79 bits 446 whole words 446
+n,k,e 12 2 3 each up bits 144 each down words 79 bits 762 whole words 254
+n,k,e 13 2 1 each up bits 169 each down words 92 bits 522 whole words 522
+n,k,e 13 2 3 each up bits 169 each down words 92 bits 890 whole words 298
