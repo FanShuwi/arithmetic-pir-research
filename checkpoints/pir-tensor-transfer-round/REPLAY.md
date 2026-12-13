@@ -97,3 +97,7 @@ Run `python3 permutations_check.py` to check the [permutation counterexamples](p
 ### Conditional threshold tests
 
 Run `python3 -B thresholds_check.py | diff -u thresholds.log -`. The script checks equality of the two joint resampling laws on four disjoint two-bit blocks, with two adaptive affine probes and a list of signs. It also checks prime-field posterior and common multiplier examples, the maximum squared prediction bias for two parity tests on nine-bit majority and the weight-search obstruction. It does not verify the general average sensitivity theorem numerically.
+
+### Completing dominated matchings
+
+Run `python3 -B matching_check.py | diff -u matching.log -` with Python 3.10 or later. It computes both expansion ratios on 16 bins, tests the failure of four original Hall conditions, constructs perfect matchings with 32 seeds and checks every two-server view. The code checks the packet lemma and a few constants and hitting examples. The general parallel bisection and rounding of arbitrary marginals are paper arguments.

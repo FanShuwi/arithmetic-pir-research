@@ -1,0 +1,5 @@
+labels 6 minimum certified packet size 3
+labels 20 minimum certified packet size 4
+labels 252 minimum certified packet size 6
+min expansions 15/8 15/8
+original Hall failures 4 new pairs per target 32 all decoded 2048 complete views equal on 16 inputs
