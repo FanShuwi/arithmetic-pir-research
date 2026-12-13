@@ -301,7 +301,7 @@ $q$ 为列数。取整个行空间时最小 $w$ 对所有参数可达。两端�
 
 ## 进展 46　保留全部消息的条件分布转换
 
-[CHANNEL](CHANNEL.md) 加强 [WEIGHTS](../pir-tensor-transfer-round/WEIGHTS.md) 的临界指数正支配张量转换。对 $N$ 个块张量，若单个块最大值矩阵的谱范数至多一、随机符号和在 $\ell_2(\ell_1)$ 上的期望范数至少 $gN$，令 $m$ 为两侧中较少的站点数。在 $8\ln(8m/g)\le Ng^2/16$ 下，弱协议保留**全部 $N$ 个消息位**，每台只回一个字母和一个符号，均匀有符号优势 $b=\Omega(g^2/\log^3(2/g))$。每台完整视图完美私密。证明逐位按站点后验校正随机生成的数据库，用前缀重叠量控制整个复圆盘上的分数。[COLLIDE](COLLIDE.md) 消去首次接受概率中的可变分母，否则正优势可以变负。
+[CHANNEL](CHANNEL.md) 加强 [WEIGHTS](../pir-tensor-transfer-round/WEIGHTS.md) 的临界指数正支配张量转换。对 $N$ 个块张量，若单个块最大值矩阵的谱范数至多一、随机符号和在 $\ell_2(\ell_1)$ 上的期望范数至少 $gN$，令 $m$ 为两侧中较少的站点数。在 $8\ln(8m/g)\le Ng^2/16$ 下用条件分布，否则用短侧能容纳的 Hadamard 表或首位直读（[第 7 节](CHANNEL.md#7-comparison-and-removing-the-size-proviso)，亦比较并行 TRANSPORT）。弱协议保留**全部 $N$ 个消息位**，每台只回一个字母和一个符号，均匀有符号优势 $b=\Omega(g^2/\log^3(2/g))$。每台完整视图完美私密。证明逐位按站点后验校正随机生成的数据库，用前缀重叠量控制整个复圆盘上的分数。[COLLIDE](COLLIDE.md) 消去首次接受概率中的可变分母，否则正优势可以变负。
 
 接 [SIMULTANEOUS](../pir-tensor-transfer-round/SIMULTANEOUS.md) 后逐库逐索引零错、完美隐私，双向总位数 $O(n(n+\log m+\log r_A+\log r_B)/b^2)$，$r_A,r_B$ 为字母数。任意固定元数、临界指数和常数优势下的标量版还在正支配条件下给出长 $O(\max M_j)$、消息长 $\Omega(N)$ 的二元局部可解码码，回应 Briët 第 6 页的受限逆问题。未构造满足目标规模的张量，尚无同模型变阶上界。
 

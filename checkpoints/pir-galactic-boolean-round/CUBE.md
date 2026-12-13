@@ -1,6 +1,6 @@
 # 一小批布尔子立方体对任意域同时有效
 
-这是单轮 PIR 的一条**受限下界**。它改进 [DEGREERANK `2](../pir-tensor-transfer-round/DEGREERANK.md) 在回复来自短描述且次数增长时的范围。这里只需要一个大概率的短描述，不能把以下 $v$ 直接换成 Shannon 熵。先给与 PIR 无关的秩引理。
+这是单轮 PIR 的一条**受限下界**。它改进 [DEGREERANK §2](../pir-tensor-transfer-round/DEGREERANK.md) 在回复来自短描述且次数增长时的范围。这里只需要一个大概率的短描述，不能把以下 $v$ 直接换成 Shannon 熵。先给与 PIR 无关的秩引理。
 
 ## 1　给定少量可能的联合输出
 
@@ -47,7 +47,7 @@ $$
        \le \mu^2\mathbb E_\rho e^{2l|\rho|}
        \le 2\mu^2\exp(2l^2/m).                                     \tag{3}
 $$
-第一步用 [O'Donnell `9.5，第 264 页小集合扩张定理](https://arxiv.org/pdf/2105.10386v1)，即 $\langle1_E,T_\rho 1_E\rangle=\|T_{\sqrt\rho}1_E\|_2^2\le\|1_E\|_{1+\rho}^2$ 对 $0\le\rho\le1$ 成立。负相关先对 Walsh 展开逐项取绝对值。最后一步用 $\cosh z\le e^{z^2/2}$ 和 $e^{|z|}\le e^z+e^{-z}$。这些实数不等式只算概率，与多项式的系数域无关。
+第一步用 [O'Donnell §9.5，第 264 页小集合扩张定理](https://arxiv.org/pdf/2105.10386v1)，即 $\langle1_E,T_\rho 1_E\rangle=\|T_{\sqrt\rho}1_E\|_2^2\le\|1_E\|_{1+\rho}^2$ 对 $0\le\rho\le1$ 成立。负相关先对 Walsh 展开逐项取绝对值。最后一步用 $\cosh z\le e^{z^2/2}$ 和 $e^{|z|}\le e^z+e^{-z}$。这些实数不等式只算概率，与多项式的系数域无关。
 
 由 Cauchy–Schwarz，质量至少 $2^{-L}$ 的每个输出在一次限制上出现的概率至少 $p=\tfrac12\exp(-2(L\ln2)^2/m)$。独立取 $\lceil(d+2)(\ln2)/p\rceil$ 次，单个重输出的遗漏概率至多 $2^{-d-2}$。至多 $2^v$ 个指定输出中的轻者总质量至多 $2^{-d-2}$。故期望遗漏总质量至多 $\theta+2^{-d-2}+2^{-d-2}<2^{-d}$，存在所需的一批限制。每个限制贡献至多 $B(m,d)$ 维，得到 (1)。在指定的 $m$ 下限制数为 $2^{O(d)}$，而 $B(m,d)\le(em/d)^d$，给出 (2)。
 
@@ -61,7 +61,7 @@ $$
 $$
 仍有 $r\le R$。否则取 $R$ 个模常数独立的成员，联合预测在除去至多 $R\eta$ 的质量外全对，与 (1) 冲突。预测不必是多项式，也不要求在作线性组合后保持逐项误差。
 
-沿用 [DICTIONARY `2](../pir-tensor-transfer-round/DICTIONARY.md) 和 [DEGREERANK `2](../pir-tensor-transfer-round/DEGREERANK.md) 的条件。两台同时收到请求，无客户库提示，实际四段定长为 $U_A,U_B,V_A,V_B$，$v=\max(V_A,V_B)$。设保留的随机带总质量在均匀索引下为 $\delta=\Omega(1)$，各索引两边的查询边缘均分别受同一对概率分布支配。每条保留边 $e$ 上有恒等式
+沿用 [DICTIONARY §2](../pir-tensor-transfer-round/DICTIONARY.md) 和 [DEGREERANK §2](../pir-tensor-transfer-round/DEGREERANK.md) 的条件。两台同时收到请求，无客户库提示，实际四段定长为 $U_A,U_B,V_A,V_B$，$v=\max(V_A,V_B)$。设保留的随机带总质量在均匀索引下为 $\delta=\Omega(1)$，各索引两边的查询边缘均分别受同一对概率分布支配。每条保留边 $e$ 上有恒等式
 $$
                          X_i=F_e(X)+G_e(X)
 $$
@@ -83,7 +83,7 @@ $$
 
 例如两段下载都是 $O(n)$ 时，**任意 $d=o(n)$** 都迫使两段上传为 $\omega(n)$。若两段下载至多 $n^{O(1)}$，则 $d=o(n/\log n)$ 足够。条件允许每条边选不同的低次项。若实际用域加法组合两个本地读数，均匀库和索引下错误与每台固定库完整视图的 TV 都至多 $N^{-\gamma}$，且每条边至少一项在**原**坐标下次数至多 $d$，也满足上述假设。先固定服务器带及修剪查询边缘，损失至多两台 TV 之和，再丢掉均匀库错误超过 $N^{-\gamma/2}$ 的边，损失至多 $N^{-\gamma/2}$。取低次项本身及 $X_i$ 减该项，得到恒等分解，取 $\eta=N^{-\gamma/2}$。若两台的次数条件或预测条件只对部分带成立，需要另行保证留下常数质量。
 
-**另一项推论。** 对 [DICTIONARY `1](../pir-tensor-transfer-round/DICTIONARY.md) 的任意联合有界实分数，若各本地读数（把另一端回复固定成每个可能值）在本查询的坐标下都有实次数至多 $d$，原回复精确给出整个列表。取 (1) 的特征零界，不做全局秩修剪，该文的公共嵌入和量子读出直接给
+**另一项推论。** 对 [DICTIONARY §1](../pir-tensor-transfer-round/DICTIONARY.md) 的任意联合有界实分数，若各本地读数（把另一端回复固定成每个可能值）在本查询的坐标下都有实次数至多 $d$，原回复精确给出整个列表。取 (1) 的特征零界，不做全局秩修剪，该文的公共嵌入和量子读出直接给
 $$
         B(v+d+1,d)(1+\max(U_A,U_B))\gtrsim_g N .
 $$

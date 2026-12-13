@@ -87,8 +87,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 ### 任意域的短描述和次数
 
-* [Dvir、Gutfreund、Rothblum、Vadhan，On Approximating the Entropy of Polynomial Mappings](https://people.seas.harvard.edu/~salil/research/poly-entropy-ics.pdf)，核读定理 5.7、引理 5.9–5.11 与推论 5.12。作者 PDF 的 SHA-256 为 `e7769ddb3292a0b1989541a2b7f6d863d327ed2443e9cd63dff0da76386907a9`。二元仿射限制保持特征二的次数。特征零可比较整数约束的两个核，奇特征一般不能比较。[Zhong 2609.06371v1 `3 前的随机仿射立方体](https://arxiv.org/pdf/2609.06371v1) 也在二元域使用两两独立和保次，关注的是采样分布相距多远。
-* [O'Donnell，Analysis of Boolean Functions，2105.10386v1 `9.5 第 264 页](https://arxiv.org/pdf/2105.10386v1)，核读小集合扩张定理及其超收缩形式。[CUBE](CUBE.md) 先条件在两组新变量上，使每个原变量的联合分布独立，再控制代换的命中概率。这里没有假设两点独立。
+* [Dvir、Gutfreund、Rothblum、Vadhan，On Approximating the Entropy of Polynomial Mappings](https://people.seas.harvard.edu/~salil/research/poly-entropy-ics.pdf)，核读定理 5.7、引理 5.9–5.11 与推论 5.12。作者 PDF 的 SHA-256 为 `e7769ddb3292a0b1989541a2b7f6d863d327ed2443e9cd63dff0da76386907a9`。二元仿射限制保持特征二的次数。特征零可比较整数约束的两个核，奇特征一般不能比较。[Zhong 2609.06371v1 §3 前的随机仿射立方体](https://arxiv.org/pdf/2609.06371v1) 也在二元域使用两两独立和保次，关注的是采样分布相距多远。
+* [O'Donnell，Analysis of Boolean Functions，2105.10386v1 §9.5 第 264 页](https://arxiv.org/pdf/2105.10386v1)，核读小集合扩张定理及其超收缩形式。[CUBE](CUBE.md) 先条件在两组新变量上，使每个原变量的联合分布独立，再控制代换的命中概率。这里没有假设两点独立。
 * [并行提交 baa98ea 的 DEGREERANK](https://github.com/FanShuwi/arithmetic-pir-research/blob/baa98ea145482dbbc18dfc9a051742159fb32326/checkpoints/pir-tensor-transfer-round/DEGREERANK.md) 使用 Shannon 熵，这一条件下不能直接消去二次次数损失。本文用实际传输 $v$ 位的条件，并继承该文把逐个读数预测接入 PIR 的步骤。
 
 ### 按整库选说明与差分的法向量
@@ -104,4 +104,4 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 ### 低拒绝概率的奇偶测试
 
 * 核读 [Bhattacharyya、Kopparty、Schoenebeck、Sudan、Zuckerman，0910.0641v2 定理 1、引理 8–10 与 12](https://arxiv.org/pdf/0910.0641v2)。用的是随机独立方向生成的均匀仿射平坦集上的检验。引理 12 的应用处 $K>72\cdot 2^j$，$j$ 为所测次数，缝合时可取至少 $j+2$ 个独立超平面，故在另一超平面上未覆盖比例至多 $2^{1-\ell}<2^{-j}$。应用处不需要边界 $\ell=j+1$ 的更强覆盖估计。本文稀疏指示的次数 $d$ 和所测次数 $j=N-d-1$ 差得很远。
-* 对照 [Sanders 1011.0107v2 `6](https://arxiv.org/pdf/1011.0107v2) 的 Chang 界。[DUST](DUST.md) 用的是初等二元熵证明和偶数次卷积，不调用四次和集中包含大子空间的强定理。
+* 对照 [Sanders 1011.0107v2 §6](https://arxiv.org/pdf/1011.0107v2) 的 Chang 界。[DUST](DUST.md) 用的是初等二元熵证明和偶数次卷积，不调用四次和集中包含大子空间的强定理。
