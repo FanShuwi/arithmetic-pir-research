@@ -6,7 +6,7 @@ Here is a sharp counterexample to this shortcut. Both new uploads must be linear
 
 ## 1. Real interaction, real paths
 
-Take $m=q=2^k$, $N=mk$ independent database **bits** in $m$ records $X_a\in\mathbb F_q$. Query bit $j$ of record $d$. Run [VOLTAGE `1–2](VOLTAGE.md) with anchors equal to field elements instead of triples of blocks, $\beta(a)=a$, $o=0$ and $c=1$. Use any correct perfectly private simultaneous permutation protocol with slots $u\in[V]$ for the $(m-1)k$ residual bits $Y_d=X_d+d X_1$ at $d\ne1$, and use an arbitrary dummy target at $d=1$. The honest user chooses uniform $a,z,u$ and sends the following requests:
+Take $m=q=2^k$, $N=mk$ independent database **bits** in $m$ records $X_a\in\mathbb F_q$. Query bit $j$ of record $d$. Run [VOLTAGE §§1–2](VOLTAGE.md) with anchors equal to field elements instead of triples of blocks, $\beta(a)=a$, $o=0$ and $c=1$. Use any correct perfectly private simultaneous permutation protocol with slots $u\in[V]$ for the $(m-1)k$ residual bits $Y_d=X_d+d X_1$ at $d\ne1$, and use an arbitrary dummy target at $d=1$. The honest user chooses uniform $a,z,u$ and sends the following requests:
 $$
 \begin{array}{c|cc}
   &A&B\\ \hline

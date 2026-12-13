@@ -164,4 +164,13 @@ Run `python3 -B readings_check.py | diff -u readings.log -`. The first example v
 
 ### Different databases in an adaptive calculation
 
-`python3 -B script_check.py | diff -u script.log -` checks [SCRIPT `3–5](SCRIPT.md) directly. On four bits it tests 2,048 honest histories, both entire single-role views, the effect of both feedback shifts, and the two factorizations of the same crossed matrix, including all different-copy inputs. It also verifies the forced uniform laws and the nonuniform echo counterexample. The interpolation to arbitrary schedules, the tilted information bound and the bound for any number of permutations are proved on paper.
+`python3 -B script_check.py | diff -u script.log -` checks [SCRIPT §§3–5](SCRIPT.md) directly. On four bits it tests 2,048 honest histories, both entire single-role views, the effect of both feedback shifts, and the two factorizations of the same crossed matrix, including all different-copy inputs. It also verifies the forced uniform laws and the nonuniform echo counterexample. The interpolation to arbitrary schedules, the tilted information bound and the bound for any number of permutations are proved on paper.
+
+### Path selection and the effect of feedback
+
+The same `bash replay.sh` runs all of these. The estimates in the indicated notes are mathematical arguments. No large deviation bound is inferred from the logs.
+
+* [SHATTER](SHATTER.md) and [REINDEX](REINDEX.md) use [shatter](shatter_check.py) and [reindex](reindex_check.py) ([outputs](shatter.log), [aligned and split paths](reindex.log)). These compare conditional mass ratios, errors on independent and real joint inputs, and traffic with and without server coins.
+* [VOLTAGE](VOLTAGE.md) and [ROBUST](ROBUST.md) use [voltage](voltage_check.py), [trevisan](trevisan_check.py) and [robust](robust_check.py) ([outputs](voltage.log), [hybrid test](trevisan.log), [moment test](robust.log)). The checks include all 2,097,152 paths in the four-record example, and demonstrate what changes when only a limited number of the lookups are independent.
+* [STEERING](STEERING.md) and [steering](steering_check.py) ([output](steering.log)) treat the exact probability ratio for the pair of requests, conditional private tapes, and the effect of fixing the public seed.
+* [REALIZE](REALIZE.md) and [realize](realize_check.py) ([output](realize.log)) test the two field equations on all four-element field lookups, including many-to-one nominations. [EVERY](EVERY.md) and [every](every_check.py) ([output](every.log)) check weighted path reversal, self-bounding after imposing a cap and clipping the masses of sampled aliases. The two lower bounds concern local nomination, with unrestricted new simultaneous query distributions. They allow an inexpensive simultaneous solution that avoids nomination.

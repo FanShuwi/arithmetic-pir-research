@@ -120,7 +120,7 @@ The expectation over $x$ is uniform. This is the step that would fail for sites 
 
 ## 5. Returning one letter
 
-We include the use of the rounding argument of [WEIGHTS `2,3,5,6](WEIGHTS.md) to make the change of variables explicit. Use
+We include the use of the rounding argument of [WEIGHTS §§2,3,5,6](WEIGHTS.md) to make the change of variables explicit. Use
 $$
  L=(64k/g_0)^P,\qquad \gamma=g_0/(1024k L^2),\qquad h=g_0\gamma^k/(8L).
 $$
