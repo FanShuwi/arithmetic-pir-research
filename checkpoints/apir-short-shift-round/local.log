@@ -1,0 +1,17 @@
+three bases versus criterion on individual words 20480
+u,b,least feasible L
+5 0 3
+7 1 5
+8 1 5
+9 2 7
+6 3 6
+8 4 8
+30 15 30
+43 21 43
+100 49 99
+32 31 32
+u=2b: no local improvement checked for b=1..160
+one-coordinate CRT checks 512
+top degree cancellation, c=1 q=2 actual and cap 4 6
+two-center overlap checks 209
+diagonal partitions with Mersenne parameters 64
