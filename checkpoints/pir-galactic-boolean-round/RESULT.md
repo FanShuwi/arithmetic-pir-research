@@ -368,6 +368,12 @@ $$
 
 在 [WORDS](WORDS.md) 的前缀更新里，若局部回复的每个单项式至多用一个以同一字母开头的词，发整套 $r$ 次余项系数，最优四段总量为 $N^{0.5521773158\ldots+o(1)}$。只按整支撑的圈切分、逐支撑自由选序时最优指数为 $0.6800993655\ldots$。不限同一起点用量时，仍给出次数与字典长度的必要不等式。两类实现都零错、完美隐私，总量仍高于普通 PIR 已有上界。
 
+## 进展 56　两组私下选址的原始点值，及笛卡尔积码的整个重量序列
+
+[MENUS](MENUS.md) 允许两组读数共用随机性，多轮交错，自适应改点，按库改变失败集。限制仅在每台对库的依赖可由同一插值多项式的点值生成。若一端的候选表有消失函数 $f$，另一端有 $g$，乘积在库空间中且在目标非零，固定两台**实际**观察历史后仍可任意改变目标。该检验不必指定曲线。对 $\mathbb F_4$ 上 $m$ 变量、次数至多 $2h+1$ 的多仿射表，$h\ge1,\ h\log(2h)=o(\log m)$，存在公开插值基，让 $N=2\sum_{j\le2h+1}\binom mj$ 个独立比特均可查询。在扣除两端泄漏后有常数优势时，每侧都至多 $2W$ 个候选点就要求各侧至少 $(1-o(1))W$ 个，其中 $W=\sum_{j\le h}\binom mj$。达到主项的方案四段为 $(2m,2m,2W,2W)$，零错、完美隐私。限制的是原始点值数，允许其摘要大幅压缩，未得到普通 PIR 的下载下界或变阶上界。
+
+[CARTESIAN](CARTESIAN.md) 独立给出笛卡尔积上平方自由、总次数**至多** $h$ 的码在全部秩、任意各坐标取值数下的广义汉明重量。按字母表从大到小编号，大字母表放在二进制低位。$L$ 维空间最多覆盖多少评价向量，由整数前缀中位重至多 $h$ 的数目和加权前缀和两步精确给出。同大小且含零时，恰好 $h$ 次也有全序列，含对应射影码。恰好 $h$ 次且大小不等时直接沿用同一顺序有反例。对照 2026 年 9 月 [Carvalho、López、San-José 期刊版](https://doi.org/10.1007/s40590-026-00963-5) 的定理 3.1、3.2 和推论 4.4、4.5，未作首创性认定。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -435,6 +441,8 @@ python3 -B oddwalks.py | diff -u oddwalks.log -
 python3 -B cancellation.py | diff -u cancellation.log -
 python3 -B gates.py | diff -u gates.log -
 python3 -B tags.py | diff -u tags.log -
+python3 -B cartesian.py | diff -u cartesian.log -
+python3 -B menus.py | diff -u menus.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -546,3 +554,5 @@ python3 -B tags.py | diff -u tags.log -
 [gates.py](gates.py) 与[日志](gates.log)核对取反式、指定变量的来源、三次例和三角数递推。
 
 [tags.py](tags.py) 和[日志](tags.log)核验 91 组完整公式、三个公共覆盖字典和两个指数的数值。
+
+[cartesian.py](cartesian.py) 与[日志](cartesian.log)核验有权计数及六个评价矩阵的全部闭包。[menus.py](menus.py) 与[日志](menus.log)检查乘积证书、四元域还原、按实际多轮历史划分的条件分布与插值基的有限存在参数。两者仅需 Python 3.10 以上的标准库。

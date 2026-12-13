@@ -1,0 +1,8 @@
+product test (2, 4, 2, 2, 1, 2) events 230400 in joint span 54000 indirect 0
+product test (3, 2, 2, 1, 1, 2) events 11664 in joint span 8190 indirect 3582
+GF4 (m,h) (3, 1) jet weights [2, 3, 3, 2] pairs 4096 unit polys 32768 four lengths (6, 6, 8, 8)
+GF4 (m,h) (6, 2) jet weights [3, 1, 3, 2, 1, 2] pairs 300 unit polys 18900 four lengths (12, 12, 44, 44)
+adaptive replay at fixed tapes, determined 3584 balanced 4608
+existence check (65536, 1) small cap 32768 other cap 131074 each projection < 67109888 of 46912496173057
+existence check (33554432, 2) small cap 281474985099264 other cap 1125899940397058 each projection < 1152921538966587392 of 354460746057210427208975182309883905
+existence check (34359738368, 3) small cap 3380401600608611737338858438656 other cap 13521606402434446949355433754626 each projection < 20769187511510563257776590654082053 of 11218076597196673561415152743283056776539189599280902570121943075258369
