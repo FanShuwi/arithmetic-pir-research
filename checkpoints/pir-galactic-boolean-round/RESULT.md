@@ -378,6 +378,12 @@ $$
 
 [循环窗口与布尔投影](CARRIES.md)。$w$ 个匹配位，二次或更低的任意平移，$L(x,Y)+R(x,Y+\delta(x))=x^{[w]}$ 对全部掩码成立。若两个端点的 $x$ 次数均为 $o(\sqrt w)$，则**每端**的掩码次数至少为 $(2-o(1))w$。一系列 Lucas 检验在同一项的不同位置强制大进位。另在原始单项式掩码基下，每端支撑至少有 $2^{w-r_L-r_R-1}-1$ 项，指数基有对应估计。只看覆盖投影可用线性深度决策树通过一个不能提升的检验。没有把内部次数或支撑数计入通信。
 
+## 进展 58　不要求公共系数表的短和关系界
+
+[逐名单的熵证明](SHORT-SUMS.md)和[上传、缺项与前两项](MISSING.md)。任意有限交换群，单轮查询 $Y+v_i,Y$，回复 1 位和 $b$ 位，编码与译码都可非线性。任意两份长 $m$ 的标签名单，只要位移总和相同，取这两份名单对应的二元标签奇偶向量之差。全部差向量的张成维数至多 $(2m d_m)^m/2$，其中 $d_m=1+2b+o(1)$ 当 $m=O(\log N)$ 且平均错误、两边 TV 均至多 $N^{-2}$。允许各库有不同失败点。
+
+不要求位移稀疏，若 $\log(2+b)=o(n)$，两边**各自上传**至少 $(1-o(1))n^2/\log_2(8n(b+1))$ 位。若位移有 $K$ 个向量 ANF 非零项，则 $\max(\log_2(K+1),\log_2(b+1))\ge a^2-3a\log_2 a-O(a)$。把[原有单比特结果](../private-distributed-evaluation-round/RESULT.md)的主系数从 $1/4$ 提到 $1$ 用了更小的错误与 TV。仅在 $K$ 真正由实际位数控制时得到相应通信限制。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -448,6 +454,7 @@ python3 -B tags.py | diff -u tags.log -
 python3 -B cartesian.py | diff -u cartesian.log -
 python3 -B menus.py | diff -u menus.log -
 python3 -B carries.py | diff -u carries.log -
+python3 -B shortsums.py | diff -u shortsums.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -563,3 +570,5 @@ python3 -B carries.py | diff -u carries.log -
 [cartesian.py](cartesian.py) 与[日志](cartesian.log)核验有权计数及六个评价矩阵的全部闭包。[menus.py](menus.py) 与[日志](menus.log)检查乘积证书、四元域还原、按实际多轮历史划分的条件分布与插值基的有限存在参数。两者仅需 Python 3.10 以上的标准库。
 
 [carries.py](carries.py) 与 [输出](carries.log) 检查循环窗口、正进位、布尔星投影和九位证书，另给出有限参数的代入值。
+
+[shortsums.py](shortsums.py) 与 [输出](shortsums.log) 核对非线性逐库变化的完整熵计算、任意相关名单的抽样、两种群上的短和秩、缺项计数和大参数界。

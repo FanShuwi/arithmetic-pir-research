@@ -1,0 +1,17 @@
+nonlinear exact max width 4 TV 0.03125 mean error 0.0 mean residual entropy 3.53094453
+j t 2 1 diag rows residual switched bound [3.515625, 2.875, 2.257812, 2.21875, 3.109375]
+j t 3 2 diag rows residual switched bound [3.5, 3.275391, 1.9375, 1.947266, 2.901693]
+nonlinear changing errors max width 4 TV 0.03125 mean error 0.003837585 mean residual entropy 3.71181871
+j t 2 1 diag rows residual switched bound [3.543565, 2.941901, 2.306336, 2.269855, 3.134927]
+j t 3 2 diag rows residual switched bound [3.528853, 3.31677, 1.957933, 1.967053, 2.913565]
+q h xor 1 D, most zeros, missing, alpha 8 1 0 0
+q h xor 2 D, most zeros, missing, alpha 26 7 9 2
+q h xor 3 D, most zeros, missing, alpha 26 3 7 1
+q h 23 1 D, most zeros, missing, alpha 12 3 0 0
+q h 23 2 D, most zeros, missing, alpha 31 7 9 2
+q h 23 3 D, most zeros, missing, alpha 31 3 7 1
+a h 32 18 lambda/n at most 0.03183 log K at least 523
+a h 64 48 lambda/n at most 0.031624 log K at least 2869
+a h 128 110 lambda/n at most 0.031462 log K at least 13488
+a h 256 236 lambda/n at most 0.031363 log K at least 58890
+a h 512 490 lambda/n at most 0.031309 log K at least 247202
