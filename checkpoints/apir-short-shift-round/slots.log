@@ -1,0 +1,18 @@
+rank columns terms 5 5 3
+D k m terms degree digest 2 1 3 9 7 c593280b588a8bd0bd5efd91c8b1dbcebcb386e1b5f72d1c1ac664eb88ff24a1
+rank columns terms 48 85 31
+D k m terms degree digest 2 2 5 79 31 69287c07def204059b935ee40a3e9162455a4e5eb5f993fafa780613bea8ec8d
+rank columns terms 375 1037 209
+D k m terms degree digest 2 3 7 633 127 b9ebdae6fb02ab990c57ceb7c1f84e28164500a22f5b3d7aa2331f6a09e1a701
+rank columns terms 2846 11101 1621
+D k m terms degree digest 2 4 9 6557 511 9007febc2e67978a040b285dd36853800462d66e6fe72126473c339fd7d40007
+D k m terms degree digest 3 1 4 15 15 72375245dbb19f15c6fb7defc2b8d818788349bbbb0c2f2d99e49d79b5c0205d
+D k m terms degree digest 3 2 6 153 63 17b35324e4ed617ff28b62d0b2a21690e7f8d9a128ea3be691fd2491d67d0e97
+D k m terms degree digest 4 2 7 255 127 da74f020b9623785415b2ac6641a1cbe5515f61c45e8f8c4926e73499ad0f19d
+D k m terms degree digest 4 3 9 2517 511 fc895c33b235f67ccac5624a1bf11bfb6aad4a9172fa46e9c71fe0c85f64154d
+D k m terms degree digest 5 1 6 23 63 50ffedfc297cea77c041305b87045bc1dc40177887d24e8e439f8405b5543d33
+rank columns terms 4647 9427 1535
+D k m terms degree digest 3 3 7 1535 127 95aa45cd9691be2c89037fad5ee83bee592360c386106ce7f736cc5d69decfb8
+PIR lanes, basis tests 256 4096 up 64 64 down 37 9
+word width, raw bits, padded words 1 174 174
+word width, raw bits, padded words 3 266 90
