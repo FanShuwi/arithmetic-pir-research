@@ -388,6 +388,12 @@ $$
 
 [线上的条件熵](LINES-ENTROPY.md)给出任意多维数组的一份共同摘要。若每个方向每条线各有 $b$ 位信息，取至多 $t^{r-1}$ 份同方向信息，就能把格子的平均剩余条件熵压到各轴原剩余熵**之和**再加 $(r-1)b/t$。[实际名字](NAMES.md)据此同时控制两台服务器重名。客户端有任意大的隐状态，$N$ 个保持分布的交换变换 $T_i$，只发任意有损像 $\alpha(T_iY),\beta(Y)$。一边回一位，另一边回 $b=N^{o(1)}$ 位，允许非线性、随库变化的失败集和任意译码。平均错率 $o(1/n)$ 时两个实发名字各自熵至少 $(1-o(1))n^2/\log_2(n(b+1))$。无需在实发请求上存在可见群作用。文末给出两名均无非零周期、也不保留隐藏串中任何一位非零线性函数的零错例子。它仍花 $O(\sqrt N)$。没有对一般耦合或两个长回复作同样推断。
 
+## 进展 60　重新采样与标签随边改变时，多层乘积的实际上传成本
+
+[低次矩沿路径恢复](MOMENTS.md)允许端点差是带任意非零向量系数的一批标签单项式。标签无需固定为目标。线性投影之后按位读出矩，累加各列的秩。有效标签有 $n-O((\log n)^3)$ 位不确定性时，对次数 $k=O(\log n)$ 可收取 $(1-o(1))\sum_{j=0}^k\binom nj$ 的熵，主项可达。
+
+[本地乘积表](MULTIPLIERS.md)把这个条件从单轮私密求值的净优势中推出，包含只有一端知道辅助标签的情况。若确实保留了整组差分，即使任意重新耦合、改用极大公开表和每名少量候选，$k=\Theta(a)$ 时两端上传**各自**的对数仍至少 $k\log_2(n/k)-o(1)$。允许每层更换单射。完整保留同一标签的 $b$ 层倒数配对会留下 $k=2b$ 次单项式。这排除了一种压缩路径。若只需取回最终解码值或乘积路径不完整，不能据此下结论。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -460,6 +466,7 @@ python3 -B menus.py | diff -u menus.log -
 python3 -B carries.py | diff -u carries.log -
 python3 -B shortsums.py | diff -u shortsums.log -
 python3 -B lineentropy.py | diff -u lineentropy.log -
+python3 -B moments.py | diff -u moments.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -579,3 +586,5 @@ python3 -B lineentropy.py | diff -u lineentropy.log -
 [shortsums.py](shortsums.py) 与 [输出](shortsums.log) 核对非线性逐库变化的完整熵计算、任意相关名单的抽样、两种群上的短和秩、缺项计数和大参数界。
 
 [lineentropy.py](lineentropy.py) 和 [输出](lineentropy.log) 逐一检查三个数组的抽样前缀、互信息和非周期协议的 501,760 组目标与种子。
+
+[moments.py](moments.py) 和 [输出](moments.log) 核对带向量系数的矩、两层倒数、已知隐藏标签的一侧、偶次迹及大参数的整数代入。
