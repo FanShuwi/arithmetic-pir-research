@@ -95,3 +95,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 * [Hanneke–Yang 1410.0996v1，定义 2](https://arxiv.org/pdf/1410.0996v1) 给出星数。这里需要带方向的正见证替换为负标签，还要保持其余位置的**见证**。核读 [Hongmin Li，2608.21793v1，定理 3.1、引理 4.1](https://arxiv.org/pdf/2608.21793v1)，其抽取固定整个检验表，这里只固定除当前坐标外的一个随机子表，不以剩余条件熵仍然线性大为前提。另对照 [Goldberg–Gur–Saraogi 2611.04678v2](https://arxiv.org/pdf/2611.04678v2) 处理的放宽型局部译码半径，不在 PIR 中假设码字受到破坏。
 * [Beierle、Leander、Perrin 2108.13280v3，定义 2](https://arxiv.org/pdf/2108.13280v3) 的二次 APN 映射有唯一差分法向量。[Carlet、Thornburgh 2608.23888v2，第 3 节命题 3.1](https://arxiv.org/pdf/2608.23888v2) 说明强平台函数与差分在仿射像上平衡的等价。这里只取“是否存在某个非零法向量”作测试，不假设这两类特别性质。另查十二月 [2612.15617v1](https://arxiv.org/abs/2612.15617v1) 的二元变量 APN 族，参数放宽没有提供任意位型的打散。
+
+### 随机乘积和相对广义汉明重量
+
+* 核读 [Geil–Martin 1407.6185v4，定义 2.2](https://arxiv.org/pdf/1407.6185v4) 和 [San-José 2503.17764v2，定义 2.7](https://arxiv.org/pdf/2503.17764v2)。[GHWs 仓库 3af90be](https://github.com/RodrigoSanJose/GHWs/tree/3af90be10ed712592f9a75cdb731e29741783266) 的 [1.3.0 核心实现](https://github.com/RodrigoSanJose/GHWs/blob/da8a49f98f1d106ed8495011430f68f61b846c98/GHWs/core.py#L1437) 使用信息集、上下界和子空间搜索，核对了 [40e6dd1](https://github.com/RodrigoSanJose/GHWs/commit/40e6dd1583632d8d8a83b4ccfa134d16a88954a9) 后的相对重量入口。未运行 Sage 包，本文直接逐商基和提升枚举。对照 [Alfarano 等 2606.16669v1 定义 2.1–2.3](https://arxiv.org/pdf/2606.16669v1)，广义覆盖半径的最坏陪集不局限于给定商子空间。
+* [Chen–Ye 2409.04034v4 命题 4.4](https://arxiv.org/pdf/2409.04034v4) 比较固定阶的解析秩与几何秩。[THIN](THIN.md) 利用二元布尔环的对角结构直接计每一层切片的秩，所需阶数可以增长。

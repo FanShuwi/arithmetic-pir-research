@@ -1,0 +1,18 @@
+slice 2 1 tested 2 all tails equal 1
+slice 2 2 tested 4 all tails equal 3
+slice 3 1 tested 8 all tails equal 1
+slice 3 2 tested 64 all tails equal 3
+slice 3 3 tested 512 all tails equal 28
+slice 4 1 tested 64 all tails equal 1
+slice 4 2 tested 4096 all tails equal 3
+slice 4 3 tested 262144 all tails equal 28
+code 2 2 length 16 dims 3 1 weights [4, 7] lifts [6, 12]
+code 2 3 length 64 dims 3 1 weights [8, 15] lifts [6, 12]
+code 3 2 length 64 dims 6 3 weights [16, 28, 37] lifts [56, 1344, 14336]
+code 3 3 length 512 dims 7 4 weights [64, 120, 169] lifts [112, 5376, 114688]
+code 3 4 length 4096 dims 7 4 weights [256, 496, 721] lifts [112, 5376, 114688]
+code 3 6 length 262144 dims 7 4 weights [4096, 8128, 12097] lifts [112, 5376, 114688]
+transition 2 4 our 0.683593750 universal 0.825396825
+transition 4 16 our 0.643925870 universal 0.680936066
+transition 6 64 our 0.635013476 universal 0.644255543
+transition 10 1024 our 0.632300261 universal 0.632877506

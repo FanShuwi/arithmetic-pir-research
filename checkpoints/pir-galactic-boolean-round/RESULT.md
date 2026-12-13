@@ -265,6 +265,12 @@ $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值�
 
 证明先在最小扩张的子空间 $V$ 上取最大秩的乘法映射。若 $\dim AV/\dim V=\rho$，只需 $O(\rho\log(2\dim V))$ 个乘子就能在 $V$ 上同时生成所有次幂乘积。小支撑删点处理不同的表。齐次多项式例子证明一次选取的乘子数中对数不能去掉。这些是辅助构件的维数结论。
 
+## 进展 40　逐库稀疏与同时线性恢复的精确差距
+
+[THIN](THIN.md) 给出任意布尔函数空间 $V$ 上的乘积集中界。$d$ 个均匀独立因子的乘积经线性映射 $\Phi$ 后，每个点的概率至多 $(1-2^{-d})^r$，$r$ 是 $\Phi$ 在 $V$ 上的秩。界可取等。核心是对角映射秩 $s$ 的对称双线性型，随机输入切片的秩随机占优于 $\mathrm{Bin}(s,1/2)$。证明用全部子式的最高次系数对外幂的作用。
+
+对应码对每个非零消息有唯一的重量比例 $p=2^{-d}$ 的代表。任意指定 $t$ 维子空间线性提升的最小公共支撑比例恰为 $1-(1-p)^t$。对所有具有该逐消息上界的码对，最优零比例相对这个例子最多再损失 $O(p)$。所以不能只靠小平均重量省掉多张库同时抽取的损失。任意码对没有两端局部性和逐目标隐私的保证。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -315,6 +321,7 @@ python3 -B margins.py | diff -u margins.log -
 python3 -B schedule.py | diff -u schedule.log -
 python3 -B schur.py | diff -u schur.log -
 python3 -B growth.py | diff -u growth.log -
+python3 -B flatnoise.py | diff -u flatnoise.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -394,3 +401,5 @@ python3 -B growth.py | diff -u growth.log -
 [schur.py](schur.py) 和 [schur.log](schur.log) 遍历六点内的含常数二元空间，检查混合乘积下界与取等。另计 404 组前缀测试和 128 棵按行选后续表的树。
 
 [growth.py](growth.py) 和 [growth.log](growth.log) 核对四组最小扩张、不同有限域的最大秩步骤、七元域的 5,040 次置换与齐次化例子的全部超平面。
+
+[flatnoise.py](flatnoise.py) 穷举八组对称双线性切片和六对码的非零陪集及相对重量。见[日志](flatnoise.log)。
