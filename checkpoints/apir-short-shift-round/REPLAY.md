@@ -174,3 +174,5 @@ $$
 [four.py](four.py) 对 $p\le h,\ p\le3,\ h\le2p,\ ph\le12$ 将第一个矩阵按秩正规化，再对每个第二矩阵按全部候选中心求秩球交。另检验 [FOUR §5](FOUR.md) 的五种局部块、10,201 种参数的配置与次数、四元域 Hasse 插值和十二张完整真值表。见[日志](four.log)。
 
 [sparse.py](sparse.py) 调用 [find_matrices.py](find_matrices.py) 的可禁用格子参数，先核最小有向表，再编译成只读本端查询的实际指令。四位地址查遍全部种子，五至八位逐目标抽一份种子并核所有单位库。见[日志](sparse.log)和[证明](SPARSE.md)。
+
+[pencil.py](pencil.py) 直接解向量插值方程并抽查秩公式，对全部 4,096 组零点为零的四元域 $2\times2$ 矩阵族与全部 4,096 组八元域线性 $2\times2$ 矩阵族检验转置和二元中心的交维数和。五例另逐项检查完整 Hasse 插值、局部求值与次数。见[日志](pencil.log)和[证明](PENCIL.md)。
