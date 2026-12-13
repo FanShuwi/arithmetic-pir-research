@@ -1,0 +1,11 @@
+Fourier width 3 rows 3 prime 3 terms 196 max missing 1
+Fourier width 3 rows 4 prime 5 terms 2964 max missing 2
+Fourier width 4 rows 3 prime 7 terms 1047 max missing 1
+Fourier width 2 rows 6 prime 3 terms 2290 max missing 2
+tree width 8 rows 4 prime 5 terms 351 max missing 3
+tree width 5 rows 2 prime 5 terms 9 max missing 1
+tree width 4 rows 6 prime 5 terms 1 max missing 4
+SUCCESS 4 3 5 4 seen 599 orbits 52 rows 65 rank 52 used 39 438
+SUCCESS 5 3 5 5 seen 4269 orbits 307 rows 279 rank 231 used 146 1924
+joint difference checks 160
+PASS

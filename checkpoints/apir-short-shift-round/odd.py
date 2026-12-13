@@ -116,50 +116,51 @@ def mix(n,p,d):
     return pol
 
 # F25 has basis 1,i with i^2=2 over F5. Only base-field scalars are needed.
-n=5
-p=5
-d=[v for v in range(1<<n) if v.bit_count()<=3]
-N=1<<n
-pol=mix(n,p,d)
-db=[((x*x+3*x+(x>>1)+3)%p,((x^13)**3+2*x+1)%p) for x in range(N)]
-def server(y,original):
-    acc=[0,0]
-    grad={j:[0,0] for j in d}
-    for s,P in pol.items():
-        ft=[pow(N,-1,p)*sum(db[x][k]*chi(s,x) for x in range(N))%p for k in (0,1)]
-        for T,c in P.items():
-            v=[y[t] for t in T]
-            b=c*prod(v)
+if __name__=='__main__':
+    n=5
+    p=5
+    d=[v for v in range(1<<n) if v.bit_count()<=3]
+    N=1<<n
+    pol=mix(n,p,d)
+    db=[((x*x+3*x+(x>>1)+3)%p,((x^13)**3+2*x+1)%p) for x in range(N)]
+    def server(y,original):
+        acc=[0,0]
+        grad={j:[0,0] for j in d}
+        for s,P in pol.items():
+            ft=[pow(N,-1,p)*sum(db[x][k]*chi(s,x) for x in range(N))%p for k in (0,1)]
+            for T,c in P.items():
+                v=[y[t] for t in T]
+                b=c*prod(v)
+                for k in (0,1):
+                    acc[k]+=ft[k]*b
+                if original:
+                    for i,j in enumerate(T):
+                        z=c*prod(v[:i]+v[i+1:])
+                        for k in (0,1):
+                            grad[j][k]+=ft[k]*z
+        if original:
             for k in (0,1):
-                acc[k]+=ft[k]*b
-            if original:
-                for i,j in enumerate(T):
-                    z=c*prod(v[:i]+v[i+1:])
-                    for k in (0,1):
-                        grad[j][k]+=ft[k]*z
-    if original:
-        for k in (0,1):
-            grad[0][k]+=acc[k]
-        return {j:tuple(u%p for u in g) for j,g in grad.items()}
-    return tuple(u%p for u in acc)
-
-for seed in range(3):
-    y={t:(t*t+seed**2+(t>>(seed+1))+3*t*seed)%p for t in d}
-    R=server(y,True)
-    for x in range(N):
-        Y={t:(y[t]+chi(t,x))%p for t in d}
-        assert all((Y[t]-chi(t,x))%p==y[t] for t in d)
-        L=server(Y,False)
-        dot=tuple(sum(chi(t,x)*R[t][k] for t in d)%p for k in (0,1))
-        val=tuple((L[k]-dot[k])%p for k in (0,1))
-        assert val==db[x]
-        if x==23 and seed==2:
-            print('N',N,'x',x,'shifted scalar',L,'original dot',dot,'decoded',val)
-def width(z):
-    return (p**z-1).bit_length()
-m=len(d)
-lens=[width(z) for z in (m,m,2,2*m)]
-words=2*((m+1)//2)+1+m
-print('F5 up/site',m,'F25 down',1,m,'raw bit lengths',lens,'sum',sum(lens),
-      'padded words',words,'width',width(2),'bits',words*width(2))
-print('PASS formal identity for every mask and every address, 96 physical decodings')
+                grad[0][k]+=acc[k]
+            return {j:tuple(u%p for u in g) for j,g in grad.items()}
+        return tuple(u%p for u in acc)
+    
+    for seed in range(3):
+        y={t:(t*t+seed**2+(t>>(seed+1))+3*t*seed)%p for t in d}
+        R=server(y,True)
+        for x in range(N):
+            Y={t:(y[t]+chi(t,x))%p for t in d}
+            assert all((Y[t]-chi(t,x))%p==y[t] for t in d)
+            L=server(Y,False)
+            dot=tuple(sum(chi(t,x)*R[t][k] for t in d)%p for k in (0,1))
+            val=tuple((L[k]-dot[k])%p for k in (0,1))
+            assert val==db[x]
+            if x==23 and seed==2:
+                print('N',N,'x',x,'shifted scalar',L,'original dot',dot,'decoded',val)
+    def width(z):
+        return (p**z-1).bit_length()
+    m=len(d)
+    lens=[width(z) for z in (m,m,2,2*m)]
+    words=2*((m+1)//2)+1+m
+    print('F5 up/site',m,'F25 down',1,m,'raw bit lengths',lens,'sum',sum(lens),
+          'padded words',words,'width',width(2),'bits',words*width(2))
+    print('PASS formal identity for every mask and every address, 96 physical decodings')

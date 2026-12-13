@@ -23,5 +23,5 @@ if __name__ == '__main__':
                  'find_groups', 'groups', 'walks', 'triples', 'couplings',
                  'find_matrices', 'matrices', 'coded_pairs', 'packed', 'half',
                  'cuts', 'adaptive', 'extra', 'mellin', 'inverse', 'five', 'frames',
-                 'curves', 'hankel', 'lists', 'pivots', 'odd'):
+                 'curves', 'hankel', 'lists', 'pivots', 'odd', 'rows'):
         replay(name)
