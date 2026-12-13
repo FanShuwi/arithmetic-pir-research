@@ -69,6 +69,12 @@ $$
 $$
 于是常数个相位仍需幂级上传，内部精度任意。形式 Laurent 级数和固定图上的实数极限也受同一限制。未排除多项式于 $\log N$ 的总通信。
 
+## 进展 9　把有向乘积表压成一个域字
+
+[单点定理](SLOPE.md)。一侧看到 $(u,\beta+s(u)\gamma)$，另一侧看到 $(\gamma,\beta)$，$u$ 有 $n$ 位，$\beta,\gamma$ 在 $2^m$ 元域，乘数任意。每侧新增掩码从 $nm$ 位压成 $m$ 位。要把 $[u=0]h(\gamma)$ 写成前一侧的任意函数与后一侧的 $u$ 次数至多 $t$ 的修正之和，$2\le d<n\le m$ 且 $h$ 遍历二元 $d$ 次以下函数（含 $d$ 次）时，最优 $t=d$。若 $d=m\ge2$ 且 $n>m$，最优 $t=\max(m,\lceil n/2\rceil)$。下界只需一个指定的 $d$ 位乘积。构造分别用一个可逆比值、正规基和交于一点的子空间。没有要求其他基不能用。
+
+[批量检验](FOLD.md)。对普通加法份额 $x=u+\gamma$，要求第一侧直接给一个加数，另一侧按同一公共函数空间 $W$ 给出修正。单个域乘数已经迫使 $\dim W\ge N/4$。改用 $b$ 个域乘数共用一个隐藏字，也有式 (5) 的界。证明用较高阶的系数收齐有限域上的幂回绕。这解释了为什么单点压缩并未给出普通 PIR 的新上界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -84,6 +90,7 @@ python3 -B long_check.py | diff -u long_check.log -
 python3 -B cover.py | diff -u cover.log -
 python3 -B circle.py | diff -u circle.log -
 python3 -B valued.py | diff -u valued.log -
+python3 -B slope.py | diff -u slope.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -101,3 +108,5 @@ python3 -B valued.py | diff -u valued.log -
 [circle.py](circle.py) 精确验证四位协议、秩、三个素数幂阶小群和高进制近似读出。见[复算日志](circle.log)。
 
 [valued.py](valued.py) 用有理数比较固定与全方向偏导，检验 500 阶极点和三种素数。见[复算日志](valued.log)。
+
+[slope.py](slope.py) 穷举两个小立方体上的四元域斜率表，逐项测试六组构造和两个回绕系数实验。见[复算日志](slope.log)。

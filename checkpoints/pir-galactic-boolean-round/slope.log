@@ -1,0 +1,12 @@
+all GF4 slopes n,t 2 0 admissible 0 of 256
+all GF4 slopes n,t 2 1 admissible 24 of 256
+all GF4 slopes n,t 3 1 admissible 0 of 65536
+all GF4 slopes n,t 3 2 admissible 40824 of 65536
+normal n,m,d 3 4 3 actual,max 2 2 points 28672
+normal n,m,d 3 5 3 actual,max 2 2 points 204800
+reciprocal n,m,d 4 4 2 actual,max 2 2 points 40960
+reciprocal n,m,d 8 3 2 actual,max 4 4 points 98304
+spread n,m,d 7 2 2 actual,max 4 4 points 6144
+spread n,m,d 7 3 3 actual,max 4 4 points 57344
+fold q,b,r,e 8 2 2 3 exact checks 16 wrong first derivatives 16
+fold q,b,r,e 8 3 4 7 exact checks 16 wrong first derivatives 12
