@@ -1,0 +1,11 @@
+MDS (5, 4, 1, 2) off-diagonal/size 4/225
+MDS (5, 4, 2, 2) off-diagonal/size 106/625
+MDS (7, 6, 3, 1) off-diagonal/size 258189/1404928
+MDS (7, 6, 5, 1) off-diagonal/size 110093559/137682944
+MDS (11, 9, 2, 1) off-diagonal/size 926451360/285311670611
+B view (5, 4, 2) TV 729088/9765625 lost 47968/390625 truncated second 13889/15625 full second 713/625
+revelation normalized MI 1/4 Gram 65 B^2/M 4225/257
+client partition tie or loss 88/625 threshold bound 16/25 expected wrong sum 13/2
+client symmetric tie or loss 523/10000 threshold bound 26563279/65610000 expected wrong sum 1805625/2097152
+quadratic identities 59049
+illustration D 153 s 40 uploads (184, 193) downloads (153, 9) total 539 pair TV bound 5.913924823699731e-05

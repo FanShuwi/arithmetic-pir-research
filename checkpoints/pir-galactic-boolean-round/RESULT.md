@@ -322,6 +322,12 @@ $$
 
 [SLOTS](SLOTS.md)。新掩码按顺序仿射平移，B 用任意函数作系数、对这些掩码线性时，给出充要的逐步乘法张成条件。奇重量表要求的掩码数为 $N/n+O(n)$，用随机外代数张量和核的计数证明可达。四位地址变量的最小掩码数为四，临界步骤用一个辛二次式同时补齐四个三次项。此时地址九位，按专用格式的实际总通信为四十位。一般显式更新的总通信为 $N+N/n+O(n^2)$，只压短计划也留下约 $N/n$ 位的地址。这一失败不涉及对掩码任意非线性的着色。
 
+## 进展 49　用香农信息比较做交互式求值放大
+
+[INFORMATION](INFORMATION.md) 给出一个充分条件。内层两台持有同一均匀随机 $m$ 元、总次数至多 $d$ 的域多项式 $P$，客户端有独立均匀输入 $Y$。设 $J=I(P(Y);U\mid Y)$ 是客户端记录给出的求值信息，$I$ 是两台 $I(Y;V_j\mid P)$ 的平均，允许多轮、自适应和强烈依库的泄漏。若 $mJ>dI$，记 $\gamma=(J-dI/m)/\log_2 q$，则在域足够大时，用 $T=O(d(J/\log_2 q)\gamma^{-2}\log(1/\epsilon))$ 次和两份短编号得到逐库逐索引错误、完整视图 TV 均至多 $\epsilon$。上传下载总计 $TC_0+O(\log(2+(\binom{m+d}{d}+bm)\log_2 q)+\log(1/\epsilon))$ 比特。甚至可同时取 $\lfloor\gamma T/(6d)\rfloor$ 个值，需 $T+b\le q$。
+
+证明用两个插值计数。分享一侧只在相同分享上截断整串似然，答案一侧用客户端后验分数控制所有错误多项式。独立的多项式掩码处理依库选择的信道，整批公开随机性再用与库无关的有限表缩短。给出省掉掩码后 TV 为一的反例。尚缺同时满足信息不等式和低总通信的内层，不能由一个弱的系数查询方案直接得到。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -382,6 +388,7 @@ python3 -B channel.py | diff -u channel.log -
 python3 -B states.py | diff -u states.log -
 python3 -B islands.py | diff -u islands.log -
 python3 -B slots.py | diff -u slots.log -
+python3 -B information.py | diff -u information.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -479,3 +486,5 @@ python3 -B slots.py | diff -u slots.log -
 [states.py](states.py) 穷举七种表长的全部取等更新、三位库的小码分配和四组交错执行，见[输出](states.log)。
 
 [islands.py](islands.py) 和[日志](islands.log)枚举邻域及差标签，并核对 Ishai–Kushilevitz 的行列式掩码。[slots.py](slots.py) 和[日志](slots.log)核验小尺寸全种子、整份地址边缘、整除性和逐层外积秩。
+
+[information.py](information.py) 核对两组插值计数、包含种子的 TV、软判决的并列或失败率与 539 比特适应性算例，见[日志](information.log)。
