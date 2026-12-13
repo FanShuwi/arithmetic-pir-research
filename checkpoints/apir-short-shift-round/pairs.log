@@ -1,0 +1,14 @@
+pairs n,D,B,M,P 3 2 8 18 703 tests 648
+pairs n,D,B,M,P 5 5 32 165 109726 tests 139392
+pairs n,D,B,M,P 6 7 64 455 1037856 tests 1401856
+threshold s,tests,wrong with tie omitted 1 8 0
+threshold s,tests,wrong with tie omitted 2 32 6
+threshold s,tests,wrong with tie omitted 3 128 0
+threshold s,tests,wrong with tie omitted 4 512 50
+threshold s,tests,wrong with tie omitted 5 2048 0
+threshold s,tests,wrong with tie omitted 6 8192 420
+threshold s,tests,wrong with tie omitted 7 32768 0
+two passes r 3,2,1 D 2,2,2 intermediate terms 4920 last lookups 555216
+per site U bits, V symbols 1482627 9 bit-record total 2965272
+sampled full two-pass edges 24 unit columns 192
+PASS
