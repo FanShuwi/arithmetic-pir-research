@@ -35,3 +35,7 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 * [Ishai、Shi、Wichs，ePrint 2024/976](https://opencryptology.org/2024/976)，第 3.1 节、第 5 节定义 1、定理 5.1 和附录 B。用于下界的是带一个提示、合并 $t$ 个目标的通信条件。不能把 $t$ 取成一以后仍使用 $t=\sqrt N$ 的推论。另对照 [Bitansky、Couteau、Mazor，ePrint 2026/2101](https://opencryptology.org/2026/2101) 的秘密钥匙、随机预言机和交互，以及 [SPIDER，2605.21857v1](https://arxiv.org/abs/2605.21857v1) 的客户端状态。
 * [Block 等，2602.20278v3](https://arxiv.org/abs/2602.20278v3)，第 1.2 节、定理 1 及命题 1。二元两探针松弛码中的擦除与未损坏码字的完美恢复有特定要求。猜第一份回复的办法在长回复时不便宜。另查 [Goldberg、Gur、Saraogi，2611.04678v2](https://arxiv.org/abs/2611.04678v2) 的自适应松弛码，以及 [Bhattacharyya、Gopi、Tal，1611.06980v2](https://arxiv.org/abs/1611.06980v2) 的大字母零错 LCC；后者要求能纠正编码坐标。
 * [Hatami、Hatami，2111.13198v2](https://arxiv.org/abs/2111.13198v2)，定理 1.4 与第 3 节构造，说明遗传类的计数界本身不总能转换为短标记。[Bonnet 等，2409.04821v1](https://arxiv.org/abs/2409.04821v1)，定理 1.1 及 [Sylvester、Zamaraev、Zhukovskii，2611.15299v1](https://arxiv.org/abs/2611.15299v1) 定理 1 用到更强的类条件。还检查了 [Cardinal、Sharir，2602.10922v2](https://arxiv.org/abs/2602.10922v2) 的半代数假设与 [Rotbart，2612.16638v1](https://arxiv.org/abs/2612.16638v1) 的最大度数代价。后者若直接给所有允许边作任意标记，会丢失同一目标上大量重复的结构。
+
+## 整数进位与常值子空间
+
+* [Cohen、Tal，arXiv:1404.0654v1](https://arxiv.org/abs/1404.0654v1) 第 3.1–3.2 节、附录 B 的二元证明，特别是式 (B.1) 的门槛及 (B.2) 的延伸计数。这里的证明在补空间上对解数取模二，所需的是按奇数次覆盖，和原文的互不相交划分有别。另查 [Boyar、Find，1410.1318v2](https://arxiv.org/abs/1410.1318v2) 的代数厚度与正规度。该文的稀疏度计二元多项式，不等于这里用的有理 Walsh 支撑。
