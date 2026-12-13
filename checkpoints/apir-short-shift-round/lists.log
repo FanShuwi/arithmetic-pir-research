@@ -1,0 +1,11 @@
+n = 4 k = 2 q = 4 list size histogram [(1, 16), (4, 192), (6, 48)]
+left words 5 right words 6 upload/site 16 bits/word 4 total bits 76
+exact coefficient interpolations verified 1808 x 16 columns
+sample index 6 L (3, 0) R (5, 0) contractions 3 4 record 7
+unit checks 16777216 all seeds
+n = 6 k = 3 q = 4 list size histogram [(1, 64), (11, 4032)]
+left words 22 right words 11 upload/site 24 bits/word 6 total bits 246
+exact coefficient interpolations verified 98880 x 64 columns
+sample index 6 L (3, 246398) R (5, 246398) contractions 36 3 record 39
+unit checks 262144 sampled pads
+PASS
