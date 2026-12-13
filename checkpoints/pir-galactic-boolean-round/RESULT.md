@@ -299,6 +299,12 @@ $q$ 为列数。取整个行空间时最小 $w$ 对所有参数可达。两端�
 
 [把二字平移压成一个扩域乘积](ONEPRODUCT.md)，允许先各作任意二元线性双射，结果任意可解表的次数至多 $r+2$。给出最高一阶逐项判定。两项均为受限结果，未改进总通信渐近界。
 
+## 进展 46　保留全部消息的条件分布转换
+
+[CHANNEL](CHANNEL.md) 加强 [WEIGHTS](../pir-tensor-transfer-round/WEIGHTS.md) 的临界指数正支配张量转换。对 $N$ 个块张量，若单个块最大值矩阵的谱范数至多一、随机符号和在 $\ell_2(\ell_1)$ 上的期望范数至少 $gN$，令 $m$ 为两侧中较少的站点数。在 $8\ln(8m/g)\le Ng^2/16$ 下，弱协议保留**全部 $N$ 个消息位**，每台只回一个字母和一个符号，均匀有符号优势 $b=\Omega(g^2/\log^3(2/g))$。每台完整视图完美私密。证明逐位按站点后验校正随机生成的数据库，用前缀重叠量控制整个复圆盘上的分数。[COLLIDE](COLLIDE.md) 消去首次接受概率中的可变分母，否则正优势可以变负。
+
+接 [SIMULTANEOUS](../pir-tensor-transfer-round/SIMULTANEOUS.md) 后逐库逐索引零错、完美隐私，双向总位数 $O(n(n+\log m+\log r_A+\log r_B)/b^2)$，$r_A,r_B$ 为字母数。任意固定元数、临界指数和常数优势下的标量版还在正支配条件下给出长 $O(\max M_j)$、消息长 $\Omega(N)$ 的二元局部可解码码，回应 Briët 第 6 页的受限逆问题。未构造满足目标规模的张量，尚无同模型变阶上界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -355,6 +361,7 @@ python3 -B necklace.py | diff -u necklace.log -
 python3 -B shifts.py | diff -u shifts.log -
 python3 -B pencils.py | diff -u pencils.log -
 python3 -B wordpaths.py | diff -u wordpaths.log -
+python3 -B channel.py | diff -u channel.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -446,3 +453,5 @@ python3 -B wordpaths.py | diff -u wordpaths.log -
 [pencils.py](pencils.py) 枚举 11,363 组核族，复核 590 个取等构造及两端均只在二元点上降秩的例子，见[输出](pencils.log)。
 
 [wordpaths.py](wordpaths.py) 独立消元核对 200 组有向图和次数上限，检查环展开、按行选槽的插值、一个域乘积的轨道判定，见[日志](wordpaths.log)。
+
+[channel.py](channel.py) 核对 400 个条件概率表、两到四方的路径估计和导数、44,800 组偏移与符号校正。见[日志](channel.log)。
