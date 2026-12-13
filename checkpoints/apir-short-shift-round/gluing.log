@@ -1,0 +1,4 @@
+coset checks 256 four physical sites would cost 28
+face identities 3072 unit outputs 6144 per-site upload 24 downloads 4 1 total bits 53
+moment rank 4 bad counts [0, 1, 1, 1, 1, 0, 0] relation [1, 23, 15, 9, 15, 23, 1]
+formal 128 sample losses 22 forced matches 40 actual 127
