@@ -1,0 +1,7 @@
+saturation 3 2 all one-dimensional kernels fail, by rank [0, 21, 42]
+saturation 2 3 all one-dimensional kernels fail, by rank [0, 21, 42]
+2 by 2 h 0 no yes [1, 0]
+2 by 2 h 1 no yes [1, 15]
+2 by 2 h 2 no yes [1, 255]
+matching, parameter settings, all inputs 196 4350600
+independently verified common linear maps, sampled kernels 141
