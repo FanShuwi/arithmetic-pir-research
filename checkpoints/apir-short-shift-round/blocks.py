@@ -152,7 +152,7 @@ def costs(rects,n,k):
 if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Do not use -O')
-    for n in [14]:
+    for n in [14,15]:
         cases = read_blocks('block%d.txt'%n)
         rects = set(verify(*entry) for entry in cases)
         costs(rects,n,2)

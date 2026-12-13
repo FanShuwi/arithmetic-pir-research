@@ -4,3 +4,9 @@ OK (3, 3, 3) (5,) degrees 2 2 seeds 1439 mask degree 8 subsets 223488 repairs 14
 OK (5, 5) (4,) degrees 2 2 seeds 1485 mask degree 8 subsets 380160 repairs 0 residual terms 123395
 n,k,e 14 2 1 up bits each 196 down words each 106 total bits 604 total whole words 604
 n,k,e 14 2 3 up bits each 196 down words each 106 total bits 1028 total whole words 344
+OK (5, 3) (7,) degrees 2 2 seeds 7839 mask degree 8 subsets 1195648 repairs 15992 residual terms 796757
+OK (3, 3, 3) (3, 3) degrees 2 2 seeds 10343 mask degree 8 subsets 2231040 repairs 6606 residual terms 1618957
+OK (5, 5) (5,) degrees 2 2 seeds 12977 mask degree 8 subsets 3322112 repairs 0 residual terms 1881263
+OK (3, 3, 5) (4,) degrees 2 2 seeds 269 mask degree 10 subsets 138240 repairs 0 residual terms 39389
+n,k,e 15 2 1 up bits each 225 down words each 121 total bits 692 total whole words 692
+n,k,e 15 2 3 up bits each 225 down words each 121 total bits 1176 total whole words 392
