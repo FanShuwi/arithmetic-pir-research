@@ -1,0 +1,13 @@
+N 2 common addresses 2 exact steps 16 Gram components 2, rank 2
+N 3 common addresses 6 exact steps 144 Gram components 2, rank 6
+N 4 common addresses 14 exact steps 896 Gram components 2, rank 14
+N 5 common addresses 30 exact steps 4800 Gram components 2, rank 30
+N 6 common addresses 62 exact steps 23808 Gram components 2, rank 62
+N 7 common addresses 126 exact steps 112896 Gram components 2, rank 126
+N 8 common addresses 254 exact steps 520192 Gram components 2, rank 254
+N 3 uniform M 4 normalized codes 1 assignments 5040 surviving necessary conditions 0
+N 3 uniform M 5 normalized codes 0 assignments 0 surviving necessary conditions 0
+interactive 0 0 0 paths 768 TV 0 err 0 ratios 2 I 1.7500000 D=1 cut 5/16 signed 5/16
+interactive 0 1 0 paths 1536 TV 0 err 3/16 ratios 15 I 1.1581927 D=1 cut 61/128 signed 1/8
+interactive 1 1 0 paths 1536 TV 1/12 err 3/16 ratios 28 I 1.1183224 D=1 cut 7929/16384 signed 8783/65536
+interactive 1 1 1 paths 1536 TV 1/12 err 3/16 ratios 45 I 0.8109346 D=1 cut 265872869165/438601641984 signed 580322144371/1754406567936

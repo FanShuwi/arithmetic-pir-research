@@ -305,6 +305,17 @@ $q$ 为列数。取整个行空间时最小 $w$ 对所有参数可达。两端�
 
 接 [SIMULTANEOUS](../pir-tensor-transfer-round/SIMULTANEOUS.md) 后逐库逐索引零错、完美隐私，双向总位数 $O(n(n+\log m+\log r_A+\log r_B)/b^2)$，$r_A,r_B$ 为字母数。任意固定元数、临界指数和常数优势下的标量版还在正支配条件下给出长 $O(\max M_j)$、消息长 $\Omega(N)$ 的二元局部可解码码，回应 Briët 第 6 页的受限逆问题。未构造满足目标规模的张量，尚无同模型变阶上界。
 
+## 进展 47　同次交互的双向预测与单表更新的精确代价
+
+[PREDICT](PREDICT.md) 适用于任意交错多轮、非线性回复、独立私币和可选的服务器公共币。给定索引、其中一侧完整记录及一段与库有 $h$ 位互信息的分析资料，列另一侧的候选记录，两侧各做一次。设两侧完整记录各有至多 $M_A,M_B$ 种，$d=2\min(M_A,M_B)$。两表同时命中且实际长度乘积至多 $D$ 的概率不超过
+$$
+ 2\epsilon+\zeta_A+\zeta_B+
+       \sqrt{2D(\ln d+h\ln2)/N}.
+$$
+还有任意非均匀预测器的似然尾界。零错完美隐私时，已知对方记录后各自对库的条件互信息之和至少 $\log_2[N/(2\ln d+2h\ln 2)]$。对总下载单独使用仍是对数量级。
+
+[STATIONARY](STATIONARY.md) 检验反馈构造。A 自发给一个按库抽样的地址和表值，客户据此问 B 新地址，B 回同表的新值。若每个固定库上每个目标的更新都保持初始地址分布，表值一位、要求零错，则最少地址数恰为 $2^{N-1}$。若各库共用一个初始分布，$N\ge2$ 时精确值是 $2^N-2$。证明分析正交库对上同值与异值事件的交换，取等用删两个位置的奇偶校验表。即便加长标签，若已知起点记录、新地址及目标时下一个标签只有常数种可能，小常数错误和 $1/N$ 以内的平稳偏差仍要求线性通信。没有把平稳性当成普通 PIR 的必要条件。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -362,6 +373,7 @@ python3 -B shifts.py | diff -u shifts.log -
 python3 -B pencils.py | diff -u pencils.log -
 python3 -B wordpaths.py | diff -u wordpaths.log -
 python3 -B channel.py | diff -u channel.log -
+python3 -B states.py | diff -u states.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -455,3 +467,5 @@ python3 -B channel.py | diff -u channel.log -
 [wordpaths.py](wordpaths.py) 独立消元核对 200 组有向图和次数上限，检查环展开、按行选槽的插值、一个域乘积的轨道判定，见[日志](wordpaths.log)。
 
 [channel.py](channel.py) 核对 400 个条件概率表、两到四方的路径估计和导数、44,800 组偏移与符号校正。见[日志](channel.log)。
+
+[states.py](states.py) 穷举七种表长的全部取等更新、三位库的小码分配和四组交错执行，见[输出](states.log)。
