@@ -1,0 +1,6 @@
+selector rank up to 0 columns 1 actual rank 1 bound 1
+selector rank up to 1 columns 26 actual rank 22 bound 26
+selector rank up to 2 columns 326 actual rank 32 bound 126
+paired rate greater than 179/100000 at 1814 171
+unilateral rate greater than 140/100000 at 1889 164
+partitions 330 selector sets 6930 bad 1554 tested good blocks 644 nontrivial block bounds 385 rank sum 673

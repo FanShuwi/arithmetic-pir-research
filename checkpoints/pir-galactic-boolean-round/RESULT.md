@@ -198,6 +198,12 @@ $$
 $$
 （$n\ge 2^{36}$）。这排除了进展 27 中任意多模板混合的渐近路线。允许两台用不同模板族，未限制一般 PIR。
 
+## 进展 29　单侧、可求和与平均重复读取
+
+[球面矩阵检验](BALL.md)及[平均读次数证明](READS.md)。从 Joglekar [2612.09083v1](https://arxiv.org/abs/2612.09083v1) 的低次列引理出发，改用实际布尔点并随机平移。左侧信息来自 $b$ 条二元测量，每条行在标签上的系数可写成 $r$ 项 $\det(A_0+\sum_i x_i A_i)$ 之和，矩阵阶不限，允许在代数闭包及边界意义分解。右侧可给任意 $c_B$ 位，允许任意单轮联合译码和随库变化的错误。
+
+若每个 $A_i$ 秩至多一，常数优势、小泄漏且 $b,c_B=N^{o(1)}$，则 $r\ge N^{0.00179}$（充分大时）。若只限每项 $\sum_i\operatorname{rank} A_i\le kn$，固定 $k$ 仍有 $br(c_B+1)\ge 2^{\Omega_k(n)}$。甚至 $k\le c\log n/\log\log n,\ c<1/2$ 时，对每个 $0<\rho<1-2c$ 右边可取 $2^{\Omega(n^\rho)}$。这覆盖标签函数由小分支程序生成的情形。$b$ 是底层测量数，若实际回复经压缩，不直接当作通信。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -235,6 +241,7 @@ g++ -O3 -std=c++17 completions.cpp -o /tmp/pir_gal_comp
 /tmp/pir_gal_comp | diff -u completions.log -
 python3 -B mixcheck.py | diff -u mixcheck.log -
 python3 -B five.py | diff -u five.log -
+python3 -B ball.py | diff -u ball.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -292,3 +299,5 @@ python3 -B five.py | diff -u five.log -
 [模板穷举](completions.cpp)和[直方图](completions.log)核查前三个尺寸。[有限协议证书](mix5.txt)、[无优化器的核查](mixcheck.py)及[结果](mixcheck.log)核对每个目标和种子下的配对及隐私，并复核扰动反例。
 
 [五个位置的脚本](five.py)和[日志](five.log)逐项验证二元矩阵的消元条件、五阶素域例中的全部非对称边交换、单方向秩例以及显式常数。
+
+[球面检验](ball.py)及[结果](ball.log)核对一次读取与二次读取的秩差别、两个指数的整数比较和不均匀读取的 330 个分割。
