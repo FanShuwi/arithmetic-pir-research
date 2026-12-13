@@ -1,0 +1,8 @@
+actual database/edge tests 256
+rank Q(A), Q(A|lift), F2(A), F2(A|J) 8 8 6 8
+binary candidates on the first two left rows 0 of 256
+p, exponent, coordinates 2 3 3 nodes 148 pivot 518 coordinate cuts 1018
+p, exponent, coordinates 3 2 3 nodes 131 pivot 741 coordinate cuts 1446
+p, exponent, coordinates 5 2 2 nodes 37 pivot 630 coordinate cuts 620
+b,Q,fractional bits,max one-side tail 5 128 29 8438017/536870912
+b,Q,fractional bits,max one-side tail 8 256 57 1976943448883713/144115188075855872

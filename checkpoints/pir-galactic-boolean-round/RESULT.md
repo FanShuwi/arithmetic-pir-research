@@ -53,6 +53,12 @@ $$
 $$
 因此在这类平移上，直接选一批查询名，按能恢复多少个不同库位来下界每个名字的回答长度，即使用到整条边、任意非线性译码，也有方法上的上限。此结论没有给出短标记协议。第 6 节说明已有小图类标记定理为何不能直接套用。
 
+## 进展 7　允许巨大分母的相位求值
+
+[相位证明](CIRCLE.md)。在查询图每个名字上放 $b$ 个相位，客户端按边用整数矩阵 $A$ 的一行合并，在圆周上恰好得到 $D_i/p$，$p$ 为固定素数。这等价于目标指示列落在 $A$ 的有理列空间的饱和格模 $p$ 中。每行绝对值和至多 $R$ 时，每台只需发 $b\lceil\log_2(4pR)\rceil$ 位。内部精度不影响这个上限。
+
+若 $b=1$，每侧至多 $2^u$ 个查询名，完美隐私和相位精确时必有 $N\le u+3$。证明先化到素数幂阶向量，再按循环子群树的分支累计条件熵。高精度近似等式不能直接套用，因为近似单标量已经能模拟任意二元线性读出。四位算例在同一查询图上区分了模四相位与单个二元线性读数。它没有降低普通 PIR 的总通信。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -66,6 +72,7 @@ python3 -B area.py | diff -u area.log -
 python3 -B packing.py | diff -u packing.log -
 python3 -B long_check.py | diff -u long_check.log -
 python3 -B cover.py | diff -u cover.log -
+python3 -B circle.py | diff -u circle.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -79,3 +86,5 @@ python3 -B cover.py | diff -u cover.log -
 [long_check.py](long_check.py) 枚举所有四位函数并核对含非零合法方向的消元，另测二元扩域、单项式替换、迹插值及重复列余式。见[复算日志](long_check.log)。
 
 [cover.py](cover.py) 构造不同次数的有环测试图，穷举随机投影及条件分布，并检查八位方向的不同无序对之和。见[复算日志](cover.log)。
+
+[circle.py](circle.py) 精确验证四位协议、秩、三个素数幂阶小群和高进制近似读出。见[复算日志](circle.log)。
