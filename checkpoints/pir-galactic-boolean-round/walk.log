@@ -1,0 +1,22 @@
+virtual n 1 targets*seeds 4 zero prefix sums 0 marginals [2, 2]
+virtual n 2 targets*seeds 64 zero prefix sums 4 marginals [4, 16, 16]
+virtual n 3 targets*seeds 4096 zero prefix sums 240 marginals [8, 64, 512, 512]
+affine flats n 1 counts [2, 1] checks 6
+affine flats n 2 counts [4, 6, 1] checks 33
+affine flats n 3 counts [8, 28, 14, 1] checks 204
+affine flats n 4 counts [16, 120, 140, 30, 1] checks 1535
+n=5, s 0 d 1 rank by flat dimension [1, 0, 0, 0, 0, 0]
+n=5, s 1 d 6 rank by flat dimension [1, 2, 2, 0, 0, 0]
+n=5, s 2 d 16 rank by flat dimension [1, 2, 4, 6, 6, 0]
+n=5, s 3 d 26 rank by flat dimension [1, 2, 4, 8, 14, 20]
+n=5, s 4 d 31 rank by flat dimension [1, 2, 4, 8, 16, 30]
+n=5, s 5 d 32 rank by flat dimension [1, 2, 4, 8, 16, 32]
+affine flats n 5 counts [32, 496, 1240, 620, 62, 1] checks 14706
+affine flats n 6 counts [64, 2016, 10416, 11160, 2604, 126, 1] checks 184709
+frequency edges 8192 only L, only R, both [1440, 1440, 5312]
+joint decoder, max Walsh ranks H, V, (8H-V)^2 [3, 2, 5] quadratic inequality checks 40
+n 100 log2(d / central binomial) 32.2566 necessary extra bits, joint / product 1 0
+n 300 log2(d / central binomial) 96.6501 necessary extra bits, joint / product 39 57
+n 1000 log2(d / central binomial) 322.0028 necessary extra bits, joint / product 185 275
+n 3000 log2(d / central binomial) 965.8598 necessary extra bits, joint / product 610 913
+n 10000 log2(d / central binomial) 3219.3568 necessary extra bits, joint / product 2108 3159
