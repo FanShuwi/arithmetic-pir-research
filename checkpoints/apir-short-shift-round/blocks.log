@@ -1,0 +1,6 @@
+OK (7,) (7,) degrees 2 2 seeds 19275 mask degree 8 subsets 2564064 repairs 121332 residual terms 1155769
+OK (5, 3) (3, 3) degrees 2 2 seeds 2154 mask degree 8 subsets 244800 repairs 1215 residual terms 181667
+OK (3, 3, 3) (5,) degrees 2 2 seeds 1439 mask degree 8 subsets 223488 repairs 140 residual terms 135293
+OK (5, 5) (4,) degrees 2 2 seeds 1485 mask degree 8 subsets 380160 repairs 0 residual terms 123395
+n,k,e 14 2 1 up bits each 196 down words each 106 total bits 604 total whole words 604
+n,k,e 14 2 3 up bits each 196 down words each 106 total bits 1028 total whole words 344
