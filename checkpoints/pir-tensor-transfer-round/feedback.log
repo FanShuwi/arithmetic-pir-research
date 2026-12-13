@@ -1,0 +1,5 @@
+honest paths 12288 per-view TV 0 wrong 0
+unbinned completion W 4 retained 1 counts {'marked groups': 12576, 'nonconstant likelihood even on S': 472, 'nonempty A fibres': 1184, 'normalized tests': 17984}
+k 3 unmarked flats 2 attained marked minimum 3
+k 5 unmarked flats 2 attained marked minimum 15
+k 9 unmarked flats 2 attained marked minimum 255
