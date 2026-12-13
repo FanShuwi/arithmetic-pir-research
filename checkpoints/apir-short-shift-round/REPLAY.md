@@ -196,3 +196,5 @@ $$
 * [quadratic.py](quadratic.py) 检查通用二次群的 35 位矩空间商、全体布尔单项式与 131,072 个收发单位库等式。见[日志](quadratic.log)。[affine.py](affine.py) 核对 1,280 个交换算子等式、低位回绕以及五个参数的原生回复，含两个参数的全部种子。见[日志](affine.log)。
 
 * [cosets.py](cosets.py) 对两个标量群模型和三步群的两端坐标变换做穷举，含 2,048 点的低次面检验。见[日志](cosets.log)。
+
+* [flow.py](flow.py) 分别消去所有允许边界和它们的一级投影，核对七组余维与临界换元的系数。见[日志](flow.log)。

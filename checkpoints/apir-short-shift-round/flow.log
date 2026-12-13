@@ -1,0 +1,16 @@
+k n bound 2 7 4 linear and full codimensions 1 1
+k n bound 3 4 1 linear and full codimensions 6 6
+k n bound 3 5 2 linear and full codimensions 1 1
+k n bound 3 5 3 linear and full codimensions 0 0
+k n bound 3 6 2 linear and full codimensions 16 16
+k n bound 3 6 3 linear and full codimensions 0 0
+k n bound 4 6 2 linear and full codimensions 1 1
+two donors 1 balanced coefficient parities 0
+two donors 2 balanced coefficient parities 10
+two donors 3 balanced coefficient parities 000
+two donors 4 balanced coefficient parities 1110
+two donors 5 balanced coefficient parities 01000
+two donors 6 balanced coefficient parities 100000
+two donors 7 balanced coefficient parities 0000000
+two donors 8 balanced coefficient parities 11111110
+balanced parities through b=127 PASS
