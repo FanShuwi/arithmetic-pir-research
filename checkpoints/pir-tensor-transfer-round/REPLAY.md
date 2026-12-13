@@ -129,3 +129,7 @@ Run `python3 -B simultaneous_check.py | diff -u simultaneous.log -`. The script 
 ### Exposing only the training colours
 
 Run `python3 -B lifts_check.py | diff -u lifts.log -`. The [eight-bit calculation](lifts_check.py) trains both surrogate records in order, allowing repeated partners, and checks each information potential increase by exponentiating by the cube size. The pointwise and posterior calculations agree on all 8,192 word-edge tests. It includes 1,071 swaps verifying the uniform conditional permutation coupling and two negative controls about unchecked adaptation and two-name identification. The last binary calculation reconstructs 160 simultaneous equations from 62 exposed rows while changing all 64 local linear forms. It tests basis selection on a structured graph. The constants of the probabilistic bounds are not informative at these tiny parameters, and their proofs are not extrapolations from the script.
+
+### Real and circular measurements
+
+Run `python3 -B precision_check.py | diff -u precision.log -`. Six exact examples use thousands of bits or less for the input integers, several choices of metric and both zero and positive maximum separation. All 86,784 comparisons of intervals and points agree with the error bounds, with 2,036 actual changes. This tests approximation, not exact computation of the original predicate. The covering proof on arbitrary inputs with uniform law and the application to adaptive paths are in [PRECISION](PRECISION.md).

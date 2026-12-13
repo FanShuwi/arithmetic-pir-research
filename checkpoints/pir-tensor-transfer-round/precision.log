@@ -1,0 +1,6 @@
+line k 5 basis 1 gap bits 0 tests 1536 changes 0
+line k 2 basis 1 gap bits 7 tests 21504 changes 336
+circle k 3 basis 2 gap bits 4 tests 29696 changes 396
+circle k 4 basis 1 gap bits 0 tests 1280 changes 0
+circle k 3 basis 2 gap bits 493 tests 16384 changes 752
+line k 2 basis 1 gap bits 1495 tests 16384 changes 552
