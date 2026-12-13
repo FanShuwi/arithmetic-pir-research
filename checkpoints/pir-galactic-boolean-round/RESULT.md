@@ -148,6 +148,12 @@ $$
 
 [一般检验](TRACE.md)、[完整重量球的精确维数](TRACE-BALL.md)。索引为 $\mathbb F_{2^n}^\times$。在二进提升后的任意 $U$ 个共用幂中取线性组合，只要求在逐列指定的二元仿射子空间上二整，子空间外补零。单个迹条件，$\log U=o(n)$ 时剩余函数空间维数至多 $\max(n,U)^{3+o(1)}$，指数三可达。选所有二进重量 $\le k$ 的幂，恰张成重量 $\le2k+1$ 的频率。允许任意余维、仿射指示实际秩为 $b$，若张满整个乘法群，必有 $(1+\log U)(1+\log b)^2=\Omega(n)$。证明同时消去多个窗口，处理有符号循环进位。未限制一般低秩有理矩阵。
 
+## 进展 22　用有序对的颜色置换表示任意真值表
+
+[构造、逆向例与有限检验](ORBITAL.md)。在 $M$ 点传递 2-闭群 $K$ 上，令 $J$ 为正规化子模 $K$ 的阶，$k\le M$ 是有序对轨道数。库用一个点置换编码，两台各收一个点并回传它的像。总通信 $4\lceil\log M\rceil$，零错、完美隐私。只读回复对所属轨道，就能存至少 $\log J/\log(1+k\lceil\log k\rceil)$ 个独立位。初等交换 2-子群的全部维数都能使用，提升到点上无需交换。八点平移群的这种单颜色测试容量恰为六，群阶的七位计数上界达不到。
+
+反过来，已有短协议给出 $M=2^{u+b}$ 点的 2-闭 2-群、维数至少 $N$ 的正规化子商内初等交换子群，及 $2^{N-\mathrm{rank}\{\beta_i\otimes v_i\}}$ 类正则子群。仅允许正规化同一正则群的代表时，位数至多 $(\log M)^2$。这个区别指出应搜索哪种群。对两层二元剪切，商的相应部分等价于原来的固定平移与固定控制恒等式。尚未从更一般的群得到降阶上界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -176,6 +182,7 @@ python3 -B twocycles.py | diff -u twocycles.log -
 python3 -B affine_gate.py | diff -u affine_gate.log -
 python3 -B plane.py | diff -u plane.log -
 python3 -B trace_check.py | diff -u trace_check.log -
+python3 -B orbital.py | diff -u orbital.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -219,3 +226,5 @@ python3 -B trace_check.py | diff -u trace_check.log -
 [plane.py](plane.py) 对十个素数验算证书，三元 512 组点集比较两种消元，九点协议进行 3,359,232 次解码。见[日志](plane.log)。
 
 [trace_check.py](trace_check.py) 用两种展开比较 1,012 个循环系数，检验普通窗口、2,669 个有符号进位、小参数下的饱和秩与频率支撑。见[日志](trace_check.log)。
+
+[orbital.py](orbital.py) 验证线性群取色、900 组八点候选、小群作用与非线性剪切。见[日志](orbital.log)。另用 [schemes.py](schemes.py) 逐一检查 Lansdown 的 24,678 个方案，[全量日志](schemes.log)及[额外依赖与复现命令](ORBITAL.md#4-testing-all-small-schurian-schemes-in-the-published-census)。

@@ -1,0 +1,7 @@
+GL 2 order 6 databases 4 reads 32
+GL 3 order 168 databases 64 reads 3072
+GL 4 order 20160 databases 4096 reads 786432
+Fano candidates 30 orbits 900 patterns min/max 60 114
+signed differences F5^2 colors 13 tests (1, 2, 5) reads 600
+shear (kernel, quotient): [((8, 8), 24)]
+quadratic kernel dim 6 affine 64 total 128 reads 7168

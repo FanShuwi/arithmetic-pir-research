@@ -54,3 +54,9 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 * [Katagiri，arXiv:2611.25978v2](https://arxiv.org/pdf/2611.25978v2#page=10) 第 3.2 节命题 3.3、3.5 和 [Kramer-Miller，arXiv:2404.06968v1](https://arxiv.org/abs/2404.06968v1) 引言。二进整系数和形式乘积是经典 Artin–Hasse 性质。[TRACE](TRACE.md) 直接用 Möbius 乘积和有限精度证明所需版本。稀疏支撑检验另需选择窗口、截断系数、处理循环进位和补集反演。
 * [Marin–Mogilnykh，arXiv:2408.12154v1](https://arxiv.org/abs/2408.12154v1) 式 (1) 引述 Wilson 的固定层秩公式。[De Concini–Procesi，arXiv:2611.32315v1](https://arxiv.org/abs/2611.32315v1) 第 4 节介绍除幂。[TRACE-BALL](TRACE-BALL.md) 对并层包含矩阵直接归纳，在整数外代数中作一次换基后再约化，未使用特征零分解或需要排除特征二的不变式结论。
+
+## 有序对轨道与实际作用在点上的置换
+
+* [Lansdown，arXiv:2206.08663v2](https://arxiv.org/abs/2206.08663v2)，定理 1.1、推论 1.2 及第 2–4 节。[作者软件页](https://jesselansdown.com/Software/)所列 [AssociationSchemes](https://github.com/jesselansdown/AssociationSchemes/tree/0f071cdbdbd101b456615a0afc899ad226c1d2a8) 的 [GraphsAndAutomorphsims.gi](https://github.com/jesselansdown/AssociationSchemes/blob/3aa372712ee4dfe3f7ed5c39c2018d43129a4e2d/gap/GraphsAndAutomorphsims.gi#L94-L218) 分别处理固定各颜色的点自同构与代数自同构。[这里](ORBITAL.md)另建图直接取能提升到点的颜色置换。原作者公开的 [Zenodo 补充数据 8025982](https://doi.org/10.5281/zenodo.8025982)（Jesse Lansdown，CC BY 4.0）给出关系矩阵，复算了其中 47 个文件的 24,678 个方案，未重做分类。
+* [Morris、Morris，arXiv:2303.04085v1](https://arxiv.org/abs/2303.04085v1) 定理 2.6 和 [arXiv:1403.4557v1](https://arxiv.org/abs/1403.4557v1) 第 2 节引述 Babai 的正则子群共轭判据。这里直接对全套有序对关系计数，不把结论外推给单张无色图。另对照了 [Tracey，arXiv:1601.02561v1](https://arxiv.org/abs/1601.02561v1) 关于传递群生成元数与群阶的界。这里要大的是正规化子模掉保色群之后的商。
+* 同期 [dc8987e](https://github.com/FanShuwi/arithmetic-pir-research/tree/dc8987ece541d2d2dc80d7867a2179d25719daad/checkpoints/pir-tensor-transfer-round) 的 [ROUTING](../pir-tensor-transfer-round/ROUTING.md)、[NEIGHBOURS](../pir-tensor-transfer-round/NEIGHBOURS.md) 和 [TRANSVERSALS](../pir-tensor-transfer-round/TRANSVERSALS.md) 用到交互计划、改变上传串与一组标记横截面的同轨关系。这里群和全部测试预先公开，与库无关，库只选一个置换代表。两台各自收到一个点，回传该点的像。没有给客户端一组供选择的备选标签。
