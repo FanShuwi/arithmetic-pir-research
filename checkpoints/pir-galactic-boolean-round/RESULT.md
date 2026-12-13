@@ -241,6 +241,12 @@ $$
 $$
 $b\le2,p=1$ 时紧。前一项是子空间排序只按标记计分的最优值。后一项用真实联合分布的额外限制，允许擦除选择依赖整条边。此界不覆盖两份答复采用不同系数的一般读法。
 
+## 进展 36　任意增长的同时插值点数下，选择器维数可接近乘积上限
+
+[两张表与四段代价](MARGINS.md)。令 $I(t;z_1,\ldots,z_d)\in H\otimes U^{\otimes d}$，任意 $z_j=t$ 就要有 $I=f(t)$。写 $b=\dim H,u=\dim U$。可用的 $f$ 有至多 $bu$ 维。对每个 $d$，即使 $d$ 随参数增长，也有二元构造达到 $(1-o(1))bu$，可限制到同样多个独立点处理所有选择器。模 13 的小反例已排除一般的 $d(g-b)\le b(u-1)$ 界。
+
+[证明](SPARSE-AXES.md)用奇阶加法群上取二元权的数组，把控制低阶边缘的和纤维逐次拼接。答复表含至多 $k$ 个活跃组时，选定的稀疏查询表能对 $d\le2^{k+1}-1$ 用尽整个逐项积空间，从 $2^{k+1}$ 点起只剩答复表本身。旧掩码有 $r$ 行时直接改写需 $(ru,ru,b,b)$ 位。这个族在 $d$ 与 $\log N$ 同阶时已付出二次对数尺度，不能据此宣布普通 PIR 降阶。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -287,6 +293,7 @@ python3 -B chain.py | diff -u chain.log -
 python3 -B cube.py | diff -u cube.log -
 python3 -B witness.py | diff -u witness.log -
 python3 -B rays.py | diff -u rays.log -
+python3 -B margins.py | diff -u margins.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -358,3 +365,5 @@ python3 -B rays.py | diff -u rays.log -
 [witness.py](witness.py) 遍历全部 4,096 种三位二元见证表，逐一核秩并以完整记录计单次最优成功率，在非交换的八阶二面体群上抽出逐种子精确的恒等式。
 
 [rays.py](rays.py) 及[日志](rays.log)枚举 630 张归一平衡表，核查完整的五位恢复、四维内最优前缀、七点几何和 24,496 组条件计数。
+
+[margins.py](margins.py) 和[日志](margins.log)核查全部三元非零和、四元域上的函数等式、七槽数组的 15,167 个支撑字与所有删槽边缘。
