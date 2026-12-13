@@ -1,0 +1,21 @@
+centers 6dfe8ef1e4897b086af86c4b726b65ee3b8f672332437e25bb1a0ac02bfacc6b
+mask 7 rows=rank 32 cols 216 used 32
+mask 11 rows=rank 32 cols 216 used 32
+mask 13 rows=rank 32 cols 216 used 32
+mask 14 rows=rank 32 cols 216 used 32
+mask 15 rows=rank 672 cols 1296 used 608
+mask 19 rows=rank 32 cols 216 used 32
+mask 21 rows=rank 32 cols 216 used 32
+mask 22 rows=rank 32 cols 216 used 32
+mask 23 rows=rank 672 cols 1296 used 605
+mask 25 rows=rank 32 cols 216 used 32
+mask 26 rows=rank 32 cols 216 used 32
+mask 27 rows=rank 672 cols 1296 used 607
+mask 28 rows=rank 32 cols 216 used 32
+mask 29 rows=rank 672 cols 1296 used 606
+mask 30 rows=rank 672 cols 1296 used 608
+sample x,L,R,replyL,replyR,decL,value 3 (12, 16, 11, 20, 27, 27) (15, 8, 0, 26, 16, 6) 2005766764420732 7 1 6
+sample x,L,R,replyL,replyR,decL,value 5 (12, 16, 11, 20, 27, 27) (9, 27, 15, 23, 31, 23) 2005766764420732 4 3 7
+sample x,L,R,replyL,replyR,decL,value 18 (12, 16, 11, 20, 27, 27) (30, 5, 29, 8, 13, 4) 2005766764420732 6 0 6
+unit identities 32768 full alpha, one beta each
+U,V_L,V_R 30 16 1 binary total bits 77 GF8 words 37 GF8 bits 111
