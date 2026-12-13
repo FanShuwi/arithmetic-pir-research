@@ -1,0 +1,14 @@
+b = 1 factor = 2 N = 3 unit tests = 36
+all databases, targets and seeds = 96
+b = 2 factor = 4 N = 7 unit tests = 784
+all databases, targets and seeds = 14336
+b = 3 factor = 8 N = 11 unit tests = 7744
+all databases, targets and seeds = 1441792
+b = 4 factor = 8 N = 15 unit tests = 14400
+b = 5 factor = 16 N = 19 unit tests = 92416
+b = 6 factor = 16 N = 23 unit tests = 135424
+b = 7 factor = 16 N = 27 unit tests = 186624
+b = 8 factor = 16 N = 31 unit tests = 246016
+seven lower scales fail as predicted
+2 x 4, 7 labels with fixed first, (anchor, feasible): [((False, False), 5103), ((True, False), 95844)]
+anchor equality and all 252 one-column tests: OK

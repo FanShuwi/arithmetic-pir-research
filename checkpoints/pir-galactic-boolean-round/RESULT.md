@@ -132,6 +132,10 @@ $$
 
 在八个迹一标签上，连续四个幂最多生成七个独立列，稀疏幂 $\{0,1,3,13\}$ 能生成八列，四段为 $(4,4,16,20)$，TV 零、错误零。只用于辨别有限点集上的选幂，未改善一般上界。
 
+## 进展 18　两个循环寄存器
+
+[行列式界、证明和构造](TWOCYCLES.md)。精确、全种子、固定线性恢复系数，提升列 $(\alpha_i,T^{v_i}\beta_i)$ 到二元幂级数环。分式秩 $d$，非零最大阶子式的最小消失阶 $\nu$，则 $N\le d+\nu$。两边共用系数且在某个平移处已张满时，任意循环长度都有 $N\le3b$。去掉张满条件，二元 $N=4b-1$，$H=2^{\lceil\log_2 b\rceil}$，四段为 $(2\log_2(2H),2\log_2(2H),b,b)$，零错、完美隐私。$H=b$ 时取到行列式界，$b=2$ 时七个目标对共用系数最优。总通信仍为线性。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -156,6 +160,7 @@ python3 -B distance.py | diff -u distance.log -
 python3 -B product_rank.py | diff -u product_rank.log -
 python3 -B polar.py | diff -u polar.log -
 python3 -B reciprocal.py | diff -u reciprocal.log -
+python3 -B twocycles.py | diff -u twocycles.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -191,3 +196,5 @@ python3 -B reciprocal.py | diff -u reciprocal.log -
 [polar.py](polar.py) 复算二至四维取向最优值、32,768 个偏差恒等式和 122,048 次逐库解码。见[日志](polar.log)。
 
 [reciprocal.py](reciprocal.py) 检查商环中的全部候选团、乘积展开和 30,720 次域上协议解码。见[日志](reciprocal.log)。
+
+[twocycles.py](twocycles.py) 验证八组单位库、前三组全库，穷举 $2\times4$ 上归一的 100,947 组七列。见[日志](twocycles.log)。
