@@ -1,0 +1,11 @@
+weight 0 terms 1 all marginal keys 4 sha256 7d71a286db4009112d220b6e5a089a15dce5e0fb05b4b4f4ad28f10f9ab9eb83
+weight 1 terms 1 all marginal keys 4 sha256 cb14503db72a18f674376db8086d45d3eac2f6cc654041be523012e3c00c6b49
+weight 2 terms 1 all marginal keys 4 sha256 0b8de8070a8d7eacd8784ad7d5eb2ee72faae090a157415bbdde8ce407191cd6
+weight 3 terms 1 all marginal keys 4 sha256 6a237f5af69f7132cd6aa0974c4370ea1ecb87d2310b89c0bebaf0dd07862501
+SUCCESS 4 3 5 4 seen 599 orbits 52 rows 65 rank 52 used 39 438
+weight 4 terms 438 all marginal keys 802 sha256 0e40635a7208a77394ab17ce8d4de21e39c422a64f7fcca53722f1ecc8924751
+SUCCESS 5 3 5 5 seen 4269 orbits 307 rows 279 rank 231 used 146 1924
+weight 5 terms 1924 all marginal keys 3401 sha256 a2f5b36bc8a2e9f5d8cdab9ba18a7e44629a8fa751dad29225a5248d2a102888
+N 32 x 23 shifted scalar (3, 0) original dot (1, 2) decoded (2, 3)
+F5 up/site 26 F25 down 1 26 raw bit lengths [61, 61, 5, 121] sum 248 padded words 53 width 5 bits 265
+PASS formal identity for every mask and every address, 96 physical decodings
