@@ -1,0 +1,9 @@
+leaf and height-one ternary 56 57 missing [31, 47, 55, 59, 61, 62]
+target 31 formal weights [7, 10, 13, 19, 22, 25, 28]
+target 31 alternative one seven-input gate [7, 10, 13, 19, 22, 25, 28]
+query orbits [(1, 2, 4, 8, 16, 32), (9, 18, 36)] answer orbits [(3, 6, 12, 24, 48, 33), (9, 18, 36), (21, 42)]
+all 63 shifts are permutations of 512 seeds
+scalar basis tests 2032128 bits (9, 9, 11, 11) total 40
+dense sum pairs mod 5 61
+dense sum pairs mod 6 98
+dense sum pairs mod 8 1549

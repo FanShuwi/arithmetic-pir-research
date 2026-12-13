@@ -334,6 +334,12 @@ $$
 
 固定加法读出、每台只传一个域元素、物理泄漏满足上一个信息不等式时，后一界直接约束真实上传。隐匿读法携带的信息不能当实际通信收费。证明用矩阵闭合游走和 Heijnen–Pellikaan 广义重量公式，并分别用半次数和分出一组坐标后的 $d-1$ 次方程计数。仍然允许长的联合回复及交错协议绕开假设。
 
+## 进展 51　多数树和 63 位真值表
+
+[VOTING](VOTING.md) 用取反时也取反的形式多项式生成两个回复。63 位例子在同一对字典上用叶子覆盖 56 个频率，用一层三输入多数门覆盖 57 个，两层覆盖 63 个。一个允许重复叶子的七输入多数门也能补上最后六个。按平方共轭实际发 $(9,9,11,11)$ 共 40 位，零错完美隐私。
+
+若要求**合并同类项前逐项**落入字典，允许任意树高、任意 $2r-1$ 输入的 $r$ 阈值多数门（$r$ 为二的幂），以及长度至多 $2g+1$ 的奇环相邻乘积和门。用 $u,b$ 位的平方闭包字典至多处理 $u b^{3+2g(1+\lfloor\log_{3/2}b\rfloor)}$ 个频率。沿树下降，可取和集合未明显缩小的层迫使一个差集成为子群，余下所有倍增修正可以合并。常数 $g$ 时这条路线不能降阶。先消项再查支撑、任意长奇环不在这一常数结论内。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -396,6 +402,7 @@ python3 -B islands.py | diff -u islands.log -
 python3 -B slots.py | diff -u slots.log -
 python3 -B information.py | diff -u information.log -
 python3 -B closure.py | diff -u closure.log -
+python3 -B voting.py | diff -u voting.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -497,3 +504,5 @@ python3 -B closure.py | diff -u closure.log -
 [information.py](information.py) 核对两组插值计数、包含种子的 TV、软判决的并列或失败率与 539 比特适应性算例，见[日志](information.log)。
 
 [closure.py](closure.py) 穷举五组小域的点集与五组消去计数，逐库矩阵迹同闭路法均为 $16643/23328$，见[日志](closure.log)。
+
+[voting.py](voting.py) 检查平方轨道、全部 512 个种子、2,032,128 个基向量读出及小群差集，见[日志](voting.log)。
