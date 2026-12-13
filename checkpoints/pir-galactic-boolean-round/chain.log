@@ -1,0 +1,14 @@
+step 1 sent polynomial terms 45 residual terms 295 z-degree 3
+step 2 sent polynomial terms 295 residual terms 715 z-degree 2
+step 3 sent polynomial terms 715 residual terms 715 z-degree 0
+selector masks (3, 2, 1) width 66 Q terms [715, 715, 1725]
+formal identity for every 6-bit z and every 66-bit W passed
+triangular schedules 45
+log2 z width 16 steps 78 minimal selector sizes [78, 12, 8, 7]
+log2 z width 64 steps 328 minimal selector sizes [328, 26, 13, 9]
+log2 z width 256 steps 1324 minimal selector sizes [1324, 51, 20, 11]
+log2 z width 1024 steps 5311 minimal selector sizes [5311, 103, 32, 13]
+log2 z width 4096 steps 21257 minimal selector sizes [21257, 206, 51, 15]
+actual functions over formal flow cap 3 2 pairs 64
+actual functions over formal flow cap 5 3 pairs 1024
+actual functions over formal flow cap 7 4 pairs 16384

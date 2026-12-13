@@ -214,6 +214,10 @@ $$
 
 [三位检验](THREE.md)。三个库位，第一台收一位，两台各回一位，任意联合译码。第二台只收一位时确定性服务器最小最大错误恰为 $1/8$。收两位时可达 $1/12$，任意延长其上传、允许服务器随机性也不能更低。
 
+## 进展 32　由另一份输入选择单侧递归的层
+
+[定向降次](CHAIN.md)把 $R$ 次单侧递归放进两端低次恒等式。$y,z$ 长度 $m,d$，$g(y,z)$ 关于 $y$ 次数至多 $h$。当 $\sum_{i=1}^k\binom hi\ge R(d)=O(\log d)$，可用 $V=W+(y^S)_{1\le |S|\le k}(z^T)_{0\le |T|\le2}^{\top}$ 使 $g=P(y,V)+Q(y,z,W)$，其中 $Q$ 的 $y$ 次数至多 $h-1$。四次方向在极端分割 $m=h$ 只需 $h=O(\sqrt{\log d})$，对照秩一的 $d<2^h$。另证用形式独立余项作分叉和合并时的限制，以及实际函数越过该限制的例子。直接反复调用的私有变量宽度至少按平方增长，未得普通 PIR 改阶。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -256,6 +260,7 @@ g++ -std=c++17 -O3 six.cpp -o /tmp/pir_gal_six
 /tmp/pir_gal_six | diff -u six.log -
 python3 -B singer.py | diff -u singer.log -
 python3 -B plans.py | diff -u plans.log -
+python3 -B chain.py | diff -u chain.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -319,3 +324,5 @@ python3 -B plans.py | diff -u plans.log -
 [六位否证生成与独立核查](six.cpp)、[输出](six.log)覆盖全部 2,097,152 个子集。[九位正证书生成与核查](singer.py)、[输出](singer.log)另含完整的 $\mathbb F_{512}$ 传输测试。
 
 [平衡计划与三位检验](plans.py)及[日志](plans.log)覆盖 8,256 对函数的整数最优性检验、两种完整协议及有限耦合。
+
+[单侧递归选择](chain.py)及[日志](chain.log)逐项验算 66 掩码位的完整恒等式、三角秩和多数反例。
