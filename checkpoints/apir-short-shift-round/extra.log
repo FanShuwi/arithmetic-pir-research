@@ -1,0 +1,4 @@
+N=7 valid arrays 128 span dimension 9 redundancy bits 2, error=1/128 TV=0,0
+weighted tape counts by total bits [(14, 6272), (21, 395136)]
+paired tests 10976 disjoint 2688 dependent among disjoint 1344 maximum disjoint TV 1/2
+refinement and entropy chain checks 3920
