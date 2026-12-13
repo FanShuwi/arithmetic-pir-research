@@ -1,0 +1,14 @@
+frequencies by degree [50, 63, 75, 75, 75, 75, 75]
+bank by cardinality [(1, 7), (3, 35), (7, 4)]
+root subsets 860160 bipartite tests 557140 formal 63
+extra [1, 2, 4, 8, 16, 23, 32, 46, 53, 64, 79, 92]
+cubic t=1 residues [84, 63, 35, 15, 56, 28, 7]
+query orbits [(7, 14, 28, 56), (15, 30, 60)]
+reply orbits [(7, 14, 28, 56), (15, 30, 60), (21, 42, 84, 63), (35, 70)]
+basis tests 720000 permutations 75 database bits 75 widths (7, 7, 13, 13) total 40
+profiles (3, 2) 10
+profiles (3, 3) 26
+profiles (4, 2) 18
+profiles (2, 2, 2) 16
+profiles (3, 2, 2) 46
+weight tests 5624
