@@ -1,0 +1,4 @@
+top loss in 512 three-column maps x 255 nonzero indicators [((0, 0), 1), ((1, 64), 14), ((2, 176), 112), ((3, 344), 128)]
+real tapes x inputs 2097152 two local TVs zero
+directions [3, 12, 48, 85, 149] blocked scripts up to uniform pads 0 out of 2048
+directions [15, 51, 85, 150] blocked scripts up to uniform pads 1472 out of 2048

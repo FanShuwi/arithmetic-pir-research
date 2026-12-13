@@ -6,7 +6,7 @@ From this directory run
 bash replay.sh
 ~~~
 
-The finite tests use Python, NumPy and SymPy (1.14.0 in the exact matrix test). They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the nine optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+The finite tests use Python, NumPy and SymPy (1.14.0 in the exact matrix test). They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the ten optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
 
 ~~~bash
 LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
@@ -174,3 +174,9 @@ The same `bash replay.sh` runs all of these. The estimates in the indicated note
 * [VOLTAGE](VOLTAGE.md) and [ROBUST](ROBUST.md) use [voltage](voltage_check.py), [trevisan](trevisan_check.py) and [robust](robust_check.py) ([outputs](voltage.log), [hybrid test](trevisan.log), [moment test](robust.log)). The checks include all 2,097,152 paths in the four-record example, and demonstrate what changes when only a limited number of the lookups are independent.
 * [STEERING](STEERING.md) and [steering](steering_check.py) ([output](steering.log)) treat the exact probability ratio for the pair of requests, conditional private tapes, and the effect of fixing the public seed.
 * [REALIZE](REALIZE.md) and [realize](realize_check.py) ([output](realize.log)) test the two field equations on all four-element field lookups, including many-to-one nominations. [EVERY](EVERY.md) and [every](every_check.py) ([output](every.log)) check weighted path reversal, self-bounding after imposing a cap and clipping the masses of sampled aliases. The two lower bounds concern local nomination, with unrestricted new simultaneous query distributions. They allow an inexpensive simultaneous solution that avoids nomination.
+
+### Searching translated databases
+
+[The signed cube check](cubes_check.py) tests the frequency ratio of all 255 nonempty cells and their error subsets on three bits. It compares the one-position and two-position hit probabilities through exact counting and a second moment at 128 fixed bits. It also verifies the difference between arithmetic in characteristics two and three under two-position substitution. See [the log](cubes.log) and [CUBES](CUBES.md).
+
+[The certificate check](certify_check.py) tests all maps on three directions and a client who talks to A, then B, then A again on eight database bits, with both feedbacks masked. Both complete single-site views are tested. See [the log](certify.log) and [CERTIFY](CERTIFY.md). [Flats.lean](Flats.lean) proves the combinatorial common-direction lemma from a general one-step kernel count, with [axiom output](flats-lean.log). It does not assume independence across the forms. The model, top differences and sampling bounds are not formalized.

@@ -1,0 +1,11 @@
+two-hash maps 5832 distinct shifted images 50 pair law entries 64
+nonempty cells, all choices of error set 255 6560
+adaptive actual tapes x words 12288 joint posterior sizes [(1, 3072), (2, 3072), (4, 768)]
+full TV 0, errors native and replay including misses 3/8 61739/93312
+t=16384, compressed six-draw orbits
+adaptive actual tapes x words 12288 joint posterior sizes [(1, 3072), (2, 3072), (4, 768)]
+full TV 0, errors native and replay including misses 3/8 170023605770211621455297/453347182355485940514816
+fixed bits, parameters, one-position hit, two-position hit lower bound (in 1e-4) 128 1024 (189, 190) (8663, 8664)
+field, four-variable coefficients 2 [0, 0, 0, 0]
+field, four-variable coefficients 3 [1, 2, 2, 1]
+field, four-variable coefficients 5 [4, 1, 1, 4]
