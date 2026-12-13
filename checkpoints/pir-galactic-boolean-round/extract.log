@@ -1,0 +1,6 @@
+private n 6 p 3 seeds 243 raw worst error 4/243 full degree per first name
+minimum edge information 0.914268 entropy steps [(0, 6), (1, 237)] min gain 0.914973
+one projection erasures 263 / 1458 complete list verified database decodes 93312
+Vandermonde 3 rows 3 checked 24
+Vandermonde 5 rows 5 checked 160
+Vandermonde 7 rows 7 checked 896
