@@ -1,0 +1,8 @@
+coupled lamps order=8 stabilizer=2 full ordered comparisons=256 marked output=AND
+p=2 depth=1 inputs=2 symbols=4 generators=3 class=2 full fibres=[8, 8]
+p=3 depth=1 inputs=2 symbols=4 generators=3 class=2 full fibres=[27, 27, 27]
+p=5 depth=1 inputs=2 symbols=4 generators=3 class=2 full fibres=[125, 125, 125, 125, 125]
+p=2 depth=2 inputs=4 symbols=16 generators=15 class=3 full fibres=[32768, 32768]
+p=3 depth=2 inputs=4 symbols=16 generators=15 class=3 generator tests at 101 deterministic sample points
+p=2 depth=3 inputs=8 symbols=64 generators=63 class=4 generator tests at 101 deterministic sample points
+p=3 depth=3 inputs=8 symbols=64 generators=63 class=4 generator tests at 101 deterministic sample points
