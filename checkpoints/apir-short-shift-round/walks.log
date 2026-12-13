@@ -1,0 +1,22 @@
+subspaces (3, 2) m 1 count 2824 best [11, 12, 14, 18, 20, 24] labels 32
+subspaces (4, 2) m 2 count 11051 best [19, 20, 22] labels 64
+blocks (3, 2) t 1 max_fraction 11/32 sum_bits 1.54057
+blocks (3, 2) t 2 max_fraction 71/512 sum_bits 2.85025
+blocks (2, 3, 2) t 1 max_fraction 65/128 sum_bits 0.97763
+blocks (2, 3, 2) t 2 max_fraction 67/256 sum_bits 1.93391
+blocks (3, 3, 2) t 1 max_fraction 109/256 sum_bits 1.23182
+blocks (3, 3, 2) t 2 max_fraction 3007/16384 sum_bits 2.44589
+blocks (3, 3, 2) t 3 max_fraction 336289/4194304 sum_bits 3.64066
+blocks (3, 3, 2) t 4 max_fraction 19082375/536870912 sum_bits 4.81426
+blocks (6, 3) t 1 max_fraction 71/512 sum_bits 2.85025
+blocks (6, 3) t 2 max_fraction 2741/131072 sum_bits 5.57951
+blocks (6, 3) t 3 max_fraction 60229/16777216 sum_bits 8.12183
+blocks (6, 3) t 4 max_fraction 98603/134217728 sum_bits 10.41066
+blocks (5, 4) t 1 max_fraction 47/512 sum_bits 3.44541
+blocks (5, 4) t 2 max_fraction 1337/131072 sum_bits 6.61522
+graph TV 1/16 1/16 error 1/16 rho 13/16 retained 28759/33856
+side 0 conditional_bits 3.184479 lower 2.70044
+side 1 conditional_bits 3.995149 lower 3.70044
+step 1 endpoint_pairs 80 mass 1
+step 2 endpoint_pairs 248 mass 1
+step 3 endpoint_pairs 128 mass 1
