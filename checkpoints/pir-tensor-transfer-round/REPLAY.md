@@ -105,3 +105,7 @@ Run `python3 -B matching_check.py | diff -u matching.log -` with Python 3.10 or 
 ### Adaptive group sketches
 
 Run `python3 -B torus_check.py | diff -u torus.log -` with standard Python. Integer cyclic convolution computes all probabilities up to one common denominator for a branching example with 50,000 independent interfering bits. All nonconstant low-energy first frequencies in the terminal branch have target size below the cutoff. The script checks virtual overlaps of a partition, 15,360 mixed-sketch selections and inputs, and 24,576 physical decodes with both low-bit obstructions inserted. It does not use floating trigonometric estimates to certify the frequency lemma or the reduction.
+
+### Orders on actual paths
+
+Run `python3 -B grouporders_check.py | diff -u grouporders.log -`. It checks valuation normalization including poles, the one-sided case on cyclic pairs of unequal orders and weighted prime budgets. A 1,024-bit test uses exact binomial counts, not Monte Carlo. This checks the local algebra and the square-root obstruction to counting nonzero phases. It does not certify the asymptotic curve bound by enumeration.

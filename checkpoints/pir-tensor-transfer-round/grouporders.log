@@ -1,0 +1,3 @@
+poles [2, 3, 5, 7] one-sided A-integral, B-integral, common [10039, 10039, 26126]
+prime weights, total of maxima, incidence bound [['4/5', '1/5', '3/5', '3/10'], ['1/5', '3/10', '3/10', '1/2']] 11/5 4
+noisy scalar, N, modulus, floor(10^6 error), min off support 1024 256 61 1023
