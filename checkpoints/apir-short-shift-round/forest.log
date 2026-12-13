@@ -1,0 +1,13 @@
+p 1009 width 2 basis 1 support(f=1) 1 subsets with multiplicity 2 low types 1
+p 1009 width 6 basis 2 support(f=1) 3 subsets with multiplicity 112 low types 3
+p 1009 width 10 basis 3 support(f=1) 10 subsets with multiplicity 6048 low types 12
+p 1009 width 14 basis 4 support(f=1) 33 subsets with multiplicity 303616 low types 56
+p 1009 width 18 basis 5 support(f=1) 122 subsets with multiplicity 19367424 low types 301
+p 19 width 2 basis 1 support(f=1) 1 subsets with multiplicity 2 low types 1
+p 19 width 6 basis 2 support(f=1) 3 subsets with multiplicity 112 low types 3
+p 19 width 10 basis 3 support(f=1) 10 subsets with multiplicity 6048 low types 12
+p 19 width 14 basis 4 support(f=1) 32 subsets with multiplicity 301312 low types 56
+p 19 width 18 basis 5 support(f=1) 116 subsets with multiplicity 18462208 low types 301
+labelled p 5 nonzero terms 66 remaining terms 381 actual decodes 128 native 67 width 3 bits dense 159
+labelled p 7 nonzero terms 81 remaining terms 396 actual decodes 128 native 67 width 3 bits dense 189
+labelled p 17 nonzero terms 81 remaining terms 396 actual decodes 128 native 67 width 5 bits dense 275
