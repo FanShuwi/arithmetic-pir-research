@@ -1,0 +1,9 @@
+p 2 first transitions [(1, 783), (2, 189)] total 972
+p,m 2 1 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -1, 0)
+p,m 2 500 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -500, 0)
+p 3 first transitions [(1, 1674), (2, 270)] total 1944
+p,m 3 1 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -1, 0)
+p,m 3 500 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -500, 0)
+p 5 first transitions [(1, 3618), (2, 270)] total 3888
+p,m 5 1 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -1, 0)
+p,m 5 500 fixed (min coeff,at 1) (0, 0) generic (first step,min coeff,at 1) (2, -500, 0)

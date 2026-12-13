@@ -59,6 +59,16 @@ $$
 
 若 $b=1$，每侧至多 $2^u$ 个查询名，完美隐私和相位精确时必有 $N\le u+3$。证明先化到素数幂阶向量，再按循环子群树的分支累计条件熵。高精度近似等式不能直接套用，因为近似单标量已经能模拟任意二元线性读出。四位算例在同一查询图上区分了模四相位与单个二元线性读数。它没有降低普通 PIR 的总通信。
 
+## 进展 8　同时允许两端有任意高的极点
+
+[带赋值的曲线证明](VALUED.md)将 Ragavan v2 引理 11.3 推广到两个本地向量只在**相加后**有界且剩余等于 $e_i$ 的情形。每一步使用新的形式方向以保护整组系数的大小。给出了固定方向会丢根的例子。
+
+若有 $b\ge1$ 个精确相位，每侧至多 $2^u$ 个名字，$\delta$ 为保留的边质量均值，则任取 $k\ge1$，
+$$
+       \delta N\le9\,2^{u/k}(b+k)^3\binom{b+k}k.
+$$
+于是常数个相位仍需幂级上传，内部精度任意。形式 Laurent 级数和固定图上的实数极限也受同一限制。未排除多项式于 $\log N$ 的总通信。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -73,6 +83,7 @@ python3 -B packing.py | diff -u packing.log -
 python3 -B long_check.py | diff -u long_check.log -
 python3 -B cover.py | diff -u cover.log -
 python3 -B circle.py | diff -u circle.log -
+python3 -B valued.py | diff -u valued.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -88,3 +99,5 @@ python3 -B circle.py | diff -u circle.log -
 [cover.py](cover.py) 构造不同次数的有环测试图，穷举随机投影及条件分布，并检查八位方向的不同无序对之和。见[复算日志](cover.log)。
 
 [circle.py](circle.py) 精确验证四位协议、秩、三个素数幂阶小群和高进制近似读出。见[复算日志](circle.log)。
+
+[valued.py](valued.py) 用有理数比较固定与全方向偏导，检验 500 阶极点和三种素数。见[复算日志](valued.log)。
