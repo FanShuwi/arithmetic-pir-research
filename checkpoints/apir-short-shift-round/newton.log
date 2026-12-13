@@ -1,0 +1,6 @@
+Newton operator tests 200
+l=p 3 directions 6 unit checks 8748 separate dense bits 28 whole prime words 17 width 2
+l=p 5 directions 10 unit checks 3000 separate dense bits 69 whole prime words 29 width 3
+l=p 7 directions 14 unit checks 5880 separate dense bits 117 whole prime words 41 width 3
+l=p 11 directions 22 unit checks 14520 separate dense bits 227 whole prime words 65 width 4
+l=2 p=5 outside scaling, exact quadratic checks 100
