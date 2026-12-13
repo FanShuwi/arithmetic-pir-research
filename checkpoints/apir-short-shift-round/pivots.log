@@ -1,0 +1,16 @@
+n c r 3 2 1 U 9 downloads 4 1 binary bits 23 GF8 raw bits 33 GF8 native words 11
+right monomials 7 left pairs 22
+sample x 5 contractions 7 0 record 7
+basis checks 32768 all pads
+coupled coordinate checks 324
+n c r 4 3 1 U 52 downloads 5 1 binary bits 110 GF8 raw bits 122 GF8 native words 42
+right monomials 35 left pairs 86
+sample x 5 contractions 5 2 record 7
+basis checks 12800 sampled pads
+coupled coordinate checks 4992
+n c r 7 3 4 U 364 downloads 99 1 binary bits 828 GF8 raw bits 1028 GF8 native words 344
+right monomials 101 left pairs 2170
+sample x 5 contractions 2 5 record 7
+basis checks 81920 sampled pads
+coupled coordinate checks 489216
+PASS
