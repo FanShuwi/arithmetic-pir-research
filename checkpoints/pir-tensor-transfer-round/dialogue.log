@@ -1,0 +1,5 @@
+{'physical seeds': 11520, 'path probabilities': 393216, 'classical caps': 96, 'nonzero output entries': 577536, 'observables': 96}
+full views per tape agree, correct outputs, all databases and targets
+target-dependent counterfactual masses by role (512, 0)
+max fraction of squared norm outside occupied labels 15303373/15335981
+moment checksum f7b0a5f4bf882a348166f5a6d9c8f687266ce0e91bf6bbcb8b8639a528fbc79e
