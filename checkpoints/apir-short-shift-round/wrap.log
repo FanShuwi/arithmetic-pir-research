@@ -1,0 +1,9 @@
+D m h zero cols rows ranks 3 3 2 0 196 940 194 195
+D m h zero cols rows ranks 3 3 2 1 196 1210 194 195
+D m h zero cols rows ranks 3 5 3 0 15376 92896 15002 15003
+D m h zero cols rows ranks 3 5 3 1 15376 98002 15002 15003
+D m h zero cols rows ranks 4 2 1 0 81 1 1 1
+D m h zero cols rows ranks 4 2 1 1 81 405 79 80
+D m h zero cols rows ranks 3 2 1 1 27 63 25 25
+D m h zero cols rows ranks 3 4 2 1 2475 7467 2195 2195
+F4 evaluations, wrong zero breaks degree on slices 2048 216
