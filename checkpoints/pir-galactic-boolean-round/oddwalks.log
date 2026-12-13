@@ -1,0 +1,16 @@
+majority via consecutive intervals thresholds 2 through 64 by doubling
+dimension pairs mod 7 16129 largest greedy set 2
+dimension pairs mod 8 65025 largest greedy set 3
+literal 3 u,h 62 3 witness 25 shortest 23
+literal 5 u,h 94 3 witness 41 shortest 39
+literal 7 u,h 158 3 witness 57 shortest 55
+literal 17 u,h 366 3 witness 137 shortest 135
+literal 31 u,h 734 3 witness 249 shortest 247
+closed 2 u,h 46 9 witness 17 shortest 11
+closed 3 u,h 110 13 witness 25 shortest 19
+closed 5 u,h 334 21 witness 41 shortest 35
+closed 8 u,h 910 33 witness 65 shortest 59
+closed 12 u,h 2126 49 witness 97 shortest 91
+closed 16 u,h 3854 65 witness 129 shortest 123
+closed 24 u,h 8846 97 witness 193 shortest 187
+signed distances to both alternating words [1, 2, 3, 4, 5, 6, 7, 8]

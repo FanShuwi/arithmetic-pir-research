@@ -340,6 +340,14 @@ $$
 
 若要求**合并同类项前逐项**落入字典，允许任意树高、任意 $2r-1$ 输入的 $r$ 阈值多数门（$r$ 为二的幂），以及长度至多 $2g+1$ 的奇环相邻乘积和门。用 $u,b$ 位的平方闭包字典至多处理 $u b^{3+2g(1+\lfloor\log_{3/2}b\rfloor)}$ 个频率。沿树下降，可取和集合未明显缩小的层迫使一个差集成为子群，余下所有倍增修正可以合并。常数 $g$ 时这条路线不能降阶。先消项再查支撑、任意长奇环不在这一常数结论内。
 
+## 进展 52　不限制奇环长度的公式
+
+[ODDWALKS](ODDWALKS.md) 去掉上一个结果的奇环长度限制，群的指数也任意。仍要求消项前逐项通过支撑测试。若上传与回复取平方闭包字典，则不论公式有多深、多宽，处理 $N$ 个频率需
+$$
+                         \log_2 C\ge\tfrac12 a^2-O(a\log_2 a).
+$$
+沿奇环隔一点移动能遍历全部节点。用叶标签和父值减叶标签两组中心覆盖这条路径，限制整数系数大小。对同色邻边，两端都小时合并两个更小的描述，都大时用小和集的加法维数界结束。分界随层数变动。另给出固定字典的严格分离，即使补全平方共轭，任意深度的多数树加常长奇环仍比允许长奇环弱。这是候选公式的界，不是对一般频率表示或普通 PIR 的界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -403,6 +411,7 @@ python3 -B slots.py | diff -u slots.log -
 python3 -B information.py | diff -u information.log -
 python3 -B closure.py | diff -u closure.log -
 python3 -B voting.py | diff -u voting.log -
+python3 -B oddwalks.py | diff -u oddwalks.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -506,3 +515,5 @@ python3 -B voting.py | diff -u voting.log -
 [closure.py](closure.py) 穷举五组小域的点集与五组消去计数，逐库矩阵迹同闭路法均为 $16643/23328$，见[日志](closure.log)。
 
 [voting.py](voting.py) 检查平方轨道、全部 512 个种子、2,032,128 个基向量读出及小群差集，见[日志](voting.log)。
+
+[oddwalks.py](oddwalks.py) 检查区间构造、81,154 对小集合及长环分离。单层最短环用奇偶双覆盖精确计算，见[日志](oddwalks.log)。
