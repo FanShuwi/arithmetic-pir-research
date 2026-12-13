@@ -1,0 +1,6 @@
+3x6 cutoff=5 scanned=276 rows_seen=336 rank_seen=242 solved=False
+3x6 cutoff=6 scanned=1806 rows_seen=4127 rank_seen=1748 solved=True
+89 orbit seeds agree with grid-36.txt
+4x5 cutoff=4 scanned=88 rows_seen=105 rank_seen=72 solved=False
+4x5 cutoff=5 scanned=1446 rows_seen=2341 rank_seen=1421 solved=True
+129 orbit seeds agree with grid-45.txt

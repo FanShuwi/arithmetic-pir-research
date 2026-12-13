@@ -1,0 +1,15 @@
+one-row binomial identities for t=0..256
+1x4 t=2 r=0 P=15 Q=5 edge-degree=4
+2x6 t=1 r=1 P=105 Q=135 edge-degree=6
+2x10 t=2 r=1 P=7425 Q=19455 edge-degree=10
+3x5 t=0 r=2 P=35 Q=375 edge-degree=5
+3x7 t=0 r=2 P=105 Q=2975 edge-degree=7
+3x7 t=0 r=2 P=105 Q=2975 edge-degree=7
+2x7 t=1 r=1 P=105 Q=371 edge-degree=6
+2x7 checked 512 direct evaluations with sampled masks
+89 seeds -> K=1335
+3x6 t=1 r=1 P=1335 Q=2835 edge-degree=6
+3x6 checked 512 direct evaluations with sampled masks
+129 seeds -> K=1935
+4x5 t=1 r=1 P=3045 Q=5265 edge-degree=5
+4x5 checked 512 direct evaluations with sampled masks
