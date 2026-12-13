@@ -1,0 +1,4 @@
+target basis [84, 85, 86, 92, 98, 102, 114, 140, 266] bijective nonlinear 512
+all addresses, arrays and (u,full) 64512 TV=0,0 error=1/4 bits [(14, 32256), (21, 32256)]
+after 3 exposed bits, maximum densities 3/7 2/3
+tape pairs with zero, positive intersection 2816 11296 leaf pairs on disjoint tapes 101376

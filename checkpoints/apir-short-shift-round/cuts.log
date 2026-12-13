@@ -1,0 +1,5 @@
+independent nonsingular targets (6, 7, 9, 11)
+partial False count 1536 bits [(8, 1536)] max error 0 TV 0 0
+partial True count 1536 bits [(8, 192), (9, 1344)] max error 1/12 TV 0 1/6
+tensor norm histogram [('1/3', 27), ('1/2', 54), ('3/5', 54), ('2/3', 120)]
+tensor tests 31875 covers 20820 frames per tensor 216
