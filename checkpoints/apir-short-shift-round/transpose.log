@@ -1,0 +1,7 @@
+primary all messages, columns and seeds 73728 checks
+swapped sum of equations, LHS mask 0 RHS mask 511
+same answer function True dimensions [9, 8, 9]
+same answer function False dimensions [9, 8, 9]
+determinant pair contraction, columns 2 matrices 10
+determinant pair contraction, columns 4 matrices 162
+determinant pair contraction, columns 8 matrices 39202
