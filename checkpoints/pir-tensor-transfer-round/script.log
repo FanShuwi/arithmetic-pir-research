@@ -1,0 +1,5 @@
+real views equal for every fixed word and all targets on both links
+zero-error seeds by feedback translation 2048 [(0, 1024), (3, 1024)]
+signed crossed kernels reconstructed in both directions 2048
+forced sections by number of pieces [(3, 2048), (4, 2048)]
+both crossed traces 1, forced B factor squared: masked 1, echo 16
