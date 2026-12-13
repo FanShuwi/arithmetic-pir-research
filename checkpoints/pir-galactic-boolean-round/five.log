@@ -1,0 +1,7 @@
+minimum directed cut ranks by size [0, 1, 2, 3, 3, 4, 5, 5, 5, 5, 5, 4, 4, 3, 2, 1, 0]
+retained coordinates [0, 1, 2, 3, 4]
+Rado inequalities 516096 minors including empty 252 nonzero before elimination 36
+smallest outside set used to witness each minor [36, 152, 62, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+F_1009 normalized candidates after orders 0..5 [64, 64, 64, 4, 2, 2]
+directed ranks 1 5 flattening rank 6 bound 6
+SPLIT constants 2097152 68719476736 verified

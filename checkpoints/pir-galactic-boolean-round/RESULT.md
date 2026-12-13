@@ -190,6 +190,14 @@ $$
 
 [精确优化及证书](MIX.md)。允许任意多个二元回复空间及立方体重排，逐目标最佳无错非擦除率等于一个居中真值表平衡线性规划，并给出对偶。用 $(n-1)\times 2n$ 非对称矩阵补一行做局部测量。五位索引的 26,042 个非零模板类中，两台同用一个模板至多 $28/32$，可用 34 位实现。按 $1:2:1:2$ 混合四类可达 $32/32$，零错完美隐私共 40 位，仍高于库长。另给出 $4\times4$ 反例，两份主子式表只差一位，各自加入全部单元素扰动仍不能线性分离该位。
 
+## 进展 28　单系数差的分割定理
+
+[结构证明](MINORS.md)及[协议下界](SPLIT.md)。两张任意非对称行列式表仅在一处系数不同时，任取 $m\ge15$ 个坐标，都有一个两边各至少 $m/3$ 的分割，使外部任意收缩后的重排秩都至多 $\binom{\lfloor2m/3\rfloor+4}4+1$。由五个位置上所有方子式非零将违反四阶主子式判定，推出单方向低秩切割。再递归切片和随机分割。每侧查询名给出至多 $b_A,b_B$ 维的行空间时，存在 $e_i=f+g$ 且选到的两行各是一张行列式表的平均概率至多
+$$
+          \delta_A+\delta_B+4(b_A+b_B)N^{-1/10000}
+$$
+（$n\ge 2^{36}$）。这排除了进展 27 中任意多模板混合的渐近路线。允许两台用不同模板族，未限制一般 PIR。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -226,6 +234,7 @@ python3 -B spin.py | diff -u spin.log -
 g++ -O3 -std=c++17 completions.cpp -o /tmp/pir_gal_comp
 /tmp/pir_gal_comp | diff -u completions.log -
 python3 -B mixcheck.py | diff -u mixcheck.log -
+python3 -B five.py | diff -u five.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -281,3 +290,5 @@ python3 -B mixcheck.py | diff -u mixcheck.log -
 [spin.py](spin.py) 和 [spin.log](spin.log) 涵盖五阶内所有二元对称矩阵、有限空间交维数检验和非对称反例。
 
 [模板穷举](completions.cpp)和[直方图](completions.log)核查前三个尺寸。[有限协议证书](mix5.txt)、[无优化器的核查](mixcheck.py)及[结果](mixcheck.log)核对每个目标和种子下的配对及隐私，并复核扰动反例。
+
+[五个位置的脚本](five.py)和[日志](five.log)逐项验证二元矩阵的消元条件、五阶素域例中的全部非对称边交换、单方向秩例以及显式常数。
