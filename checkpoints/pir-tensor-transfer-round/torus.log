@@ -1,0 +1,5 @@
+adaptive tree m-1 = 50000 total leaves 161 good 123 low-energy first weights [0, 1, 78]
+bad bias positive, binary order <= -62 tested all 237 integer shifts
+p=5, aggregate binary-cell probabilities at 0,1,2 [1, 1, 4]
+mixed factors [3, 4, 5, 2] checked 15360 selected sums, width 154 max error positive and below gamma/64 True
+minimum nonzero initial weight 4, high-digit protocol width 79 physical decodes 24576 both views checked on all 64 databases

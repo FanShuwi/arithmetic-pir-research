@@ -101,3 +101,7 @@ Run `python3 -B thresholds_check.py | diff -u thresholds.log -`. The script chec
 ### Completing dominated matchings
 
 Run `python3 -B matching_check.py | diff -u matching.log -` with Python 3.10 or later. It computes both expansion ratios on 16 bins, tests the failure of four original Hall conditions, constructs perfect matchings with 32 seeds and checks every two-server view. The code checks the packet lemma and a few constants and hitting examples. The general parallel bisection and rounding of arbitrary marginals are paper arguments.
+
+### Adaptive group sketches
+
+Run `python3 -B torus_check.py | diff -u torus.log -` with standard Python. Integer cyclic convolution computes all probabilities up to one common denominator for a branching example with 50,000 independent interfering bits. All nonconstant low-energy first frequencies in the terminal branch have target size below the cutoff. The script checks virtual overlaps of a partition, 15,360 mixed-sketch selections and inputs, and 24,576 physical decodes with both low-bit obstructions inserted. It does not use floating trigonometric estimates to certify the frequency lemma or the reduction.
