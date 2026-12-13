@@ -1,0 +1,16 @@
+word test 2 2 1 rank 1 dual 3 cap 1 full False
+word test 2 3 1 rank 4 dual 4 cap 2 full True
+word test 3 6 1 rank 701 dual 28 cap 2 full False
+word test 3 7 1 rank 2151 dual 36 cap 3 full True
+word test 3 3 2 rank 1 dual 26 cap 2 full False
+word test 3 4 2 rank 9 dual 72 cap 3 full True
+word test 4 5 2 rank 332 dual 692 cap 3 full False
+word test 4 6 2 rank 1928 dual 2168 cap 4 full True
+word test 4 4 3 rank 1 dual 255 cap 3 full False
+word test 4 5 3 rank 16 dual 1008 cap 4 full True
+powers U^0..U^7 have degrees 0,1,1,2,1,2,2,3
+list histogram [(0, 40320), (1, 724816), (2, 1120336), (3, 211680)] Vandermonde dimension 3
+X [2, 1, 5, 3, 7, 6, 4, 0] target 6
+L 3 b5e7e2d37064a51e5ccbadc1fee17f37503c45d573674bc1b -> [2, 3, 6, 7] contract 6
+R 5 b5ece2d370d4a51e57cbadc14ee17f3c503c4565736740c1b -> [7, 1, 7] contract 2
+unit checks 512 raw 199+199+3*(4+3) = 419, padded 141 words = 423 bits

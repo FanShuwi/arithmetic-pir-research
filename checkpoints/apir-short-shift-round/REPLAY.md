@@ -190,3 +190,5 @@ $$
 * [stripes.py](stripes.py) 与 [stripes.log](stripes.log) 为五个二元码上的多列译码多项式，穷举 11,218,096 项。命令为 python3 -B stripes.py。
 
 * [towers.py](towers.py) 与 [towers.log](towers.log) 为嵌套穿孔的两个小码，穷举 21,873,920 项。命令为 python3 -B towers.py。
+
+* [diagonal.py](diagonal.py) 与 [diagonal.log](diagonal.log) 核验十组张量消元、七槽列表和八条记录两端物理查询的 512 项单位库等式。命令为 python3 -B diagonal.py。
