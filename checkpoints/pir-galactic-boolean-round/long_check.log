@@ -1,0 +1,8 @@
+four-bit tables with a nonzero linear structure [(0, 32), (1, 4960)]
+GF(4) tests by elimination steps [(1, 120), (2, 120)] nonbinary evaluation points 978
+straightening equality checks 69120 largest output support 6
+trace interpolation q 4 ranks of slope and constant 2 1
+trace interpolation q 8 ranks of slope and constant 4 3
+trace interpolation q 16 ranks of slope and constant 8 7
+trace interpolation q 32 ranks of slope and constant 16 15
+remainder checks including repeated columns 18720
