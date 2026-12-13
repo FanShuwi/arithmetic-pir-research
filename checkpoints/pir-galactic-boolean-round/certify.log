@@ -1,0 +1,7 @@
+weights multiples of 1/4, sorted cases 1286
+partition n,k 6 1 partitions 15 raw sets 6 checks 6144
+partition n,k 6 2 partitions 10 raw sets 15 checks 5760
+partition n,k 8 3 partitions 35 raw sets 56 checks 114688
+partition n,k 9 2 partitions 280 raw sets 36 checks 1327104
+B-A-B 23040 paths, k 41/16 TV between actual and uniform posterior 1/4
+posterior KL 0.18872188 information 3.18872188 certified suffix sum 271/240 lower 55/57

@@ -154,6 +154,14 @@ $$
 
 反过来，已有短协议给出 $M=2^{u+b}$ 点的 2-闭 2-群、维数至少 $N$ 的正规化子商内初等交换子群，及 $2^{N-\mathrm{rank}\{\beta_i\otimes v_i\}}$ 类正则子群。仅允许正规化同一正则群的代表时，位数至多 $(\log M)^2$。这个区别指出应搜索哪种群。对两层二元剪切，商的相应部分等价于原来的固定平移与固定控制恒等式。尚未从更一般的群得到降阶上界。
 
+## 进展 23　一台回复的证书与另一台的全部交互
+
+[证明、统计参数、取值例](CERTIFICATE.md)。容许两台任意次交错、两边任意非线性。固定一台 B 的带与实际收发记录，考察将原请求串送回时得到同样回复的谓词。在同一份 $s$ 位固定摘要对应的库上，令其真实输入处的分数证书复杂度均值至多 $k$。只需要在一个参考目标上取均值。A 的所有上传下载之和为 $C_A$。零错时有
+$$
+ C_A+s\ge\frac{N-k}{k+1}-N(\zeta_A+\zeta_B).
+$$
+另有含任意平均位错的熵界与带参数界。固定正确优势、足够小的 TV 仍迫使 $(C_A+s+1)(k+1)=\Omega(N)$。B 的强制路径谓词若在摘要切片上有全立方体有界的实近似次数 $d$，固定近似间隔下可取 $k=O(d^2)$。随机划分加同块读取按块发送奇偶值及划分编号，$k^2\log N=o(N)$ 时总通信渐近达到首项。单纯依库重排后查少数原库位不够。对巨型预处理表的一次查找，所需原库位证书仍可能很大。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -183,6 +191,7 @@ python3 -B affine_gate.py | diff -u affine_gate.log -
 python3 -B plane.py | diff -u plane.log -
 python3 -B trace_check.py | diff -u trace_check.log -
 python3 -B orbital.py | diff -u orbital.log -
+python3 -B certify.py | diff -u certify.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -228,3 +237,5 @@ python3 -B orbital.py | diff -u orbital.log -
 [trace_check.py](trace_check.py) 用两种展开比较 1,012 个循环系数，检验普通窗口、2,669 个有符号进位、小参数下的饱和秩与频率支撑。见[日志](trace_check.log)。
 
 [orbital.py](orbital.py) 验证线性群取色、900 组八点候选、小群作用与非线性剪切。见[日志](orbital.log)。另用 [schemes.py](schemes.py) 逐一检查 Lansdown 的 24,678 个方案，[全量日志](schemes.log)及[额外依赖与复现命令](ORBITAL.md#4-testing-all-small-schurian-schemes-in-the-published-census)。
+
+[certify.py](certify.py) 穷举 1,286 组权重、四组分块与 23,040 条交错路径，原对偶分别验分数证书，并区分两种条件分布。见[日志](certify.log)。
