@@ -6,7 +6,7 @@ From this directory run
 bash replay.sh
 ~~~
 
-The finite tests use Python and NumPy. They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the eight optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+The finite tests use Python, NumPy and SymPy (1.14.0 in the exact matrix test). They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the nine optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
 
 ~~~bash
 LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
@@ -157,3 +157,7 @@ Run `python3 -B scales_check.py | diff -u scales.log -`. The finite checks in [t
 ### Induced sets
 
 `python3 -B induced_check.py | diff -u induced.log -` first checks [INDUCED (3)](INDUCED.md) on a grid as Laurent polynomials in $\exp(1/4)$ with rational coefficients, using outward rational enclosures for monotonicity. A second test uses all 216 systems of three permutations on three names and all 49 pairs of nonempty induced subsets with a fixed sign rule, averaging exactly over the eight words. Only the assignment of reply signs may change with the word. On 29 graphs a proper induced pair strictly improves the normalized score over using all sites. On 200 graphs the invalid benchmark of reselecting the subsets separately on each word strictly improves over the best fixed sets. The example does not assume the entropy hypotheses of the transfer or claim that the large-dimension probability estimate is nonvacuous there.
+
+### Readouts on crossed words and comparisons
+
+Run `python3 -B readings_check.py | diff -u readings.log -`. The first example verifies both squared singular-value matrices, exact compatible middle factors, both mean squares and variable state norms in [READINGS (5)](READINGS.md), using SymPy radicals on all four-bit words. Both servers reveal the whole word in this test. The second is a counterexample to indiscriminate normalization without changing the law. A diagonal crossed score $x_i c_X$ has $c_X=1$ on six words and $-1/5$ on ten. Its true mean advantage $1/4$ becomes **negative** after simply normalizing at fixed uniform law. The weighted law restores the sign. These are algebraic checks with signed scores. They do not require a bounded dyadic tape implementing those particular means. The remaining tests check binary intervals at lengths up to 33, both directions in which the opposite letter selects an order, and a full-rank comparison. See [ORDINAL](ORDINAL.md) for the polynomial bound; neither the information inequality nor the lower bound follows by finite enumeration.
