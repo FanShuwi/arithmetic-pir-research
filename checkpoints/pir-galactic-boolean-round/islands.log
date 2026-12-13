@@ -1,0 +1,7 @@
+slice 2 possible 3
+slice 3 impossible 4 spanning sets tested 4 nodes
+slice 4 impossible 491 spanning sets tested 2921 nodes
+determinant 1 width 1 input-coin pairs 4
+determinant 2 width 3 input-coin pairs 32
+determinant 3 width 6 input-coin pairs 512
+determinant 4 width 10 input-coin pairs 16384

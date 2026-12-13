@@ -316,6 +316,12 @@ $$
 
 [STATIONARY](STATIONARY.md) 检验反馈构造。A 自发给一个按库抽样的地址和表值，客户据此问 B 新地址，B 回同表的新值。若每个固定库上每个目标的更新都保持初始地址分布，表值一位、要求零错，则最少地址数恰为 $2^{N-1}$。若各库共用一个初始分布，$N\ge2$ 时精确值是 $2^N-2$。证明分析正交库对上同值与异值事件的交换，取等用删两个位置的奇偶校验表。即便加长标签，若已知起点记录、新地址及目标时下一个标签只有常数种可能，小常数错误和 $1/N$ 以内的平稳偏差仍要求线性通信。没有把平稳性当成普通 PIR 的必要条件。
 
+## 进展 48　库相关的仿射更新，单点表的相交条件与掩码数
+
+[ISLANDS](ISLANDS.md)。A 先发一个随机仿射地址程序和一个输出掩码，用户把 $q+Lt$ 交给 B，取回一位再异或掩码。程序分布和 B 的着色都可按库变化。单点表迫使 $m\ge2n-1$，前提只需 $2N\epsilon+\eta<1$，$\eta$ 为 B 视图的两两 TV。在临界维度，两个异色起点对应的平坦只要相交就必须相互到达。由此作切片图检验。对 $n=1,2,3$，全体真值表所需的最小精确地址位数为 $1,3,6$，对 $n=4$ 在 $8$ 到 $9$ 之间。若地址均匀且更新确定可逆，任意次数 $d\ge2$ 的库都要求着色的 Walsh 系数被 $2^d$ 整除，$m\ge2d-1$。
+
+[SLOTS](SLOTS.md)。新掩码按顺序仿射平移，B 用任意函数作系数、对这些掩码线性时，给出充要的逐步乘法张成条件。奇重量表要求的掩码数为 $N/n+O(n)$，用随机外代数张量和核的计数证明可达。四位地址变量的最小掩码数为四，临界步骤用一个辛二次式同时补齐四个三次项。此时地址九位，按专用格式的实际总通信为四十位。一般显式更新的总通信为 $N+N/n+O(n^2)$，只压短计划也留下约 $N/n$ 位的地址。这一失败不涉及对掩码任意非线性的着色。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -374,6 +380,8 @@ python3 -B pencils.py | diff -u pencils.log -
 python3 -B wordpaths.py | diff -u wordpaths.log -
 python3 -B channel.py | diff -u channel.log -
 python3 -B states.py | diff -u states.log -
+python3 -B islands.py | diff -u islands.log -
+python3 -B slots.py | diff -u slots.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -469,3 +477,5 @@ python3 -B states.py | diff -u states.log -
 [channel.py](channel.py) 核对 400 个条件概率表、两到四方的路径估计和导数、44,800 组偏移与符号校正。见[日志](channel.log)。
 
 [states.py](states.py) 穷举七种表长的全部取等更新、三位库的小码分配和四组交错执行，见[输出](states.log)。
+
+[islands.py](islands.py) 和[日志](islands.log)枚举邻域及差标签，并核对 Ishai–Kushilevitz 的行列式掩码。[slots.py](slots.py) 和[日志](slots.log)核验小尺寸全种子、整份地址边缘、整除性和逐层外积秩。

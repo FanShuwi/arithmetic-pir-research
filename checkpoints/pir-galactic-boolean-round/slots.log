@@ -1,0 +1,11 @@
+slots 2 [3] m 3 C 10 words 16 odd 8 runs 512
+slots 3 [4, 6, 7] m 6 C 23 words 256 odd 128 runs 131072
+slots 4 [5, 8, 10, 11, 15] m 9 C 40 words 17 odd 16 runs 139264
+wedge 5 [4, 3, 2] total 9 dimension lower 5
+wedge 6 [6, 4, 3, 1] total 14 dimension lower 10
+wedge 7 [8, 5, 6, 3, 2] total 24 dimension lower 17
+wedge 8 [8, 8, 9, 8, 4, 1] total 38 dimension lower 31
+wedge 9 [8, 10, 15, 14, 10, 4, 2] total 63 dimension lower 56
+wedge 10 [9, 13, 22, 26, 21, 13, 5, 2] total 111 dimension lower 102
+wedge 11 [11, 16, 30, 43, 42, 30, 16, 6, 2] total 196 dimension lower 185
+wedge 12 [13, 19, 42, 66, 78, 67, 42, 19, 6, 2] total 354 dimension lower 341
