@@ -44,3 +44,8 @@ Hexagon 同时检查无版本号入口、PIR、private information retrieval、l
 
 * [Sidman、Sullivant，math/0611696v3](https://arxiv.org/abs/math/0611696v3) 的定义 1.1、引理 2.2 和极化讨论给出用高阶导数约束齐次式的相关框架。原文在特征零，不能把含 $p!$ 分母的同构用于这里的特征 $p$、次数 $p$。
 * [Ghorbani 等，0709.3144v1](https://arxiv.org/abs/0709.3144v1) 推论 3 的 Wilson 包含矩阵对角形说明若干完整集合上的秩。HOLE 只用到相邻层的两个情形，给出直接容斥证明。加入间隔并按平移合并后的线性方程另作推导。
+
+## 跨一次进位的关联
+
+* [Kühne、Pendavingh、Yashfe，arXiv:2012.07361v1](https://arxiv.org/abs/2012.07361v1) 第 2.2、3.1–3.2 节与图 1、2 给出用射影关联编码运算的 von Staudt 方法。[三维恢复](PLANE.md) 使用其加法思想，把局部环上的唯一性和双服务器的恢复条件另行证明。[Dewar 等，arXiv:2610.01854v1](https://arxiv.org/abs/2610.01854v1) 中的 liftability 针对截断与实现空间，和此处从特征 $p$ 到 $p^2$ 保持既有关联有区别。
+* 对照了 [Gupte–Ragavan，ePrint 2026/1515 的 2026-11-13 存档](https://opencryptology.org/2026/1515/versions/20261113T033218Z.pdf)和上列 arXiv v2。前者 PDF 的 SHA-256 为 `ca199c6a80dccd22e65493e582826dccd8544d57e6bea3b45701864fc8ede31c`。定理 1.2、推论 1.3 和多服务器应用涉及特殊合数与稀疏解码多项式，不能把服务器总数的改善计成这里的三维回复协议或普通两台总位数降阶。

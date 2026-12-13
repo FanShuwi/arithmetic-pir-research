@@ -1,0 +1,12 @@
+prime 3 points 9 directions 6 used lines 8 sum 1
+prime 5 points 12 directions 9 used lines 12 sum 1
+prime 7 points 14 directions 11 used lines 14 sum 1
+prime 11 points 17 directions 14 used lines 17 sum 1
+prime 17 points 18 directions 15 used lines 18 sum 1
+prime 31 points 24 directions 21 used lines 24 sum 1
+prime 127 points 34 directions 31 used lines 34 sum 1
+prime 257 points 30 directions 27 used lines 30 sum 1
+prime 1009 points 43 directions 40 used lines 43 sum 1
+prime 65537 points 54 directions 51 used lines 54 sum 1
+all ternary-query decodes on binary databases: 3359232
+ternary frame subsets by (points, full): [((4, False), 1), ((5, False), 9), ((6, False), 36), ((7, False), 84), ((8, False), 111), ((8, True), 15), ((9, False), 39), ((9, True), 87), ((10, True), 84), ((11, True), 36), ((12, True), 9), ((13, True), 1)]

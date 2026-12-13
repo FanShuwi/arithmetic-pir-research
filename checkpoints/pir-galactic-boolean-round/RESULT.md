@@ -140,6 +140,10 @@ $$
 
 [协议、精确维数与证明](GATE.md)。取秩 $\le u$ 的有理矩阵和模 $p$ 秩 $\le b$ 的系数矩阵，只在系数非零处要求有理条目约分后的分母不含 $p$。这些位置的逐项乘积模 $p$，其他填零，所得秩可作普通 PIR 库长，精度按上传位数计。二元输入 $n$ 位，整数次数至多 $k_0$ 的全字典，恢复系数取余维至多 $r$ 的仿射子空间指示时，最高输出次数恰为存在维数至多 $r$、覆盖半径至多 $k_0$ 的二元线性码的最大长度（截到 $n$）。余维一为 $2k_0+1$。允许每列分别用 $U$ 个任意 Walsh 频率，所有仿射指示的实际秩 $b$，张满时 $bU\ge(3/2)^n/(n+1)$。均非一般 PIR 下界。
 
+## 进展 20　三维恢复与特征提升
+
+[完整证明与加法构造](PLANE.md)。对向量值 $p$ 次齐次形式 $P$ 要求 $\beta_i^\top D_{v_i}P=0$，恢复 $\beta_i^\top P(v_i)$。两维恢复系数时没有超出纯 $p$ 次幂的输出。三维、奇特征、射影点互异且删去 $V$ 任一列不降秩时，所有额外输出都有一次进位的关联证书。若点集含射影标架且 $\operatorname{row}(V^{[p]})=\ker B$，纯幂恰差一维，补齐当且仅当给定点线关联**不能**提升到特征 $p^2$。对每个奇素数用射影加法给出 $O(\log p)$ 点实例。查询仍在域上，三元九点实例四段 $(10,10,5,5)$ 位。族的上传不具竞争力。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -166,6 +170,7 @@ python3 -B polar.py | diff -u polar.log -
 python3 -B reciprocal.py | diff -u reciprocal.log -
 python3 -B twocycles.py | diff -u twocycles.log -
 python3 -B affine_gate.py | diff -u affine_gate.log -
+python3 -B plane.py | diff -u plane.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -205,3 +210,5 @@ python3 -B affine_gate.py | diff -u affine_gate.log -
 [twocycles.py](twocycles.py) 验证八组单位库、前三组全库，穷举 $2\times4$ 上归一的 100,947 组七列。见[日志](twocycles.log)。
 
 [affine_gate.py](affine_gate.py) 用覆盖与有理消元分别复算五位的 36 组维数，并验证八位库的 524,288 次实际解码。见[日志](affine_gate.log)。
+
+[plane.py](plane.py) 对十个素数验算证书，三元 512 组点集比较两种消元，九点协议进行 3,359,232 次解码。见[日志](plane.log)。
