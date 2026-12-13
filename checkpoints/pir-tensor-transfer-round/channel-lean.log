@@ -1,0 +1,2 @@
+'Centered.oldNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Centered.total' depends on axioms: [propext, Classical.choice, Quot.sound]

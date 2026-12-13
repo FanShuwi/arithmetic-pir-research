@@ -1,0 +1,18 @@
+k 2 sites (0, 1) c 1/4 old mass [82158382,82158385)e-8 TV deficit [538413,538416)e-8 centered signed target [5534279,5534282)e-8 realized [5514197,5514200)e-8
+k 2 sites (0, 1) c 1/128 old mass [82158382,82158385)e-8 TV deficit [503,506)e-8 centered signed target [172945,172948)e-8 realized [172944,172947)e-8
+k 2 sites (1, 2) c 1/4 old mass [57785888,57785891)e-8 TV deficit [821113,821116)e-8 centered signed target [-1175621,-1175618)e-8 realized [-1139713,-1139710)e-8
+k 2 sites (1, 2) c 1/128 old mass [57785888,57785891)e-8 TV deficit [779,782)e-8 centered signed target [-36740,-36737)e-8 realized [-36739,-36736)e-8
+k 2 sites (1, 3) c 1/4 old mass [36514836,36514839)e-8 TV deficit [750523,750526)e-8 centered signed target [-3499340,-3499337)e-8 realized [-3469847,-3469844)e-8
+k 2 sites (1, 3) c 1/128 old mass [36514836,36514839)e-8 TV deficit [724,727)e-8 centered signed target [-109356,-109353)e-8 realized [-109355,-109352)e-8
+k 2 sites (3, 4) c 1/4 old mass [-1,2)e-8 TV deficit [-1,2)e-8 centered signed target [-1,2)e-8 realized [-1,2)e-8
+k 2 sites (3, 4) c 1/128 old mass [-1,2)e-8 TV deficit [-1,2)e-8 centered signed target [-1,2)e-8 realized [-1,2)e-8
+k 2 sites (3, 3) c 1/4 old mass [99999999,100000002)e-8 TV deficit [-1,2)e-8 centered signed target [-1,2)e-8 realized [-1,2)e-8
+k 2 sites (3, 3) c 1/128 old mass [99999999,100000002)e-8 TV deficit [-1,2)e-8 centered signed target [-1,2)e-8 realized [-1,2)e-8
+k 3 sites (0, 1, 2) c 1/4 old mass [48700735,48700738)e-8 TV deficit [669325,669328)e-8 centered signed target [-861143,-861140)e-8 realized [-843450,-843447)e-8
+k 3 sites (0, 1, 2) c 1/128 old mass [48700735,48700738)e-8 TV deficit [634,637)e-8 centered signed target [-26912,-26909)e-8 realized [-26912,-26909)e-8
+k 3 sites (0, 2, 3) c 1/4 old mass [22714006,22714009)e-8 TV deficit [597176,597179)e-8 centered signed target [-3075857,-3075854)e-8 realized [-3033181,-3033178)e-8
+k 3 sites (0, 2, 3) c 1/128 old mass [22714006,22714009)e-8 TV deficit [576,579)e-8 centered signed target [-96122,-96119)e-8 realized [-96121,-96118)e-8
+k 3 sites (1, 2, 4) c 1/4 old mass [18992490,18992493)e-8 TV deficit [606806,606809)e-8 centered signed target [1102304,1102307)e-8 realized [1078706,1078709)e-8
+k 3 sites (1, 2, 4) c 1/128 old mass [18992490,18992493)e-8 TV deficit [578,581)e-8 centered signed target [34446,34449)e-8 realized [34445,34448)e-8
+k 3 sites (2, 2, 2) c 1/4 old mass [99999999,100000002)e-8 TV deficit [-1,2)e-8 centered signed target [3124999,3125002)e-8 realized [3124999,3125002)e-8
+k 3 sites (2, 2, 2) c 1/128 old mass [99999999,100000002)e-8 TV deficit [-1,2)e-8 centered signed target [97655,97658)e-8 realized [97655,97658)e-8
