@@ -1,0 +1,7 @@
+balanced plans before, after, bound 81 4 7
+maximal couplings 81
+uniform losses times 144, multiplicities [(12, 138), (14, 72), (15, 624), (16, 324), (18, 2088), (20, 1248), (21, 1680), (22, 72), (24, 1931), (30, 76), (36, 3)]
+optimum with unrestricted second query 1/12
+widths (1, 1, 1, 1) per instance 24 error 1/8 TV 0
+widths (1, 2, 1, 1) per instance 24 error 1/12 TV 0
+balanced functions by nonzero periods [(0, 56), (3, 14)]
