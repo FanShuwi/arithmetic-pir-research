@@ -19,7 +19,7 @@ This result concerns the cost of *communication*, not of finding the best tables
 
 ## 2. Repairing privacy if the output is already correct
 
-This is the main use of interaction. First use deterministic servers, a finite fair user tape of length $b$, and a protocol correct on every seed. At fixed $X$, the entire local view of server $s$ is a deterministic function of its **incoming stream** $w$ of $U_s$ bits. Conversely the server sees this stream. Write $P_{s,i}$ for its law. It is enough that on each side
+This is the main use of interaction. For earlier hidden-guess corrections in conditional disclosure see [Grinko, Lemma 7](https://hexagonmath.org/pdf/2612.00364v1#page=10) and [Bogner–Verduyn Lunel §4.3](https://hexagonmath.org/pdf/2612.01087v1). Here both entire server views have to be fixed at once, each conditional on that server’s own guess. First use deterministic servers, a finite fair user tape of length $b$, and a protocol correct on every seed. At fixed $X$, the entire local view of server $s$ is a deterministic function of its **incoming stream** $w$ of $U_s$ bits. Conversely the server sees this stream. Write $P_{s,i}$ for its law. It is enough that on each side
 $$
              \Lambda_s=\sum_w\max_i P_{s,i}(w)
                          \ \le\ \frac{D}{D-1}.                    \tag{2}

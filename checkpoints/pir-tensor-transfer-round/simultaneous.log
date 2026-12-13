@@ -1,0 +1,5 @@
+union bound exponents including m=0: 24 checks
+fresh positions, integer binomial tails up to k=64: 34 checks
+independent matching fibers, colours 6 vertices per side 4096 largest raw error degree 6 peeling widths [2, 2, 2, 2]
+all words and seeds 1572864 raw errors 393216 remaining 0 edges that fail somewhere 24576
+ordinary powers retain the full parallel bad degree 6

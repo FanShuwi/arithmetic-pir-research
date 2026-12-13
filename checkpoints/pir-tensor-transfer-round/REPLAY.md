@@ -6,7 +6,7 @@ From this directory run
 bash replay.sh
 ~~~
 
-No network, prior checkpoints or optional packages are required for the finite tests. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the six optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
+The finite tests use Python and NumPy. They do not require network access or prior checkpoints. The harness disables bytecode writes, fixes the hash seed, enables Python assertions and compares fresh stdout with the committed logs. It was tested on CPython 3.12.14. For the seven optional local Lean checks, use a prepared Mathlib checkout with Lean 4.19.0 and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`:
 
 ~~~bash
 LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
@@ -119,3 +119,9 @@ Run `python3 -B repair_check.py | diff -u repair.log -`. All probabilities use i
 ### Short shared transcripts and partner lists
 
 Run `python3 -B pathstars_check.py | diff -u pathstars.log -`. The adaptive example has three positions. A gets a uniform bit $a$ and gives the word to the user. B gets $a+X_i$ in binary addition. In the two-arm experiment the **whole** A transcript includes the word, not just $a$. Dropping $I(X;T\mid Y)$ from the upper estimate for the cross-entropy in (5) of [STARS-OF-TRAJECTORIES](STARS-OF-TRAJECTORIES.md) would be false even here. The script compares the entropies by exponentiating by the ticket count with base two, so all comparisons are of exact rational numbers. It also tests the necessity of the word in Section 4 of [BATCH](BATCH.md) on a four-position data array with two rotation bits, using a simpler parity PIR inside. The three data arms in this diagnostic are conditioned to be data requests. All one-arm marginals, including the two requests for bits of the rotation, are checked separately. The last two checks are the binary mask construction at $v=2$ and the dot product at $(p,d)=(3,2)$. None of these small instances is an improvement in communication.
+
+### Simultaneous exact correction
+
+Run `python3 -B simultaneous_check.py | diff -u simultaneous.log -`. The script checks exponents and exact binomial tails, then uses six labels, four slots and six coordinates, with one distinct selected coordinate per label. These small parameters test the mechanism directly by peeling, outside the asymptotic sufficient conditions of [SIMULTANEOUS](SIMULTANEOUS.md). Each of the 24,576 matching edges fails for at least one word, with 393,216 failures among 1,572,864 tests of actual triples of word, target and seed. The worst raw degree is six. The peeling width for each of the four possible failure graphs is two. After correction there are no failures. The last check illustrates the problem with naive direct powers, using the same failing slot for all labels and identity matchings.
+
+[Peel.lean](Peel.lean) proves `ShortPaths.assign`. If every simple path has at most $r$ vertices and any nonempty set $S$ of at most $2r$ vertices spans fewer than $4|S|$ edges, each edge of a finite induced multigraph can be assigned to one of its endpoints with at most 15 assignments per vertex. See [the axiom report](peel-lean.log). This includes the graph separation, incidence bound and induction, not the probabilistic existence of a lift, the PIR conversion, cost estimates or computations on the toy protocol.

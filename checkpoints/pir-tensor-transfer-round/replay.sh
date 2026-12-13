@@ -21,7 +21,7 @@ for name in carry *_check.py; do
 done
 if [[ -n "${LEAN_PROJECT:-}" ]]; then
   project=$(cd "$LEAN_PROJECT" && pwd -P)
-  for name in Align Carry Forest HalfCube Partition Repair; do
+  for name in Align Carry Forest HalfCube Partition Repair Peel; do
     echo "Checking $name.lean"
     label=$(printf '%s' "$name" | tr '[:upper:]' '[:lower:]')
     (cd "$project" && "${LAKE:-lake}" env lean "$HERE/$name.lean") > "$tmp/$label-lean.log" || { cat "$tmp/$label-lean.log"; exit 1; }
