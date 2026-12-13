@@ -1,0 +1,20 @@
+width,r,s,p 12 2 2 13 forests 379
+YES after 242 support 84 subsets 55072 digest 82f65213b3ea9f3286126668ab895a0b027a75bde64b06f8f82e73a48717b91d
+messages [79, 79, 79, 79] dense 1172 padded elements 316 width 4
+dense target 0 contractions 6 5 record 1
+dense target 19 contractions 10 10 record 0
+dense target 310 contractions 2 0 record 2
+dense target 2026 contractions 9 4 record 5
+dense target 4095 contractions 0 8 record 5
+width,r,s,p 16 2 4 1009 forests 3897
+YES after 943 support 284 subsets 2102656 digest e6372f3a175db987c8c53edea58a2b494a0647826c78ad8e3d2b19bcf26eb562
+messages [137, 137, 137, 2517] dense 29221 padded elements 2928 width 10
+width,r,s,p 14 2 2 1009 forests 1199
+NO forest rank 1171 columns 2677
+NO adding cycle 2 new inputs 7405 rank 8550 columns 23175
+NO adding cycle 3 new inputs 2897 rank 11445 columns 31196
+NO adding cycle 4 new inputs 1592 rank 13037 columns 35777
+NO adding cycle 5 new inputs 557 rank 13594 columns 37602
+NO adding cycle 6 new inputs 169 rank 13763 columns 38278
+NO adding cycle 7 new inputs 29 rank 13792 columns 38430
+NO adding cycle 8 new inputs 4 rank 13796 columns 38454
