@@ -1,0 +1,9 @@
+w 9 query orbit representatives [3, 9, 17] controls [1, 3, 5, 9, 17] table degree 4
+representatives 51 terms L R 459 459 masks 27 widths 37 37 46 46 total 166
+GF(512) protocol tests 7
+w 9 query orbit representatives [1, 9, 17] controls [1, 3, 5, 9, 17] table degree 5
+representatives 117 terms L R 1053 1053 masks 27 widths 28 28 46 46 total 148
+GF(512) protocol tests 7
+w 9 query orbit representatives [1, 3, 5, 7, 9, 11, 13, 19, 21, 25, 37] controls [1] table degree 4
+representatives 3543 terms L R 32013 31887 masks 99 widths 109 109 10 10 total 238
+GF(512) protocol tests 4

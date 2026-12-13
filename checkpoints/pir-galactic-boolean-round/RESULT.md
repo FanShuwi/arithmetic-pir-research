@@ -204,6 +204,10 @@ $$
 
 若每个 $A_i$ 秩至多一，常数优势、小泄漏且 $b,c_B=N^{o(1)}$，则 $r\ge N^{0.00179}$（充分大时）。若只限每项 $\sum_i\operatorname{rank} A_i\le kn$，固定 $k$ 仍有 $br(c_B+1)\ge 2^{\Omega_k(n)}$。甚至 $k\le c\log n/\log\log n,\ c<1/2$ 时，对每个 $0<\rho<1-2c$ 右边可取 $2^{\Omega(n^\rho)}$。这覆盖标签函数由小分支程序生成的情形。$b$ 是底层测量数，若实际回复经压缩，不直接当作通信。
 
+## 进展 30　两个低次因子与指数子集判据
+
+[群代数分解](FACTOR.md)和[指数化、六位否证、九位协议](SINGER.md)。对完整掩码、两边可依赖匹配位的布尔平移恒等式，不可解等价于 $\prod_B(1+z_B x^B)$ 在 $z_B^2=0$ 下可拆成两个指定次数的增广一因子。乘法群平均把对称次数上限的检验化为按模 $2^w-1$ 子集和挑列的二元消元。查询次数二、两端匹配次数一的精确极限为五个位置，否证不限掩码次数。九位索引三例均零错、完美隐私。二次方向配二次系数的两例，从四次掩码放宽到五次，实发从 $(37,37,46,46)$ 变为 $(28,28,46,46)$。三次方向配一次系数的一例共 238 位。均无渐近改进。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -242,6 +246,9 @@ g++ -O3 -std=c++17 completions.cpp -o /tmp/pir_gal_comp
 python3 -B mixcheck.py | diff -u mixcheck.log -
 python3 -B five.py | diff -u five.log -
 python3 -B ball.py | diff -u ball.log -
+g++ -std=c++17 -O3 six.cpp -o /tmp/pir_gal_six
+/tmp/pir_gal_six | diff -u six.log -
+python3 -B singer.py | diff -u singer.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -301,3 +308,5 @@ python3 -B ball.py | diff -u ball.log -
 [五个位置的脚本](five.py)和[日志](five.log)逐项验证二元矩阵的消元条件、五阶素域例中的全部非对称边交换、单方向秩例以及显式常数。
 
 [球面检验](ball.py)及[结果](ball.log)核对一次读取与二次读取的秩差别、两个指数的整数比较和不均匀读取的 330 个分割。
+
+[六位否证生成与独立核查](six.cpp)、[输出](six.log)覆盖全部 2,097,152 个子集。[九位正证书生成与核查](singer.py)、[输出](singer.log)另含完整的 $\mathbb F_{512}$ 传输测试。
