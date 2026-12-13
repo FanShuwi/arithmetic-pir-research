@@ -176,3 +176,7 @@ $$
 [sparse.py](sparse.py) 调用 [find_matrices.py](find_matrices.py) 的可禁用格子参数，先核最小有向表，再编译成只读本端查询的实际指令。四位地址查遍全部种子，五至八位逐目标抽一份种子并核所有单位库。见[日志](sparse.log)和[证明](SPARSE.md)。
 
 [pencil.py](pencil.py) 直接解向量插值方程并抽查秩公式，对全部 4,096 组零点为零的四元域 $2\times2$ 矩阵族与全部 4,096 组八元域线性 $2\times2$ 矩阵族检验转置和二元中心的交维数和。五例另逐项检查完整 Hasse 插值、局部求值与次数。见[日志](pencil.log)和[证明](PENCIL.md)。
+
+[layers.py](layers.py) 检验五个特征的层矩阵和二项式，另在二、三、五元域把受限或不受限的两份本地函数都直接求秩，与[导数判据](LAYERS.md)核对，见[日志](layers.log)。[one_more.py](one_more.py) 在两组参数逐目标逐种子核验所有单位库，另核实三位字的两份实传答案，见[实例](ONE-MORE.md)与[日志](one_more.log)。
+
+[residues.py](residues.py) 在两个乘法子群上遍历短一字的不同列表，给出两个实际域的最小总字数，并逐种子计算两份查询和下行记录。见[说明](RESIDUES.md)与[日志](residues.log)。

@@ -1,0 +1,53 @@
+m,d 17 8
+excluded lengths 1 4 representative tests 2380
+excluded lengths 2 3 representative tests 1360
+minimum total 6 achieved by (0, 1, 3) on both sides
+0 P,Q exponent bitsets 0x1 0x0
+1 P,Q exponent bitsets 0x1 0x0
+2 P,Q exponent bitsets 0x4 0x4
+3 P,Q exponent bitsets 0x1 0x0
+4 P,Q exponent bitsets 0x10 0x10
+5 P,Q exponent bitsets 0x10 0x10
+6 P,Q exponent bitsets 0x68 0x68
+7 P,Q exponent bitsets 0x10 0x10
+8 P,Q exponent bitsets 0x100 0x100
+9 P,Q exponent bitsets 0x100000000000000000000000000000000 0x100000000000000000000000000000000
+10 P,Q exponent bitsets 0x100000000000000000000000000000000 0x100000000000000000000000000000000
+11 P,Q exponent bitsets 0x100 0x100
+12 P,Q exponent bitsets 0x100000000000000000000000000000000 0x100000000000000000000000000000000
+13 P,Q exponent bitsets 0x10000000000000000 0x10000000000000000
+14 P,Q exponent bitsets 0x10000000000000000 0x10000000000000000
+15 P,Q exponent bitsets 0x100000000 0x100000000
+16 P,Q exponent bitsets 0x10000 0x10000
+field modulus 0x11b generator 8 targets*masks 4352
+last queries 255 23 answers (132, 250, 39) (75, 124, 162) contractions 13 186 record 183
+word width 8 words 8 bits 64
+m,d 21 6
+excluded lengths 1 6 representative tests 54264
+excluded lengths 2 5 representative tests 61047
+excluded lengths 3 4 representative tests 95760
+minimum total 8 achieved by (0, 1, 3, 15) on both sides
+0 P,Q exponent bitsets 0x1 0x0
+1 P,Q exponent bitsets 0x1 0x0
+2 P,Q exponent bitsets 0x4 0x4
+3 P,Q exponent bitsets 0x1 0x0
+4 P,Q exponent bitsets 0x10 0x10
+5 P,Q exponent bitsets 0x10 0x10
+6 P,Q exponent bitsets 0x68 0x68
+7 P,Q exponent bitsets 0x10 0x10
+8 P,Q exponent bitsets 0x100 0x100
+9 P,Q exponent bitsets 0x100 0x100
+10 P,Q exponent bitsets 0x10000 0x10000
+11 P,Q exponent bitsets 0x100000000 0x100000000
+12 P,Q exponent bitsets 0x100000000 0x100000000
+13 P,Q exponent bitsets 0x10400000400 0x10400000400
+14 P,Q exponent bitsets 0x100000000 0x100000000
+15 P,Q exponent bitsets 0x1 0x0
+16 P,Q exponent bitsets 0x10000 0x10000
+17 P,Q exponent bitsets 0x10000 0x10000
+18 P,Q exponent bitsets 0x60008 0x60008
+19 P,Q exponent bitsets 0x10000 0x10000
+20 P,Q exponent bitsets 0x120020 0x120020
+field modulus 0x43 generator 3 targets*masks 1344
+last queries 63 1 answers (61, 49, 52, 58) (36, 17, 33, 42) contractions 50 1 record 51
+word width 6 words 10 bits 60
