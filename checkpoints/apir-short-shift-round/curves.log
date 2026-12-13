@@ -1,0 +1,6 @@
+GF8 [7, 6, 1, 5, 0, 4, 2, 3] target 3 exponent 2 masks 157 149 answers 6 2 inv 6 parts 2 7
+nonlinear tests 1579008 nominal TV=0,0 error=0 raw 26 native 10
+fault TV 1/16 1/32 error 1/32 raw 34 native 12
+curve GF4096 checks 28665 one pole error 1/4096 cleared monomials 756 terms 25253 cube rank 32
+trace combinations GF(2^64) 60 unsafe [2, 3, 4, 5, 6, 7, 8, 9, 29, 30, 31, 32, 33, 34, 35, 36, 56, 57, 58, 59, 60, 61, 62, 63] safe 40
+512-bit label u 65536 widths 33 18 22 F 142 h 12769 M_i at least 12740

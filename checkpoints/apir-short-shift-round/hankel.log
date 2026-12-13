@@ -1,0 +1,13 @@
+field 16 h,b 4 1 one-step minors 384 repeated 16 rank 4
+field 16 h,b 5 2 one-step minors 960 repeated 100 rank 10
+field 16 h,b 6 3 one-step minors 1920 repeated 400 rank 20
+field 16 h,b 7 4 one-step minors 3360 repeated 1225 rank 35
+field 11 h,b 4 1 one-step minors 264 repeated 16 rank 4
+field 11 h,b 5 2 one-step minors 660 repeated 100 rank 10
+field 11 h,b 6 3 one-step minors 1320 repeated 400 rank 20
+field 11 h,b 7 4 one-step minors 2310 repeated 1225 rank 35
+prune instances 4374 drops 42 nonempty 4374 greedy first basis fails 6
+small interactive full grid 1216 changes 124 TV 0 0 error 0
+N 120 samples 357120 D,A [(4, 8), (1, 3)] threshold 99 required 20 wire L 120 2 R 120 1 total 243
+private tapes executions 6144 rectangles 768 local conditional laws 64 256 TV 0 0
+integer choices verified 7109
