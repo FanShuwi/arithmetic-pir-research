@@ -188,3 +188,5 @@ $$
 [rays.py](rays.py) 按原文核九组基和 54 个不同平面，检查两份比特查询与实际下行的共轭打包，并枚举 59,049 个二层选择的前三阶重数。见[说明](RAYS.md)与[日志](rays.log)。
 
 * [stripes.py](stripes.py) 与 [stripes.log](stripes.log) 为五个二元码上的多列译码多项式，穷举 11,218,096 项。命令为 python3 -B stripes.py。
+
+* [towers.py](towers.py) 与 [towers.log](towers.log) 为嵌套穿孔的两个小码，穷举 21,873,920 项。命令为 python3 -B towers.py。
