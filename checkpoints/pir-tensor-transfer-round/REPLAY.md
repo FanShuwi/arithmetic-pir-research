@@ -30,3 +30,7 @@ LEAN_PROJECT=/path/to/mathlib LAKE=lake bash replay.sh
 ## Independent modulation check
 
 The later [spectral test](MODULATE.md) has an independent script. Run `node modulate.mjs | diff -u modulate.log -` with Node available. The original finite check ran the same ECMAScript functions in V8 with output captured in memory. This check is outside the Python and Lean harness.
+
+## Formal split and repeated labels
+
+Run `node formal.mjs | diff -u formal.log -`. The archived [script](formal.mjs) ran in the ECMAScript V8 environment with the [recorded output](formal.log). On $\mathbb F_{64}$ with $x^6+x+1$ it expands $(Y+Z)^{63}$ at $Z=Y+t$ in two ways, putting terms with at most two exponent digits in $Z$ on the first side. This gives caps 2 and 3, attaining equality in [the digit bound](FORMAL-SPLIT.md) (4) for $S=1$. It checks all 4,096 pairs and separately all 4,096 label and split choices, including 3,906 formal choices that are not physical masks. It also checks a nondiagonal basis change over the extension, all its translation entries, and the power ranks on two small examples. The [repeated-label graph](REPETITION.md) test checks local two-wise independence and the affine projection on the three-dimensional flat for $k=2$. The threshold arithmetic checks a few boundary constants at $k=12$. The general inequalities use proofs on paper, including the covariance and graph descent.
