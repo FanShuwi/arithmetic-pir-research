@@ -136,6 +136,10 @@ $$
 
 [行列式界、证明和构造](TWOCYCLES.md)。精确、全种子、固定线性恢复系数，提升列 $(\alpha_i,T^{v_i}\beta_i)$ 到二元幂级数环。分式秩 $d$，非零最大阶子式的最小消失阶 $\nu$，则 $N\le d+\nu$。两边共用系数且在某个平移处已张满时，任意循环长度都有 $N\le3b$。去掉张满条件，二元 $N=4b-1$，$H=2^{\lceil\log_2 b\rceil}$，四段为 $(2\log_2(2H),2\log_2(2H),b,b)$，零错、完美隐私。$H=b$ 时取到行列式界，$b=2$ 时七个目标对共用系数最优。总通信仍为线性。
 
+## 进展 19　按仿射集合限制进位
+
+[协议、精确维数与证明](GATE.md)。取秩 $\le u$ 的有理矩阵和模 $p$ 秩 $\le b$ 的系数矩阵，只在系数非零处要求有理条目约分后的分母不含 $p$。这些位置的逐项乘积模 $p$，其他填零，所得秩可作普通 PIR 库长，精度按上传位数计。二元输入 $n$ 位，整数次数至多 $k_0$ 的全字典，恢复系数取余维至多 $r$ 的仿射子空间指示时，最高输出次数恰为存在维数至多 $r$、覆盖半径至多 $k_0$ 的二元线性码的最大长度（截到 $n$）。余维一为 $2k_0+1$。允许每列分别用 $U$ 个任意 Walsh 频率，所有仿射指示的实际秩 $b$，张满时 $bU\ge(3/2)^n/(n+1)$。均非一般 PIR 下界。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -161,6 +165,7 @@ python3 -B product_rank.py | diff -u product_rank.log -
 python3 -B polar.py | diff -u polar.log -
 python3 -B reciprocal.py | diff -u reciprocal.log -
 python3 -B twocycles.py | diff -u twocycles.log -
+python3 -B affine_gate.py | diff -u affine_gate.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -198,3 +203,5 @@ python3 -B twocycles.py | diff -u twocycles.log -
 [reciprocal.py](reciprocal.py) 检查商环中的全部候选团、乘积展开和 30,720 次域上协议解码。见[日志](reciprocal.log)。
 
 [twocycles.py](twocycles.py) 验证八组单位库、前三组全库，穷举 $2\times4$ 上归一的 100,947 组七列。见[日志](twocycles.log)。
+
+[affine_gate.py](affine_gate.py) 用覆盖与有理消元分别复算五位的 36 组维数，并验证八位库的 524,288 次实际解码。见[日志](affine_gate.log)。

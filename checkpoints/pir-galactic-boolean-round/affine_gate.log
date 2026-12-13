@@ -1,0 +1,9 @@
+linear subspaces tested at each length: [1, 2, 5, 16, 67, 374]
+k = 0 saturation ranks by r: [1, 6, 16, 26, 31, 32]
+k = 1 saturation ranks by r: [6, 26, 31, 32, 32, 32]
+k = 2 saturation ranks by r: [16, 32, 32, 32, 32, 32]
+k = 3 saturation ranks by r: [26, 32, 32, 32, 32, 32]
+k = 4 saturation ranks by r: [31, 32, 32, 32, 32, 32]
+k = 5 saturation ranks by r: [32, 32, 32, 32, 32, 32]
+parity-class binomials through k = 19 verified
+8-bit protocol, all database/target/seed checks: 524288
