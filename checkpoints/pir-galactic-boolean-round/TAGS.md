@@ -137,7 +137,7 @@ $$
 $$
 At the zero endpoint take limits. The derivative in $s$ in the interior is $\log_2((1-s+\rho)/s)$, so the maximum is at $(1+\rho)/2$. The table costs exponent $H(\rho)$ on this range, and one for $\rho\ge1/2$. Since $g$ decreases and $H$ increases up to $1/2$, the minimum in (3) is $H(\rho_*)$ for the unique root $g(\rho_*)=H(\rho_*)$, $\rho_*=0.1280902450\ldots$. The subsequence argument for arbitrary integers $r$ uses compactness of $[0,1]$.
 
-**A different cost if the cycle must run over the whole support.** Require for each support of size $k>r$ one cyclic order with all its length-$h$ intervals in the dictionary, $h=k-r$. The truncation argument in [WORDS `3](WORDS.md) then gives (1). For $0<\rho<1/2$ the best upload exponent under this requirement is
+**A different cost if the cycle must run over the whole support.** Require for each support of size $k>r$ one cyclic order with all its length-$h$ intervals in the dictionary, $h=k-r$. The truncation argument in [WORDS §3](WORDS.md) then gives (1). For $0<\rho<1/2$ the best upload exponent under this requirement is
 $$
                       g_0(\rho)=\max_{\rho\le s\le1}
                                          (1-\rho/s)H(s).            \tag{8}

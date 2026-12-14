@@ -13,7 +13,7 @@ $$
 $$
 这个数在二元域上精确，任意特征二的域也能取到。
 
-特别地，若一次能动两个位置，必须有 $2^m-1$ 个方向。对一般 $h$，相比公开分支 [SUPPORT `1–3](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/SUPPORT.md) 的逐组合并，固定 $h$ 时 $\log M$ 的保证从 $\Omega_h(m^{\log_{h+1}2})$ 提高到至少 $m/h-1$（$m\ge h$），而且对可变 $h$ 给出整数下界。该文 `2 已给出矩阵频率所需的最高项补全条件。本文处理这些补全反复发生时的方向总数。
+特别地，若一次能动两个位置，必须有 $2^m-1$ 个方向。对一般 $h$，相比公开分支 [SUPPORT §1–3](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/SUPPORT.md) 的逐组合并，固定 $h$ 时 $\log M$ 的保证从 $\Omega_h(m^{\log_{h+1}2})$ 提高到至少 $m/h-1$（$m\ge h$），而且对可变 $h$ 给出整数下界。该文 §2 已给出矩阵频率所需的最高项补全条件。本文处理这些补全反复发生时的方向总数。
 
 ## 1. 与已知独立平坦集定理的关系
 
@@ -67,6 +67,6 @@ $$
              C\ge2F(r,h)(q^l-1),\quad
              \log_2 C\ge 2\sqrt{\log_2 N/h}-1 .
 $$
-这些计费包括两份上传，正向完整协议的两份回复、逐种子正确性、全视图隐私和本地成本见 [TOP-FREQUENCY `5](TOP-FREQUENCY.md)。没有给出该模型下匹配 (2) 的上界。
+这些计费包括两份上传，正向完整协议的两份回复、逐种子正确性、全视图隐私和本地成本见 [TOP-FREQUENCY §5](TOP-FREQUENCY.md)。没有给出该模型下匹配 (2) 的上界。
 
 稀疏双表、压缩后的上传、双侧目标系数、只在地址子集上正确、允许少量坏掩码等情形不可直接使用 (2)。[程序](basefamily.py) 和 [日志](basefamily.log) 通过反复剔除没有局部补全的基，核查小空间中的精确极值和第 1 节的反例。

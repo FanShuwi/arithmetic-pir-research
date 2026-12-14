@@ -406,6 +406,12 @@ $$
 
 这加强公开分支 [SUPPORT](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/SUPPORT.md) 中秩一平移、秩至多 $h$ 的原端权重的方向数界。若在整个矩阵群上取任意库，每台上传完整的所选掩码，原端按完整低秩表实际回复，允许 $h$、标签域和回复特征一起变，仍有 $\log_2 C\ge\sqrt{\log_2 N}$。最后这个位数推论不可直接移给双侧稀疏表。
 
+## 进展 63　矩阵低秩观测的最短关系
+
+[逐维计数与有限证明](RANK-TRADES.md)考虑 $q$ 元矩阵上的非零权重，要求所有秩小于 $m$ 的 Fourier 系数消失。系数域特征不整除 $q$ 即可。$m\ge2$ 时支撑至少 $2(q+1)\prod_{j=2}^{m-1}(q^j+2)$。二阶用范数为一的两组映射取等。三阶二元的最小支撑精确为 40，可在递推中再替换掉 36。特别地实数双线性形式图 $\mathrm{Bil}_2(3,3)$ 的 $-7$ 本征函数的最小支撑为 40。两套整数枚举和一份可独立使用的正负名单均附后，文献对照见正文。
+
+在 [SHORT-SUMS](SHORT-SUMS.md) 的单端一位模型，若位移是若干二元矩阵秩至多二的输入或输出投影各自任意函数的交换群和，另一端下载至少 $\Omega(N^{1/20})$ 位。这里要求两边矩阵维数至少三、全群地址、逐库逐址错误及各台完整视图 TV 至多 $N^{-2}$，保留任意非线性解码。40 表示支撑个数，只在这项推论中换算为通信限制。
+
 ## 复现
 
 本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
@@ -481,6 +487,9 @@ python3 -B lineentropy.py | diff -u lineentropy.log -
 python3 -B moments.py | diff -u moments.log -
 python3 -B topfrequency.py | diff -u topfrequency.log -
 python3 -B basefamily.py | diff -u basefamily.log -
+python3 -B ranktrades.py | diff -u ranktrades.log -
+g++ -std=c++17 -O3 tradefull.cpp -o /tmp/pir_gal_tradefull
+/tmp/pir_gal_tradefull | diff -u tradefull.log -
 ~~~
 
 [脚本](readout.py)的精确算例和[输出](readout.log)只核验有限表、读出恒等式和整数估计，不用于推断一般结论。
@@ -606,3 +615,5 @@ python3 -B basefamily.py | diff -u basefamily.log -
 [topfrequency.py](topfrequency.py) 核对 28 阶整数逆式、全部 512 个小矩阵的形式展开、两掩码全址真实收发及循环区间中远隔两项的唯一分解。
 
 [basefamily.py](basefamily.py) 验证递推式，以删除不能换基的候选基作小规模穷举，并检查独立平坦集反例。
+
+[ranktrades.py](ranktrades.py) 检查 3,232 组轨道代表并打印最小关系的两个名单。[tradefull.cpp](tradefull.cpp) 用不同归约检查 2,458,624 组容许集合。两套都用逐组删除和整数赋号。

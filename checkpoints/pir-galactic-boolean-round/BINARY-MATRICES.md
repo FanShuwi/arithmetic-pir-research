@@ -9,7 +9,7 @@
 | $p=3$ | $\operatorname{rank}_2 t\le3$ |
 | $p\ge5$ | $\operatorname{rank}_2 t\le2$ |
 
-必要性对任意删减的两个字典仍成立，只要保留原端常数。两端回复函数可以任意非线性。正向三次构造是公开分支 [TERNARY `1–2](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/TERNARY.md) 中的 28 基求和。这里证明为何换成更大奇素数后，**同一二元矩阵字典连秩三都不能保留**。不能把标签域与回复域混同。
+必要性对任意删减的两个字典仍成立，只要保留原端常数。两端回复函数可以任意非线性。正向三次构造是公开分支 [TERNARY §1–2](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/TERNARY.md) 中的 28 基求和。这里证明为何换成更大奇素数后，**同一二元矩阵字典连秩三都不能保留**。不能把标签域与回复域混同。
 
 ## 1. 切出三项
 
@@ -53,7 +53,7 @@ $$
 $$
 全平移得到 $28\chi_t=\chi_t$。保留一个 $Y$ 时，另两项的字符乘积已由该投影决定，恰出现三次。保留两个或三个 $Y$ 时频率在 $H$。这也证明删减字典时，能取到一个秩三频率就要求移位字典含该频率的全部三项最短分解中的所有标签。
 
-满字典 $s=1+(2^r-1)(2^b-1)$，取 $K=\mathbb F_p$。可承载的独立记录数依 [TOP-FREQUENCY `5](TOP-FREQUENCY.md) 的选行办法为
+满字典 $s=1+(2^r-1)(2^b-1)$，取 $K=\mathbb F_p$。可承载的独立记录数依 [TOP-FREQUENCY §5](TOP-FREQUENCY.md) 的选行办法为
 $$
  |T|=\sum_{j=0}^{\min(r,b,c)}
         \prod_{i=0}^{j-1}\frac{(2^r-2^i)(2^b-2^i)}{2^j-2^i},

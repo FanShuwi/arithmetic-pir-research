@@ -1,0 +1,6 @@
+direction orbits 79 filters 3232
+surviving set sizes and counts [(0, 3207), (40, 1), (48, 24)]
+plus  228 239 245 254 273 285 307 319 339 350 372 377 407 409 421 427 468 475 481 494
+minus 229 238 244 255 279 283 309 313 340 345 371 382 403 413 417 431 465 478 484 491
+absolute Walsh sums at invertible matrices [(0, 88), (16, 80)]
+21 plane tests and 512 adjacency equations passed
