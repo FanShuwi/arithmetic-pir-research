@@ -1,0 +1,3 @@
+anchor evaluations: 3592 chosen: 4880 skipped: 10052 nonzero products among skips: 1582
+affine answers with internal cancellations: 8
+distinct-anchor failure for a nonlinear response: verified
