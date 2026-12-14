@@ -1,0 +1,4 @@
+F_2 N=8: cases=524288 omitted-feedback errors=262144
+F_3 N=4: cases=26244 omitted-feedback errors=17496
+F_5 N=2: cases=1250 omitted-feedback errors=1000
+private tapes: executions=24576 conditional rectangles=6144
