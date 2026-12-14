@@ -1,0 +1,4 @@
+integer correction pairs: 1600
+projected edges: 128 all decompositions: 256 unlocked alternative lifts: 128
+ranks of disjoint-block prefix projections: 2 4 8
+prefix collision tests: 480
