@@ -1,0 +1,5 @@
+r, bins, min slack, min normalized penalty 1024 17 27.152 3.573
+r, bins, min slack, min normalized penalty 4096 17 29.397 4.589
+r, bins, min slack, min normalized penalty 16384 17 37.321 5.136
+r, bins, min slack, min normalized penalty 65536 17 42.562 5.414
+one fewer layer, tests and max loss/log r 136 1.26
