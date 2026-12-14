@@ -16,7 +16,7 @@ $$
          \ \ge\ 2N-w_0-d-2H-(t+H)H-\binom H2 .}                  \tag{1}
 $$
 
-* $H=0$ 时 $S\ge 2N-w_0-d$。尤其 $2m=N,W=0$ 时，加减门至少 $3N/2-d$，总门数至少 $2N-d$，均由[成对点乘](PRODUCTS.md)达到。这里只对该乘法条件断言门数紧。
+* $H=0$ 时 $S\ge 2N-w_0-d$。尤其 $2m=N,W=0$ 时，加减门至少 $3N/2-d$，总门数至少 $2N-d$，均由[成对点乘](PRODUCTS.md)达到。关于 $2m=N,W=0$ 时的通信曲线和取等参数，见[任意特征版本](CHAR2.md)。
 * 若 $H=O(1)$，$S\le 2N-B$，则 $C=\Omega(\max(\sqrt N,B))$。对于固定 $\delta>0$，若 $S\le(2-\delta)N$ 且 $H=o(\sqrt N)$，则
 $$
                     C=\Omega_\delta\left(\frac{N}{1+H}\right).
