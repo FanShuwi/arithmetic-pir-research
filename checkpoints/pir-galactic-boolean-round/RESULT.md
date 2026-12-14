@@ -1,6 +1,8 @@
 # 任意真值表的双服务器随机局部求值
 
-2026-12-13。研究笔记，未作独立同行复核或首创性判断。起点 [5894c4c](https://github.com/FanShuwi/arithmetic-pir-research/tree/5894c4c814b0f8c7cf53c945e4af7aaafb71f099/checkpoints)。两台不通信，各有同一个 $N$ 位库，客户端没有与库相关的初始提示。对每库每索引计错，每台看固定库上的完整视图。通信计两边所有上传和下载，$n=\lceil\log_2 N\rceil,\ a=\lceil\log_2(n+2)\rceil$。
+先读[结卷报告](CLOSEOUT.md)，其中分列一般通信、受限表示、独立编码论和复现范围。
+
+2026-12-13 至 14 日。研究笔记，未作独立同行复核或首创性判断。起点 [5894c4c](https://github.com/FanShuwi/arithmetic-pir-research/tree/5894c4c814b0f8c7cf53c945e4af7aaafb71f099/checkpoints)。两台不通信，各有同一个 $N$ 位库，客户端没有与库相关的初始提示。对每库每索引计错，每台看固定库上的完整视图。通信计两边所有上传和下载，$n=\lceil\log_2 N\rceil,\ a=\lceil\log_2(n+2)\rceil$。
 
 ## 进展 1　把环闭合变成两个局部答案的尝试
 
@@ -412,9 +414,20 @@ $$
 
 在 [SHORT-SUMS](SHORT-SUMS.md) 的单端一位模型，若位移是若干二元矩阵秩至多二的输入或输出投影各自任意函数的交换群和，另一端下载至少 $\Omega(N^{1/20})$ 位。这里要求两边矩阵维数至少三、全群地址、逐库逐址错误及各台完整视图 TV 至多 $N^{-2}$，保留任意非线性解码。40 表示支撑个数，只在这项推论中换算为通信限制。
 
+[第 7 节](RANK-TRADES.md)还给出高重数插值的直接推论。对全矩阵地址和完整的二元秩至多二字典，奇素特征 $p\ge23$ 时，齐次 $p$ 次、只用一次修正的形式插值没有新增频率。此处未排除其他求值形式。
+
 ## 复现
 
-本目录使用 Python 3.10+ 标准库。原样运行下列命令，各条带 diff 的命令无输出即通过。
+在本目录运行，关闭 Python 优化以保留断言。快速核查用 Python 3.10+ 标准库，全套本地测试另需支持 C++17 的 g++。完整外部普查的依赖、数据来源和缓存说明见 [ORBITAL](ORBITAL.md)。本轮环境为 Python 3.12.14 和 g++ 14.2.0。
+
+~~~bash
+python3 -B replay.py --quick
+python3 -B replay.py --jobs 3
+# 安装 ORBITAL 列出的依赖后，下一条会在缓存缺失时下载外部数据
+python3 -B replay.py --jobs 3 --schemes /tmp/pir-orbital-data
+~~~
+
+[复跑程序](replay.py)按字节比较标准输出，退出码非零或有差异均报错。三种范围依次为 12 项、70 项、71 项。结卷时 70 项本地测试和外部普查分开运行。若只想复核一项，下列带 diff 的命令无输出即通过。
 
 ~~~bash
 python3 readout.py
@@ -431,6 +444,7 @@ python3 -B slope.py | diff -u slope.log -
 python3 -B digit.py | diff -u digit.log -
 python3 -B posterior.py | diff -u posterior.log -
 python3 -B gap.py | diff -u gap.log -
+python3 -B gap11.py | diff -u gap11.log -
 python3 -B extract.py | diff -u extract.log -
 python3 -B distance.py | diff -u distance.log -
 python3 -B product_rank.py | diff -u product_rank.log -
