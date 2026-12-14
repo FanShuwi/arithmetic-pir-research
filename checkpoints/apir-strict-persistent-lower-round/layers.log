@@ -1,0 +1,6 @@
+F_2 random: surviving graphs=16/48 deleted edges=766 projection losses=168
+F_3 random: surviving graphs=9/48 deleted edges=814 projection losses=115
+F_5 random: surviving graphs=4/48 deleted edges=846 projection losses=50
+F_2 scalar: edges=384 full ranks=[1, 6, 15, 20]
+F_3 scalar: edges=324 full ranks=[1, 4, 6, 4]
+rational parameter inequalities=1508
