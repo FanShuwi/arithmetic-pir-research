@@ -34,3 +34,9 @@
     8a6053190cf0221ab77a129cbf6651f4c2075a90b42d20ac8ae723fd8c2644f3
     3c1a76d86404cfafbd9ad8dd58d8b9b799c4a57b966e7e7e00c8d7bbc8457b41
     e3d7bcc58cf53d3b2d8db2bbce7aeefd7341f8e18b96db2be1b14d856d2575af
+
+## 复查扩展
+
+* 再查 Hexagon 的 Ragavan 最新 PDF，取得的仍是上列 v2 哈希。arXiv 另查电路大小、公式、上传长度与近期两探针代码。[Brakensiek 等，2610.38664v1，定义 2.7](https://arxiv.org/pdf/2610.38664v1#page=6) 的每个位置是一条向量，匹配边给方向差。[Block 等，2602.20278v3，定理 1](https://arxiv.org/pdf/2602.20278v3) 允许自适应两探针但码字为比特串。[Briët–Dvir–Gopi，1609.06355v2，定义 1.10、引理 1.11](https://arxiv.org/pdf/1609.06355v2) 处理平均情形的二元光滑码。三者都不能把同一台的多行任意选系数直接当一个标量探针。
+* 回查 [Lee 定理 3](https://opencryptology.org/2026/1959.pdf#page=5) 的任意二元回复下界 $u=\Omega(N/2^d)$，用于 [CUTS](CUTS.md) 的虚拟短回答，线性见证情况另有自含证明。对照[既有同图应用](../apir-shared-reply-lower/RESULT.md)、[特征零控制轨迹](../apir-size-lower-round/TRACE.md)及[复核](../apir-size-lower-review/RESULT.md)。[公共限制](../apir-public-restriction-round/seeded/SEEDED.md) 的短种子矩阵用于 [LOCK](LOCK.md)。[频率字典的门](../pir-galactic-boolean-round/GATES.md) 按每个门内收集同类项后的和集支撑计，不是本文 [PIVOTS](PIVOTS.md) 所计的实际原生标量乘法门。
+* 各文献只用列出的版本和相应模型作比较。本文的比较以原不等式直接优化为准，不等同于证明这些文献的所有可能推论均较弱。
