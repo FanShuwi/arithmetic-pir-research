@@ -1,0 +1,4 @@
+paired dot product, N=td: 65672
+one exception, h=1, r=0: 503
+triangular solutions: 2800 nonempty, proper pivot bound: 338
+opposite inputs with arbitrary exceptional blocks: 780
