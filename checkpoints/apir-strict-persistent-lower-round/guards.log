@@ -1,0 +1,8 @@
+k 1 zero specializations of second guard: 2 2 2 2 2 2 2 2 2 2 2 2
+k 2 zero specializations of second guard: 2 4 2 4 2 4 2 4 2 4 2 4
+k 3 zero specializations of second guard: 2 2 8 2 2 8 2 2 8 2 2 8
+k 4 zero specializations of second guard: 2 4 2 16 2 4 2 16 2 4 2 16
+k 5 zero specializations of second guard: 2 2 2 2 32 2 2 2 2 32 2 2
+k 6 zero specializations of second guard: 2 4 8 4 2 64 2 4 8 4 2 64
+ranks of the mixed derivatives: 3 3 3 3 3 3
+one native coordinate, full Vandermonde rank: 17
