@@ -1,5 +1,7 @@
 # 逐阶计算全局单项式秩
 
+**后续加强。** [FLAGS](FLAGS.md) 通过嵌套子空间同时计各阶的损失。在本文通用维数代入所得的数值上限之上，总通信又可增加 $(2-o(1))\log N$ 的下界项。本文保留作为独立证明和比较基线。
+
 2026-12-14。下文给出一个一般两台线性恢复的不等式。它直接控制两台各自的名字数，进而计**总通信**。主量级仍是平方对数除以二重对数。比较对象是从 [Ragavan v2 的引理 11.3、推论 11.7](https://hexagonmath.org/pdf/2612.01006v2#page=117) 逐台直接取参，以及 [HANKEL](https://github.com/FanShuwi/arithmetic-pir-research/blob/8ac5a27df74eb0a11b376edc3fab4d7af0ac6027/checkpoints/apir-short-shift-round/HANKEL.md) 的删边。我们沿用按局部秩损失删边的思想，改用原来 $N$ 个坐标上的逐阶矩阵，累乘**每一阶单独**给出的增长率。无需选择曲线、额外点或代数独立元。
 
 ## 1　可直接使用的结论
