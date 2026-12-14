@@ -1,0 +1,10 @@
+random DAGs, full tested span, with inactive columns 1500 212 1500
+paired (N,S,(R,w0,r,A1,A2,inactive)) (2, 3, (2, 0, 1, 2, 0, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (6, 9, (6, 0, 3, 6, 0, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (10, 15, (10, 0, 5, 10, 0, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (4, 7, (4, 0, 1, 4, 1, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (12, 21, (12, 0, 3, 12, 3, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (20, 35, (20, 0, 5, 20, 5, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (8, 15, (8, 0, 1, 8, 3, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (24, 45, (24, 0, 3, 24, 9, 0))
+paired (N,S,(R,w0,r,A1,A2,inactive)) (40, 75, (40, 0, 5, 40, 15, 0))
