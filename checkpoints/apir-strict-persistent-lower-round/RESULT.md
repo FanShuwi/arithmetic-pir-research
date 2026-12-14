@@ -8,7 +8,7 @@ $$
  C\ge rL+\tfrac12r^2\log_2\mathrm e-2L+
        \big(2\alpha+\log_2(4\pi\ln2)+2/3\big)r-O(\ell),}
 $$
-其中 $L=\log_2 N$，$\ell=\log_2 L$，$\alpha=\log_2(\mathrm e/(2\ln2))$，$r$ 为 $L=r(\log_2 r+\alpha)$ 的大正解。等价地，保留较少次项可写成
+其中 $L=\log_2 N$，$\ell=\log_2 L$，$\alpha=\log_2(\mathrm e/(2\ln2))$，$r$ 为 $L=r(\log_2 r+\alpha)$ 的大正解。舍去较小项也得到
 $$
                  C\ge\frac{L^2}{\ell-\log_2\ell+0.25011389\ldots+o(1)} .
 $$
@@ -16,7 +16,7 @@ $$
 
 **资源限制下的两个结果。**
 
-* 一份共用的回答 DAG，只限实际二元乘法门数 $m\le N/2+O(C)$，则 $C=\Omega(N^{1/3})$。没有约束回复或译码的次数。若把所有乘积视为独立输入后数据库到输出的直达矩阵为 $W$，$2m+\operatorname{rank}W-N=O(1)$，则 $C=\Omega(\sqrt N)$。[二阶微分与主元证明](PIVOTS.md)
+* 一份共用的回答 DAG，只限实际二元乘法门数 $m\le N/2+O(C)$ 或 $m\le N/2+o(\sqrt N)$，则 $C=\Omega(\sqrt N)$，阶紧。没有约束回复或译码的次数。先在成对输入相反处微分，取出所有可能的主元。只在主元补集上对反向系数的维数乘上查询方向数，主元本身直接按坐标数计。[二阶微分与主元证明](PIVOTS.md)
 * 一份共用回答 DAG 至多 $2N+O(\sqrt N)$ 个二元算术门，在每个合法二元查询上，回复在某个固定余维 $O(C+1)$ 的仿射数据库空间上为形式仿射多项式，则 $C=\Omega(\sqrt N)$。允许内部使用非线性乘法并抵消。只观察到二元函数在该空间上仿射不足。[独立选点与删边](ANCHORS.md)
 
 ## 一、模型及计费
@@ -42,7 +42,7 @@ $$
 
 | 额外条件 | 总通信或下载结论 | 证明 |
 |---|---|---|
-| 共用 DAG，$t,d$ 为接口，$H=2m+\operatorname{rank}W-N$ | $N\le\operatorname{rank}W+2H+(t+H)(d+2H)+2H(t+H)^2$ | [PIVOTS](PIVOTS.md)，另存[最初的超越次数与支持估计](PRODUCTS.md) |
+| 共用 DAG，$t,d$ 为接口，$H=2m+\operatorname{rank}W-N$ | $N\le\operatorname{rank}W+H(H+1)+(t+H)(3H+d-\operatorname{rank}W)$ | [PIVOTS](PIVOTS.md)，另存[最初的超越次数与支持估计](PRODUCTS.md) |
 | 共用 DAG，形式仿射限制余维 $h=O(C+1)$，总门数 $\le2N+B$ | $C=\Omega(\min(\sqrt N,N/(B+1)))$，$B\ge0$ | [ANCHORS](ANCHORS.md) |
 | 共用公式森林，展开后合计数据库叶子至多 $kN$，$k$ 为固定正整数 | $C=\Omega_k(N^{1/(k+1)})$，二元函数即可，允许非线性回复和解码 | [CUTS](CUTS.md) |
 | 共用回答数据路径上至多 $f$ 个分支节点 | $C=\Omega(\min(\sqrt N,N/(f+1)))$ | [CUTS §3](CUTS.md) |
@@ -57,7 +57,7 @@ $$
 ## 四、分段和门数另计
 
 * 若两台回复宽度都至多 $L^2$，一般模型中每台上传都至少 $(1/2-o(1))L^2/\ell$。回复宽度 $O(L)$ 时，逐台平方对数阶在 Ragavan §11 已有。只计一侧上传时，含独立服务器私币的多轮版有零上传反例。
-* [GATES](GATES.md) 给共用回答电路的加减门至少 $N-d$ 个，乘法门至少 $(N-d)/2$ 个。由 [PIVOTS](PIVOTS.md)，$C=o(N^{1/3})$ 时，乘法门至少 $N/2+\Omega(N^{1/3})$ 个。这些门本身不加进通信。
+* [GATES](GATES.md) 给共用回答电路的加减门至少 $N-d$ 个，乘法门至少 $(N-d)/2$ 个。由 [PIVOTS](PIVOTS.md)，$C=o(\sqrt N)$ 时，乘法门至少 $N/2+(1/4-o(1))\sqrt N$ 个。故共用总门数若至多 $3N/2+O(C)$ 也有平方根通信。这些门本身不加进通信。
 * [SLICES](SLICES.md) 在常数正联合余维且各侧单一仿射边缘、$b\le L^2$ 时，还分别给出两台回答的乘法深度至少 $(1/(2c)-o(1))L^2/\ell$。反复平方足以使多项式大小电路的形式次数很高。
 
 ## 五、复核未通过的推理和已证的障碍
